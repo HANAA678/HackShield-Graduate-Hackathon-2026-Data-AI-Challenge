@@ -50,7 +50,7 @@ Serveur lancé, `python -m tools.charger_demo` dépose huit dossiers prêts à e
 | Décisions automatiques à tort | 22 | **1** |
 | Fraude : précision, rappel | 100 %, 61,3 % | **100 %, 95,2 %** |
 
- notre règle lisait « dent » dans « accident ». Elle est corrigée depuis, mais nous gardons le score mesuré avant. Les autres sont prudentes : le dossier va chez un humain. Recherche de fuites (`python -m evaluation.leakage`) : aucun dossier commun entre réglage et test, mais 17 phrases identiques ou très proches ; sans elles, le score est de 92,1 %. Aucune des 1 320 décisions truquées n'a été acceptée. Le jeu est synthétique et écrit par nous : 95 % ici ne promet pas 95 % ailleurs.
+Une erreur est grave : notre règle lisait « dent » dans « accident ». Elle est corrigée depuis, mais nous gardons le score mesuré avant. Les autres sont prudentes : le dossier va chez un humain. Recherche de fuites (`python -m evaluation.leakage`) : aucun dossier commun entre réglage et test, mais 17 phrases identiques ou très proches ; sans elles, le score est de 92,1 %. Aucune des 1 320 décisions truquées n'a été acceptée. Le jeu est synthétique et écrit par nous : 95 % ici ne promet pas 95 % ailleurs.
 
 | Modèles, sur données publiques | Résultat |
 | --- | --- |
