@@ -108,13 +108,3 @@ Sans ces dépendances, l'application fonctionne : une vraie photo ou un message 
 | FLEURS, français (Google) | Mesure de la voix, sons non inclus | CC BY 4.0 |
 | RapidOCR | PDF scannés, facultatif | Apache 2.0 |
 | Ultralytics YOLO | Vision, facultatif | AGPL-3.0 |
-
-## Limites
-
-- Les dessins SVG du kit sont lus par leur description : ce n'est pas de la vision.
-- Le jeu de test est synthétique et écrit par l'équipe : séparé, mais pas indépendant.
-- Le moteur reconnaît des mots : une formulation inconnue part chez un humain.
-- Le niveau 3 vérifie des faits et des calculs, sans comprendre le langage.
-- L'isolation de l'arbitre protège contre l'erreur, pas contre un programme malveillant.
-- Les poids de fraude sont choisis d'après la clause C-04, pas appris.
-- Comptes pour une démonstration locale, sans HTTPS. Pour repartir de zéro, supprimer `vericlaim.db`, `uploads` et `comptes.json`.
