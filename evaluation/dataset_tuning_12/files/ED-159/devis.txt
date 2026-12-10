@@ -1,0 +1,3 @@
+Invoice
+Date: 2026-01-18
+Total due: 1569 EUR

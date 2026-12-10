@@ -1,0 +1,2089 @@
+{
+ "policies": {
+  "TS-1": {
+   "policy_id": "TS-1",
+   "coverage": [
+    "collision_damage",
+    "glass"
+   ],
+   "effective_from": "2025-11-01",
+   "effective_to": "2026-10-31",
+   "deductible_eur": 180
+  },
+  "TS-2": {
+   "policy_id": "TS-2",
+   "coverage": [
+    "theft",
+    "collision_damage"
+   ],
+   "effective_from": "2026-02-10",
+   "effective_to": "2027-02-09",
+   "deductible_eur": 420
+  },
+  "TS-3": {
+   "policy_id": "TS-3",
+   "coverage": [
+    "collision_damage"
+   ],
+   "effective_from": "2026-04-01",
+   "effective_to": "2026-09-15",
+   "deductible_eur": 950
+  },
+  "TS-4": {
+   "policy_id": "TS-4",
+   "coverage": [
+    "third_party_liability",
+    "glass"
+   ],
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "deductible_eur": 100
+  }
+ },
+ "cases": [
+  {
+   "claim_id": "TEST-001",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 3070,
+    "description": "Accrochage sur le parking du supermarché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2120
+   }
+  },
+  {
+   "claim_id": "TEST-002",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 3390,
+    "description": "Je me suis fait emboutir sur le périphérique."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2970.5
+   }
+  },
+  {
+   "claim_id": "TEST-003",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 2727,
+    "description": "J'ai heurté un poteau en reculant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1600
+   }
+  },
+  {
+   "claim_id": "TEST-004",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 1809,
+    "description": "Un scooter m'est rentré dedans."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 390
+   }
+  },
+  {
+   "claim_id": "TEST-005",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 4252,
+    "description": "Accrochage sur le parking du supermarché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2970
+   }
+  },
+  {
+   "claim_id": "TEST-006",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 4150,
+    "description": "Une autre voiture m'a percuté au feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3730
+   }
+  },
+  {
+   "claim_id": "TEST-007",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 2380,
+    "description": "Une autre voiture m'a percuté au feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1650
+   }
+  },
+  {
+   "claim_id": "TEST-008",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 6386,
+    "description": "Je me suis fait emboutir sur le périphérique."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4310
+   }
+  },
+  {
+   "claim_id": "TEST-009",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 1310,
+    "description": "J'ai heurté un poteau en reculant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 550
+   }
+  },
+  {
+   "claim_id": "TEST-010",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 5076,
+    "description": "Une autre voiture m'a percuté au feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3580
+   }
+  },
+  {
+   "claim_id": "TEST-011",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 3590,
+    "description": "Quelqu'un a abîmé ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3410
+   }
+  },
+  {
+   "claim_id": "TEST-012",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 1970,
+    "description": "Quelqu'un a abîmé ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1020
+   }
+  },
+  {
+   "claim_id": "TEST-013",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 1490,
+    "description": "Un scooter m'est rentré dedans."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 540.5
+   }
+  },
+  {
+   "claim_id": "TEST-014",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 4290,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2780
+   }
+  },
+  {
+   "claim_id": "TEST-015",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 4180,
+    "description": "Accrochage sur le parking du supermarché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4000
+   }
+  },
+  {
+   "claim_id": "TEST-016",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 2350,
+    "description": "Une autre voiture m'a percuté au feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1400
+   }
+  },
+  {
+   "claim_id": "TEST-017",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 4500,
+    "description": "Quelqu'un a abîmé ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4320
+   }
+  },
+  {
+   "claim_id": "TEST-018",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 2770,
+    "description": "Quelqu'un a abîmé ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2350.5
+   }
+  },
+  {
+   "claim_id": "TEST-019",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 4334,
+    "description": "Une autre voiture m'a percuté au feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2790
+   }
+  },
+  {
+   "claim_id": "TEST-020",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 4760,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3810
+   }
+  },
+  {
+   "claim_id": "TEST-021",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 4048,
+    "description": "Another car hit me at a junction."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3340
+   }
+  },
+  {
+   "claim_id": "TEST-022",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 2232,
+    "description": "Accrochage sur le parking du supermarché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1520.5
+   }
+  },
+  {
+   "claim_id": "TEST-023",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 2500,
+    "description": "Je me suis fait emboutir sur le périphérique."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2080.5
+   }
+  },
+  {
+   "claim_id": "TEST-024",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 3590,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2640
+   }
+  },
+  {
+   "claim_id": "TEST-025",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 3930,
+    "description": "Accrochage sur le parking du supermarché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3510.5
+   }
+  },
+  {
+   "claim_id": "TEST-026",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 966,
+    "description": "J'ai glissé sur du verglas et tapé le muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 420
+   }
+  },
+  {
+   "claim_id": "TEST-027",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 2727,
+    "description": "Une autre voiture m'a percuté au feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1840
+   }
+  },
+  {
+   "claim_id": "TEST-028",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 1851,
+    "description": "Un scooter m'est rentré dedans."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1190
+   }
+  },
+  {
+   "claim_id": "TEST-029",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 3030,
+    "description": "Another car hit me at a junction."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2850.5
+   }
+  },
+  {
+   "claim_id": "TEST-030",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 4660,
+    "description": "J'ai glissé sur du verglas et tapé le muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4240
+   }
+  },
+  {
+   "claim_id": "TEST-031",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 3438,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2810
+   }
+  },
+  {
+   "claim_id": "TEST-032",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 3226,
+    "description": "J'ai glissé sur du verglas et tapé le muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1970
+   }
+  },
+  {
+   "claim_id": "TEST-033",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 3370,
+    "description": "J'ai glissé sur du verglas et tapé le muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2950.5
+   }
+  },
+  {
+   "claim_id": "TEST-034",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 1162,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 590.5
+   }
+  },
+  {
+   "claim_id": "TEST-035",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 4968,
+    "description": "Another car hit me at a junction."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3370
+   }
+  },
+  {
+   "claim_id": "TEST-036",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 3120,
+    "description": "Another car hit me at a junction."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2700
+   }
+  },
+  {
+   "claim_id": "TEST-037",
+   "why": "Panne mécanique",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-4",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5600,
+    "description": "Le moteur a serré sur l'autoroute."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-038",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-08-08",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1100,
+    "description": "Voyant moteur allumé puis arrêt complet, aucun accident."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-039",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-4",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5900,
+    "description": "Gearbox failure on the motorway."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-040",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-4",
+    "incident_date": "2026-08-08",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2900,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-041",
+   "why": "Panne mécanique",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-08-08",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1500,
+    "description": "Turbo cassé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-042",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-4",
+    "incident_date": "2026-08-08",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1600,
+    "description": "Turbo cassé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-043",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-4",
+    "incident_date": "2026-08-08",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3300,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-044",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-4",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2600,
+    "description": "Voyant moteur allumé puis arrêt complet, aucun accident."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-045",
+   "why": "Panne mécanique",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-046",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 400,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-047",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-08-08",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 900,
+    "description": "Le moteur a serré sur l'autoroute."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-048",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-4",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1800,
+    "description": "Turbo cassé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-049",
+   "why": "Panne mécanique",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-4",
+    "incident_date": "2026-08-08",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1100,
+    "description": "Voyant moteur allumé puis arrêt complet, aucun accident."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-050",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-4",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2400,
+    "description": "Voyant moteur allumé puis arrêt complet, aucun accident."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-051",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": "Another car hit me at a junction."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-052",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": "Un scooter m'est rentré dedans."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-053",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": "Une autre voiture m'a percuté au feu rouge."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-054",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": "Je me suis fait emboutir sur le périphérique."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-055",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 2970,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-056",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 3710.5,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-057",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 1860.5,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-058",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 1930,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-059",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 2660,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-060",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 2080,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-061",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 3040.5,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-062",
+   "why": "Panne qui suit un choc",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-06-18",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "La voiture est tombée en panne après avoir heurté un trottoir."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-063",
+   "why": "Panne qui suit un choc",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-06-18",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Suite à l'accident le radiateur a fui et le moteur a surchauffé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-064",
+   "why": "Panne qui suit un choc",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-06-18",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Un camion m'a touché, depuis la direction est bloquée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-065",
+   "why": "Panne qui suit un choc",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-06-18",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "The engine stopped after I crashed into a kerb."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-066",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 2850.5,
+    "description": "Le moteur a fumé puis s'est arrêté, rien n'a été touché."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-067",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 3990,
+    "description": "Embrayage mort sur l'autoroute."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-068",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 2770,
+    "description": "Ma batterie est à plat."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-069",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-09-16",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-070",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2025-10-31",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-071",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-4",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-072",
+   "why": "Police inconnue",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-99",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-073",
+   "why": "Responsabilité civile, hors automobile",
+   "files": [],
+   "claim": {
+    "domain": "liability",
+    "policy_id": "TS-2",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-074",
+   "why": "Devis sans total",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-075",
+   "why": "Deux totaux différents",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-076",
+   "why": "Devis non daté",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-077",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 3240,
+    "description": "J'ai glissé sur du verglas et tapé le muret."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-078",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 7383,
+    "description": "Une autre voiture m'a percuté au feu rouge."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-079",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 13950,
+    "description": "Je me suis fait emboutir sur le périphérique."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-080",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 6901,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-081",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 8310,
+    "description": "Another car hit me at a junction."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-082",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 25620,
+    "description": "J'ai heurté un poteau en reculant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-083",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 23823,
+    "description": "Je me suis fait emboutir sur le périphérique."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-084",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 12990,
+    "description": "Je me suis fait emboutir sur le périphérique."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-085",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 3140.5,
+    "description": "Accrochage sur le parking du supermarché."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-086",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 3370.5,
+    "description": "J'ai heurté un poteau en reculant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-087",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 2140,
+    "description": "J'ai glissé sur du verglas et tapé le muret."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-088",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 4170.5,
+    "description": "Another car hit me at a junction."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-089",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 1830,
+    "description": "Je me suis fait emboutir sur le périphérique."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-090",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 4090,
+    "description": "J'ai glissé sur du verglas et tapé le muret."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-091",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 4300,
+    "description": "J'ai glissé sur du verglas et tapé le muret."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-092",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-1",
+    "incident_date": "2026-03-04",
+    "incident_type": "collision",
+    "amount_eur": 3210,
+    "description": "Une autre voiture m'a percuté au feu rouge."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-093",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 3960,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-094",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 2790,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-095",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 2570.5,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-096",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 1340,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-097",
+   "why": "Montant gonflé et devis antérieur",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-11-02",
+    "incident_type": "collision",
+    "amount_eur": 6840,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-098",
+   "why": "Montant gonflé et devis antérieur",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-3",
+    "incident_date": "2026-05-30",
+    "incident_type": "collision",
+    "amount_eur": 17640,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-099",
+   "why": "Montant gonflé et devis antérieur",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 14402,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TEST-100",
+   "why": "Montant gonflé et devis antérieur",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "TS-2",
+    "incident_date": "2026-07-21",
+    "incident_type": "collision",
+    "amount_eur": 7080,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  }
+ ]
+}

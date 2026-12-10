@@ -1,30 +1,14 @@
 # Checklist de rendu
 
-## A remettre
+## À remettre
 
-- [ ] depot lisible avec instructions d'installation ;
-- [ ] prototype executable sur au moins un dossier complet ;
-- [ ] schema ou contrat de l'EvidenceStore ;
-- [ ] au moins une decision avec citations verifiables ;
-- [ ] score de fraude et explication des signaux ;
-- [ ] cas d'erreur ou de revue humaine ;
-- [ ] evaluation avec protocole et chiffres ;
-- [ ] limites, cout, latence et risques ;
-- [ ] presentation de 5 a 8 minutes ;
-- [ ] aucune donnee personnelle ni secret dans le depot.
-
-## Format de demonstration
-
-1. Presenter le dossier entrant.
-2. Montrer les sorties des specialistes.
-3. Montrer l'EvidenceStore et les identifiants de preuves.
-4. Afficher la decision, les citations et le score de fraude.
-5. Executer un cas degrade et expliquer le comportement attendu.
-
-## Questions de soutenance
-
-- Quelle partie est deterministe et quelle partie est probabiliste ?
-- Comment empechez-vous l'arbitre d'utiliser une piece brute ?
-- Comment detectez-vous une citation inventee ?
-- Quels cas doivent obligatoirement etre transmis a un humain ?
-- Qu'avez-vous mesure, et quelles erreurs restent non mesurees ?
+- [x] dépôt lisible avec instructions d'installation : [README](README.md) ;
+- [x] prototype exécutable sur au moins un dossier complet : CLM-SYN-001 ;
+- [x] schéma de l'EvidenceStore : [contracts/evidence-store.schema.json](contracts/evidence-store.schema.json), contrôlé par `backend/evidence.py` ;
+- [x] au moins une décision avec citations vérifiables : [results/example-decision.json](results/example-decision.json) ;
+- [x] score de fraude et explication des signaux : `backend/agents/fraud.py`, CLM-SYN-003 ;
+- [x] cas d'erreur ou de revue humaine : CLM-SYN-002, onglet Laboratoire ;
+- [x] évaluation avec protocole et chiffres : [results/metrics.json](results/metrics.json) ;
+- [x] limites, coût, latence et risques : README et rapport ;
+- [x] présentation de 5 à 8 minutes : déroulé dans [docs/PRESENTATION.md](docs/PRESENTATION.md) ;
+- [x] aucune donnée client ni secret dans le dépôt.

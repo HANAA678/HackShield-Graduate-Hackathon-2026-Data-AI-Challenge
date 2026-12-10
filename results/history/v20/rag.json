@@ -1,0 +1,43 @@
+{
+  "note": "Une seule clause juste par question : precision@3 vaut au plus 1/3.",
+  "reglage": {
+    "bm25": {
+      "questions": 16,
+      "precision_at_1": 0.375,
+      "recall_at_3": 0.812,
+      "mrr": 0.598
+    },
+    "hybrid": {
+      "questions": 16,
+      "precision_at_1": 0.688,
+      "recall_at_3": 0.938,
+      "mrr": 0.823
+    },
+    "full": {
+      "questions": 16,
+      "precision_at_1": 0.75,
+      "recall_at_3": 0.938,
+      "mrr": 0.854
+    }
+  },
+  "test": {
+    "bm25": {
+      "questions": 26,
+      "precision_at_1": 0.385,
+      "recall_at_3": 0.577,
+      "mrr": 0.539
+    },
+    "hybrid": {
+      "questions": 26,
+      "precision_at_1": 0.5,
+      "recall_at_3": 0.731,
+      "mrr": 0.648
+    },
+    "full": {
+      "questions": 26,
+      "precision_at_1": 0.5,
+      "recall_at_3": 0.731,
+      "mrr": 0.648
+    }
+  }
+}

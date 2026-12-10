@@ -1,0 +1,32 @@
+{
+  "train": 2826,
+  "test": 328,
+  "fraud_in_test": 62,
+  "models": [
+    {
+      "method": "Règles",
+      "precision": 1.0,
+      "recall": 0.952,
+      "f1": 0.975,
+      "roc_auc": 0.976,
+      "average_precision": 0.961
+    },
+    {
+      "method": "Régression logistique",
+      "precision": 1.0,
+      "recall": 0.855,
+      "f1": 0.922,
+      "roc_auc": 0.98,
+      "average_precision": 0.968
+    },
+    {
+      "method": "Gradient boosting",
+      "precision": 0.952,
+      "recall": 0.952,
+      "f1": 0.952,
+      "roc_auc": 0.963,
+      "average_precision": 0.875
+    }
+  ],
+  "limite": "Les étiquettes viennent de la clause C-04, donc de critères proches des règles et des variables. La comparaison ne dit rien de vraies fraudes."
+}

@@ -1,0 +1,22 @@
+{
+  "frozen_at": "2026-12-10T17:39:07+00:00",
+  "fraud_threshold": 0.6,
+  "fraud_ratio": 1.5,
+  "files": {
+    "backend/agents/arbiter.py": "7f9bd6a8edf2929d49988f27ec2dfacaffd61f9b10f398f0f7a3dbc3d738688a",
+    "backend/agents/audit.py": "61793c9e0ae6661b1779aad36ba30cc9d9670d8f0acd3bd5aa470f261dcbef42",
+    "backend/agents/fraud.py": "76be50a3df37fadd0807ead5ea67b7cca2fde65195db78e375d9e295ffe918bc",
+    "backend/agents/contract.py": "c96da72e418552dc86869ee4713e0b31d301281c54e97565225e0aa9427e10a2",
+    "backend/agents/form.py": "3baba736010f98bf68a8d5c4cafa09c949156154b5b8bce568b1174f4f875c29",
+    "backend/agents/pdf.py": "d2bd75a60752bce8d362885f14ccdf8f4092c6e624c9764df7e81370741dbb9b",
+    "backend/agents/image.py": "f1f1e8a9397286a371cf2a489544e2d6027a33da53e44052a0101169e6cbc5e8",
+    "backend/agents/audio.py": "1edf5380785be4cf7d41d7ae20d114036b3ebc56a9be7b1160448f002321286e",
+    "backend/citations.py": "bfd0fac30d570515daac000d703993fed215d209d02e63d490b0e829d0311e63",
+    "backend/evidence.py": "5cafc030862f6570a701eed744725597959b92650fd1e48f51afcea7b74873e8",
+    "backend/orchestrator.py": "98ed9ad06a8fea8e96601ebbda14a875e5332deca41ca2c3066b6a0bee32fd34",
+    "backend/ingest.py": "17baa90c77cf309460990b364af58e8ccd1fa48430b17f398d978dae92e21033",
+    "backend/reading.py": "cf6f38be906d3c4cedb4b5bccdacad174060fbab8069a1f03f6557255ee54bf3",
+    "backend/rag.py": "1acffa780eedceaa5d7e70aca991b1579b4a6fbdef8971d374162cda6e5bd49d",
+    "backend/ocr.py": "e06031d6cf10c7006e6c0b7f673657b059c79d2d22bf56cfbe3c5a3b6aaacc39"
+  }
+}

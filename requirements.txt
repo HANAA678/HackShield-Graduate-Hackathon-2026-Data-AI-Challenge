@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic>=2
+python-multipart
+pypdf
+pytest
+httpx
+jsonschema
+pillow
+
+reportlab
+rank_bm25

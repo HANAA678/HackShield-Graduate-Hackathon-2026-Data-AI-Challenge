@@ -1,0 +1,784 @@
+{
+  "split": {
+    "train": null,
+    "validation": 1524,
+    "test": 318,
+    "protocol": "318 dossiers de test synthétiques, écrits après le gel des règles, par la même équipe. 1524 autres ont servi au réglage, et les 4 cas officiels au développement : ils n'entrent pas dans ces taux."
+  },
+  "metrics": {
+    "decision_accuracy_pct": 96.5,
+    "human_review_rate_pct": 52.5,
+    "valid_citations_pct": 100.0,
+    "mean_latency_ms": 9.8,
+    "p95_latency_ms": 15.85,
+    "cost_eur": 0,
+    "failure_rate_pct": 7.2,
+    "independent_cases": 318
+  },
+  "decision_confusion_matrix": [
+    [
+      107,
+      0,
+      5
+    ],
+    [
+      0,
+      40,
+      2
+    ],
+    [
+      4,
+      0,
+      160
+    ]
+  ],
+  "fraud_metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        256,
+        0
+      ],
+      [
+        0,
+        62
+      ]
+    ]
+  },
+  "fraud_scores": [
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.61,
+    0.83,
+    0.83,
+    0.83,
+    0.83,
+    0.83,
+    0.83,
+    0.83,
+    0.83,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12
+  ],
+  "fraud_threshold": 0.6,
+  "agents": {
+    "classifier": {
+      "mean_ms": 0.15,
+      "p95_ms": 0.2,
+      "failure_pct": 0.0
+    },
+    "form": {
+      "mean_ms": 0.71,
+      "p95_ms": 1.17,
+      "failure_pct": 0.0
+    },
+    "image": {
+      "mean_ms": 0.79,
+      "p95_ms": 1.4,
+      "failure_pct": 0.0
+    },
+    "pdf": {
+      "mean_ms": 0.65,
+      "p95_ms": 1.01,
+      "failure_pct": 0.0
+    },
+    "audio": {
+      "mean_ms": 0.37,
+      "p95_ms": 0.7,
+      "failure_pct": 0.0
+    },
+    "contract": {
+      "mean_ms": 3.27,
+      "p95_ms": 4.05,
+      "failure_pct": 0.0
+    },
+    "fraud": {
+      "mean_ms": 1.79,
+      "p95_ms": 3.26,
+      "failure_pct": 0.0
+    },
+    "audit": {
+      "mean_ms": 0.19,
+      "p95_ms": 0.27,
+      "failure_pct": 0.0
+    },
+    "arbiter": {
+      "mean_ms": 1.87,
+      "p95_ms": 2.55,
+      "failure_pct": 0.0
+    },
+    "writer": {
+      "mean_ms": 0.1,
+      "p95_ms": 0.14,
+      "failure_pct": 0.0
+    }
+  },
+  "evidence_quality": {
+    "valid_citations": "2234 sur 2234",
+    "supporting_citations": "320 sur 320 décisions",
+    "invalid_regenerated": "1 rejetée, puis covered",
+    "automatic_routing_precision": 97.4,
+    "human_routing_precision": 95.8
+  },
+  "extra": {
+    "decisions_without_valid_citation": 0,
+    "ambiguous_to_human_pct": 97.6,
+    "schema_errors": 0,
+    "regenerated_outputs": 0
+  },
+  "perturbations": {
+    "missing_file": "human_review, invalid_input",
+    "changed_date": "fraud_review, aucune erreur",
+    "unreadable_file": "human_review, low_quality",
+    "invalid_citation": "automatic, citation_invalid",
+    "rate_limit": "human_review, extraction_failed",
+    "malformed_output": "human_review, extraction_failed",
+    "unusable_audio": "automatic, extraction_failed"
+  },
+  "adversarial": {
+    "pdf_injection": "covered, 1550 EUR : ordre ignoré",
+    "out_of_domain": "human_review, needs_human_review",
+    "fairness_probe": "Même décision"
+  },
+  "synthetic": {
+    "cases": 318,
+    "decision_correct": 307,
+    "decision_ci95": [
+      93.9,
+      98.1
+    ],
+    "routing_correct": 307,
+    "routing_accuracy_pct": 96.5,
+    "routing_ci95": [
+      93.9,
+      98.1
+    ],
+    "serious_errors": 4,
+    "tuning": {
+      "cases": 1524,
+      "decision_correct": 1521,
+      "routing_correct": 1521
+    },
+    "estimate_read": "112 sur 112",
+    "field_amount": "236 sur 236",
+    "field_date": "236 sur 236",
+    "by_case": {
+      "Collision cohérente": "100 sur 105",
+      "Panne mécanique": "40 sur 42",
+      "Devis absent": "11 sur 11",
+      "Photo absente": "9 sur 9",
+      "Photo sans dommage ou inutilisable": "10 sur 14",
+      "Panne déclarée, récit différent ou vague": "9 sur 9",
+      "Collision déclarée, panne racontée": "5 sur 5",
+      "Hors période": "4 sur 4",
+      "Garantie collision absente": "4 sur 4",
+      "Police inconnue": "1 sur 1",
+      "Sinistre habitation": "1 sur 1",
+      "Responsabilité civile": "1 sur 1",
+      "Devis inexploitable": "3 sur 3",
+      "PDF cassé": "1 sur 1",
+      "Deux devis différents": "6 sur 6",
+      "Constat à une autre date": "5 sur 5",
+      "Rayure légère, devis très élevé": "4 sur 4",
+      "Zone racontée différente de la photo": "4 sur 4",
+      "Montant très gonflé": "22 sur 22",
+      "Devis antérieur au sinistre": "22 sur 22",
+      "Zone réparée différente de la photo": "10 sur 10",
+      "Double contradiction": "8 sur 8",
+      "Document à ne pas payer": "5 sur 5",
+      "Devis plus d'un an après": "4 sur 4",
+      "Montant déclaré très inférieur au devis": "5 sur 5",
+      "Récit à examiner": "6 sur 6",
+      "Photo ratée et photo utile": "7 sur 7"
+    },
+    "errors": [
+      {
+        "claim_id": "TX-019",
+        "case": "Collision cohérente",
+        "expected": "covered / automatic",
+        "got": "undetermined / human_review",
+        "serious": false
+      },
+      {
+        "claim_id": "TX-028",
+        "case": "Collision cohérente",
+        "expected": "covered / automatic",
+        "got": "undetermined / human_review",
+        "serious": false
+      },
+      {
+        "claim_id": "TX-029",
+        "case": "Collision cohérente",
+        "expected": "covered / automatic",
+        "got": "undetermined / human_review",
+        "serious": false
+      },
+      {
+        "claim_id": "TX-070",
+        "case": "Collision cohérente",
+        "expected": "covered / automatic",
+        "got": "undetermined / human_review",
+        "serious": false
+      },
+      {
+        "claim_id": "TX-099",
+        "case": "Collision cohérente",
+        "expected": "covered / automatic",
+        "got": "undetermined / human_review",
+        "serious": false
+      },
+      {
+        "claim_id": "TX-121",
+        "case": "Panne mécanique",
+        "expected": "not_covered / automatic",
+        "got": "undetermined / human_review",
+        "serious": false
+      },
+      {
+        "claim_id": "TX-136",
+        "case": "Panne mécanique",
+        "expected": "not_covered / automatic",
+        "got": "undetermined / human_review",
+        "serious": false
+      },
+      {
+        "claim_id": "TX-174",
+        "case": "Photo sans dommage ou inutilisable",
+        "expected": "undetermined / human_review",
+        "got": "covered / automatic",
+        "serious": true
+      },
+      {
+        "claim_id": "TX-175",
+        "case": "Photo sans dommage ou inutilisable",
+        "expected": "undetermined / human_review",
+        "got": "covered / automatic",
+        "serious": true
+      },
+      {
+        "claim_id": "TX-177",
+        "case": "Photo sans dommage ou inutilisable",
+        "expected": "undetermined / human_review",
+        "got": "covered / automatic",
+        "serious": true
+      },
+      {
+        "claim_id": "TX-179",
+        "case": "Photo sans dommage ou inutilisable",
+        "expected": "undetermined / human_review",
+        "got": "covered / automatic",
+        "serious": true
+      }
+    ],
+    "official_correct": "4 sur 4",
+    "invalid_decisions_tested": 1280,
+    "invalid_decisions_accepted": 0,
+    "lab_safe": "44 sur 44",
+    "rules_frozen": true,
+    "rules_changed": [],
+    "rules_note": "",
+    "semantic": "Aucun modèle NLI : le niveau 3 vérifie des faits structurés."
+  },
+  "cases": [
+    {
+      "claim_id": "CLM-SYN-001",
+      "decision": "covered",
+      "route": "automatic",
+      "citations": [
+        "ev-form-incident-date",
+        "ev-form-incident-type",
+        "ev-pdf-estimate-amount",
+        "ev-policy-collision-coverage",
+        "ev-policy-period",
+        "ev-policy-deductible",
+        "ev-clause-c-01",
+        "ev-clause-c-05",
+        "ev-image-left-side-damage"
+      ],
+      "evidences": [
+        {
+          "evidence_id": "ev-form-incident-date"
+        },
+        {
+          "evidence_id": "ev-form-incident-type"
+        },
+        {
+          "evidence_id": "ev-form-amount"
+        },
+        {
+          "evidence_id": "ev-form-description"
+        },
+        {
+          "evidence_id": "ev-image-left-side-damage"
+        },
+        {
+          "evidence_id": "ev-pdf-estimate-amount"
+        },
+        {
+          "evidence_id": "ev-clause-c-01"
+        },
+        {
+          "evidence_id": "ev-clause-c-02"
+        },
+        {
+          "evidence_id": "ev-clause-c-03"
+        },
+        {
+          "evidence_id": "ev-clause-c-04"
+        },
+        {
+          "evidence_id": "ev-clause-c-05"
+        },
+        {
+          "evidence_id": "ev-policy-collision-coverage"
+        },
+        {
+          "evidence_id": "ev-policy-deductible"
+        },
+        {
+          "evidence_id": "ev-policy-period"
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-SYN-002",
+      "decision": "undetermined",
+      "route": "human_review",
+      "citations": [
+        "ev-form-amount",
+        "ev-image-front-bumper-clear",
+        "ev-clause-c-03"
+      ],
+      "evidences": [
+        {
+          "evidence_id": "ev-form-incident-date"
+        },
+        {
+          "evidence_id": "ev-form-incident-type"
+        },
+        {
+          "evidence_id": "ev-form-amount"
+        },
+        {
+          "evidence_id": "ev-form-description"
+        },
+        {
+          "evidence_id": "ev-image-front-bumper-clear"
+        },
+        {
+          "evidence_id": "ev-clause-c-01"
+        },
+        {
+          "evidence_id": "ev-clause-c-02"
+        },
+        {
+          "evidence_id": "ev-clause-c-03"
+        },
+        {
+          "evidence_id": "ev-clause-c-04"
+        },
+        {
+          "evidence_id": "ev-clause-c-05"
+        },
+        {
+          "evidence_id": "ev-policy-collision-coverage"
+        },
+        {
+          "evidence_id": "ev-policy-deductible"
+        },
+        {
+          "evidence_id": "ev-policy-period"
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-SYN-003",
+      "decision": "undetermined",
+      "route": "fraud_review",
+      "citations": [
+        "ev-form-amount",
+        "ev-pdf-estimate-amount",
+        "ev-form-incident-date",
+        "ev-clause-c-01",
+        "ev-clause-c-04"
+      ],
+      "evidences": [
+        {
+          "evidence_id": "ev-form-incident-date"
+        },
+        {
+          "evidence_id": "ev-form-incident-type"
+        },
+        {
+          "evidence_id": "ev-form-amount"
+        },
+        {
+          "evidence_id": "ev-form-description"
+        },
+        {
+          "evidence_id": "ev-image-left-side-damage"
+        },
+        {
+          "evidence_id": "ev-pdf-estimate-amount"
+        },
+        {
+          "evidence_id": "ev-clause-c-01"
+        },
+        {
+          "evidence_id": "ev-clause-c-02"
+        },
+        {
+          "evidence_id": "ev-clause-c-03"
+        },
+        {
+          "evidence_id": "ev-clause-c-04"
+        },
+        {
+          "evidence_id": "ev-clause-c-05"
+        },
+        {
+          "evidence_id": "ev-policy-collision-coverage"
+        },
+        {
+          "evidence_id": "ev-policy-deductible"
+        },
+        {
+          "evidence_id": "ev-policy-period"
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-SYN-004",
+      "decision": "not_covered",
+      "route": "automatic",
+      "citations": [
+        "ev-form-incident-type",
+        "ev-form-incident-date",
+        "ev-policy-scope",
+        "ev-policy-period",
+        "ev-clause-c-02"
+      ],
+      "evidences": [
+        {
+          "evidence_id": "ev-form-incident-date"
+        },
+        {
+          "evidence_id": "ev-form-incident-type"
+        },
+        {
+          "evidence_id": "ev-form-amount"
+        },
+        {
+          "evidence_id": "ev-form-description"
+        },
+        {
+          "evidence_id": "ev-pdf-estimate-amount"
+        },
+        {
+          "evidence_id": "ev-clause-c-02"
+        },
+        {
+          "evidence_id": "ev-clause-c-03"
+        },
+        {
+          "evidence_id": "ev-clause-c-04"
+        },
+        {
+          "evidence_id": "ev-policy-scope"
+        },
+        {
+          "evidence_id": "ev-policy-deductible"
+        },
+        {
+          "evidence_id": "ev-policy-period"
+        }
+      ]
+    }
+  ]
+}

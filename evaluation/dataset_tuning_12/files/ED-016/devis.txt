@@ -1,0 +1,4 @@
+Invoice
+Date: 01/12/2026
+Zone endommagée : face avant
+Total due: 776.40 EUR

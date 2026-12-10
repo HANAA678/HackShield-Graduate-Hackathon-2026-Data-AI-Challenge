@@ -1,0 +1,7755 @@
+{
+ "policies": {
+  "SK-1": {
+   "policy_id": "SK-1",
+   "coverage": [
+    "collision_damage",
+    "glass"
+   ],
+   "effective_from": "2026-01-10",
+   "effective_to": "2027-01-09",
+   "deductible_eur": 350
+  },
+  "SK-2": {
+   "policy_id": "SK-2",
+   "coverage": [
+    "collision_damage"
+   ],
+   "effective_from": "2025-11-20",
+   "effective_to": "2026-11-19",
+   "deductible_eur": 505
+  },
+  "SK-3": {
+   "policy_id": "SK-3",
+   "coverage": [
+    "theft",
+    "collision_damage"
+   ],
+   "effective_from": "2026-04-15",
+   "effective_to": "2027-04-14",
+   "deductible_eur": 195
+  },
+  "SK-4": {
+   "policy_id": "SK-4",
+   "coverage": [
+    "theft"
+   ],
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "deductible_eur": 80
+  }
+ },
+ "cases": [
+  {
+   "claim_id": "LA-001",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 1599,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1403.75
+   },
+   "truth": {
+    "amount": 1598.75,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-002",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 1659,
+    "description": "Accident hier soir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 771
+   },
+   "truth": {
+    "amount": 1276,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-003",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 5875,
+    "description": "Choc en reculant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4169.4
+   },
+   "truth": {
+    "amount": 4519.4,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-004",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 767,
+    "description": "Collision à basse vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 262
+   },
+   "truth": {
+    "amount": 767,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-005",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 4121,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3926
+   },
+   "truth": {
+    "amount": 4121,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-006",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 4116,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2816
+   },
+   "truth": {
+    "amount": 3166,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-007",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1453,
+    "description": "On m'a percuté à l'arrêt."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 815.75
+   },
+   "truth": {
+    "amount": 1320.75,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-008",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 1011,
+    "description": "Choc en reculant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 723.75
+   },
+   "truth": {
+    "amount": 918.75,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-009",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1423,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 918
+   },
+   "truth": {
+    "amount": 1423,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-010",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 3402,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2267
+   },
+   "truth": {
+    "amount": 2617,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-011",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 1866,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1671
+   },
+   "truth": {
+    "amount": 1866,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-012",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 3344,
+    "description": "I crashed into a fence."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2067
+   },
+   "truth": {
+    "amount": 2572,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-013",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 2128,
+    "description": "On m'a percuté à l'arrêt."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1286.75
+   },
+   "truth": {
+    "amount": 1636.75,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-014",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1356,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 538
+   },
+   "truth": {
+    "amount": 1043,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-015",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 2353,
+    "description": "On m'a percuté à l'arrêt."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1848
+   },
+   "truth": {
+    "amount": 2353,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-016",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 4700,
+    "description": "Accident hier soir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4077.75
+   },
+   "truth": {
+    "amount": 4272.75,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-017",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4306,
+    "description": "Accrochage sur le périphérique."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3801
+   },
+   "truth": {
+    "amount": 4306,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-018",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 2666,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2457.75
+   },
+   "truth": {
+    "amount": 2962.75,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-019",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 4660,
+    "description": "J'ai frotté un poteau."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4309.75
+   },
+   "truth": {
+    "amount": 4659.75,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-020",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 1738,
+    "description": "Collision à basse vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1426
+   },
+   "truth": {
+    "amount": 1931,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-021",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 4007,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2732
+   },
+   "truth": {
+    "amount": 3082,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-022",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 1088,
+    "description": "Accident hier soir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 583
+   },
+   "truth": {
+    "amount": 1088,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-023",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 542,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 67
+   },
+   "truth": {
+    "amount": 417,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-024",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 1521,
+    "description": "Accrochage sur le périphérique."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1325.75
+   },
+   "truth": {
+    "amount": 1520.75,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-025",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 4630,
+    "description": "Choc en reculant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4280
+   },
+   "truth": {
+    "amount": 4630,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-026",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 386,
+    "description": "I crashed into a fence."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 429.4,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-027",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 4771,
+    "description": "I crashed into a fence."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4266
+   },
+   "truth": {
+    "amount": 4771,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-028",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4187,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3301.4
+   },
+   "truth": {
+    "amount": 3806.4,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-029",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 4333,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3744.4
+   },
+   "truth": {
+    "amount": 3939.4,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-030",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 1777,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1265.75
+   },
+   "truth": {
+    "amount": 1615.75,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-031",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 2323,
+    "description": "Collision à basse vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1973
+   },
+   "truth": {
+    "amount": 2323,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-032",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 2986,
+    "description": "Choc en reculant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2790.75
+   },
+   "truth": {
+    "amount": 2985.75,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-033",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 1672,
+    "description": "Une voiture m'a coupé la route et percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1507.75
+   },
+   "truth": {
+    "amount": 1857.75,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-034",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 5729,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4057
+   },
+   "truth": {
+    "amount": 4407,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-035",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4747,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4242
+   },
+   "truth": {
+    "amount": 4747,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-036",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1806,
+    "description": "J'ai frotté un poteau."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 884
+   },
+   "truth": {
+    "amount": 1389,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-037",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 3016,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2511
+   },
+   "truth": {
+    "amount": 3016,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-038",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 4207,
+    "description": "Accident hier soir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3629.75
+   },
+   "truth": {
+    "amount": 3824.75,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-039",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 1187,
+    "description": "Accident hier soir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1124.4
+   },
+   "truth": {
+    "amount": 1319.4,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-040",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 3691,
+    "description": "Un chauffard m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3341
+   },
+   "truth": {
+    "amount": 3691,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-041",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 2980,
+    "description": "J'ai frotté un poteau."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2961
+   },
+   "truth": {
+    "amount": 3311,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-042",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 3378,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2873
+   },
+   "truth": {
+    "amount": 3378,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-043",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 6192,
+    "description": "Choc en reculant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4413
+   },
+   "truth": {
+    "amount": 4763,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-044",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 1070,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 778
+   },
+   "truth": {
+    "amount": 973,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-045",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 4016,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4267
+   },
+   "truth": {
+    "amount": 4462,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-046",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 345,
+    "description": "Un chauffard m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 265.75,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-047",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 4560,
+    "description": "Accrochage sur le périphérique."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3950.75
+   },
+   "truth": {
+    "amount": 4145.75,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-048",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 3741,
+    "description": "J'ai frotté un poteau."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3236
+   },
+   "truth": {
+    "amount": 3741,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-049",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4360,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3855
+   },
+   "truth": {
+    "amount": 4360,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-050",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 3787,
+    "description": "On m'a percuté à l'arrêt."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3282
+   },
+   "truth": {
+    "amount": 3787,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-051",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 3214,
+    "description": "J'ai frotté un poteau."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3066
+   },
+   "truth": {
+    "amount": 3571,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-052",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4444,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2913.4
+   },
+   "truth": {
+    "amount": 3418.4,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-053",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 2862,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2356.75
+   },
+   "truth": {
+    "amount": 2861.75,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-054",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 3054,
+    "description": "Accrochage sur le périphérique."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2426.75
+   },
+   "truth": {
+    "amount": 2776.75,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-055",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1081,
+    "description": "J'ai frotté un poteau."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 576
+   },
+   "truth": {
+    "amount": 1081,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-056",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 1919,
+    "description": "Un chauffard m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1723.75
+   },
+   "truth": {
+    "amount": 1918.75,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-057",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 5163,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3466.75
+   },
+   "truth": {
+    "amount": 3971.75,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-058",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 3427,
+    "description": "J'ai frotté un poteau."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2922.4
+   },
+   "truth": {
+    "amount": 3427.4,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-059",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 4604,
+    "description": "Une voiture m'a coupé la route et percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4409
+   },
+   "truth": {
+    "amount": 4604,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-060",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1691,
+    "description": "Accident hier soir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1186.4
+   },
+   "truth": {
+    "amount": 1691.4,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-061",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 3264,
+    "description": "Accrochage sur le périphérique."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2772
+   },
+   "truth": {
+    "amount": 2967,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-062",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 5438,
+    "description": "Une voiture m'a coupé la route et percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3988
+   },
+   "truth": {
+    "amount": 4183,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-063",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 430,
+    "description": "On m'a percuté à l'arrêt."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 478,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-064",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 4219,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3869
+   },
+   "truth": {
+    "amount": 4219,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-065",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 1570,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1077
+   },
+   "truth": {
+    "amount": 1427,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-066",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 1878,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1512
+   },
+   "truth": {
+    "amount": 1707,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-067",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 5112,
+    "description": "On m'a percuté à l'arrêt."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3427
+   },
+   "truth": {
+    "amount": 3932,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-068",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 2352,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2157
+   },
+   "truth": {
+    "amount": 2352,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-069",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 1978,
+    "description": "Un chauffard m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1472.75
+   },
+   "truth": {
+    "amount": 1977.75,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-070",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 2733,
+    "description": "On m'a percuté à l'arrêt."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2686.4
+   },
+   "truth": {
+    "amount": 3036.4,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-071",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 826,
+    "description": "I crashed into a fence."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 321.4
+   },
+   "truth": {
+    "amount": 826.4,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-072",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 4828,
+    "description": "On m'a percuté à l'arrêt."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3518.75
+   },
+   "truth": {
+    "amount": 3713.75,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-073",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 4057,
+    "description": "Collision à basse vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2616
+   },
+   "truth": {
+    "amount": 3121,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-074",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 3489,
+    "description": "Une voiture m'a coupé la route et percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3682
+   },
+   "truth": {
+    "amount": 3877,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-075",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 3471,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3121
+   },
+   "truth": {
+    "amount": 3471,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-076",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 3964,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3099
+   },
+   "truth": {
+    "amount": 3604,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-077",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 4026,
+    "description": "Un chauffard m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3464.75
+   },
+   "truth": {
+    "amount": 3659.75,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-078",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 2964,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2614
+   },
+   "truth": {
+    "amount": 2964,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-079",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4666,
+    "description": "I crashed into a fence."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4161
+   },
+   "truth": {
+    "amount": 4666,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-080",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 4565,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4215
+   },
+   "truth": {
+    "amount": 4565,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-081",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 2046,
+    "description": "Un chauffard m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1768
+   },
+   "truth": {
+    "amount": 2273,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-082",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 4554,
+    "description": "Collision à basse vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4049.4
+   },
+   "truth": {
+    "amount": 4554.4,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-083",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 2446,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2523
+   },
+   "truth": {
+    "amount": 2718,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-084",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 2940,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2589.75
+   },
+   "truth": {
+    "amount": 2939.75,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-085",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4139,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3634
+   },
+   "truth": {
+    "amount": 4139,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-086",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 3637,
+    "description": "Collision à basse vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3287
+   },
+   "truth": {
+    "amount": 3637,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-087",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 2012,
+    "description": "Collision à basse vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1198
+   },
+   "truth": {
+    "amount": 1548,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-088",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 3167,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1931.4
+   },
+   "truth": {
+    "amount": 2436.4,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-089",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 5496,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3723
+   },
+   "truth": {
+    "amount": 4228,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-090",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 556,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 505,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-091",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 735,
+    "description": "Collision à basse vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 230.4
+   },
+   "truth": {
+    "amount": 735.4,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-092",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 1482,
+    "description": "Accrochage sur le périphérique."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 789.75
+   },
+   "truth": {
+    "amount": 1139.75,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-093",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 2630,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2435
+   },
+   "truth": {
+    "amount": 2630,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-094",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 1326,
+    "description": "Une voiture m'a coupé la route et percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 669.75
+   },
+   "truth": {
+    "amount": 1019.75,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-095",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 2520,
+    "description": "Accrochage sur le périphérique."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2324.75
+   },
+   "truth": {
+    "amount": 2519.75,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-096",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 5161,
+    "description": "Un chauffard m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4341.75
+   },
+   "truth": {
+    "amount": 4691.75,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-097",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 3793,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3287.75
+   },
+   "truth": {
+    "amount": 3792.75,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-098",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1233,
+    "description": "Accident hier soir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 443.75
+   },
+   "truth": {
+    "amount": 948.75,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-099",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 3509,
+    "description": "Choc en reculant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2685.4
+   },
+   "truth": {
+    "amount": 3190.4,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-100",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 3443,
+    "description": "Un chauffard m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3093
+   },
+   "truth": {
+    "amount": 3443,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-101",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 2697,
+    "description": "I crashed into a fence."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1946.4
+   },
+   "truth": {
+    "amount": 2451.4,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-102",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 2844,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2080.4
+   },
+   "truth": {
+    "amount": 2585.4,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-103",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 5331,
+    "description": "Accident hier soir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3751
+   },
+   "truth": {
+    "amount": 4101,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-104",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 241,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 46.4
+   },
+   "truth": {
+    "amount": 241.4,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-105",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4369,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3864.4
+   },
+   "truth": {
+    "amount": 4369.4,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-106",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6000,
+    "description": "Moteur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-107",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 600,
+    "description": "Moteur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-108",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3200,
+    "description": "The engine is dead."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-109",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-110",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6200,
+    "description": "Panne d'injecteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-111",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3200,
+    "description": "The engine is dead."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-112",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 300,
+    "description": "Plus de démarrage."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-113",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6600,
+    "description": "Courroie usée et cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-114",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4900,
+    "description": "Panne, je n'ai heurté personne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-115",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1800,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-116",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 700,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-117",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3700,
+    "description": "Panne d'injecteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-118",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3800,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-119",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3200,
+    "description": "Panne, je n'ai heurté personne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-120",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1000,
+    "description": "The engine is dead."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-121",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4500,
+    "description": "Panne, je n'ai heurté personne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-122",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2300,
+    "description": "Pompe à huile hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-123",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5500,
+    "description": "Pompe à huile hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-124",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4800,
+    "description": "Panne d'injecteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-125",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6200,
+    "description": "La batterie ne tient plus."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-126",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5000,
+    "description": "Courroie usée et cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-127",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5900,
+    "description": "Boîte automatique en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-128",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2600,
+    "description": "Panne, je n'ai heurté personne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-129",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4000,
+    "description": "The engine is dead."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-130",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Radiateur percé par l'usure."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-131",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 500,
+    "description": "Courroie usée et cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-132",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6700,
+    "description": "The engine is dead."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-133",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4000,
+    "description": "Embrayage à remplacer."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-134",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2300,
+    "description": "Panne d'injecteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-135",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": "Embrayage à remplacer."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-136",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2200,
+    "description": "Embrayage à remplacer."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-137",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5400,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-138",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3000,
+    "description": "Radiateur percé par l'usure."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-139",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4800,
+    "description": "Moteur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-140",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1500,
+    "description": "Pompe à huile hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-141",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3300,
+    "description": "Panne, je n'ai heurté personne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-142",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3400,
+    "description": "Embrayage à remplacer."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-143",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3100,
+    "description": "Courroie usée et cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-144",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1500,
+    "description": "Embrayage à remplacer."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-145",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4900,
+    "description": "Pompe à huile hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-146",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2500,
+    "description": "The engine is dead."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-147",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-03-21",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4500,
+    "description": "La batterie ne tient plus."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-148",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 266,
+    "description": "On m'a percuté à l'arrêt."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-149",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 1104,
+    "description": "On m'a percuté à l'arrêt."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-150",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 1561,
+    "description": "On m'a percuté à l'arrêt."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-151",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 4514,
+    "description": "Un chauffard m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-152",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 1979,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-153",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 3073,
+    "description": "Accident hier soir."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-154",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 1705,
+    "description": "Une voiture m'a coupé la route et percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-155",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 3213,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-156",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 2301,
+    "description": "Choc en reculant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-157",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 3428,
+    "description": "Accrochage sur le périphérique."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-158",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 949,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-159",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4491,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4490.75,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-160",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 3581,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3581.4,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-161",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 4779,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4779,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-162",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 4387,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4386.75,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-163",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 1593,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1592.75,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-164",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 3511,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3511,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-165",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 1876,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1876.4,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-166",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 3512,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3512,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-167",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 3576,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3576,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-168",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 2310,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2309.75,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-169",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 2845,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2844.75,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-170",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 1613,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1613,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-171",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 720,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 719.75,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-172",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 1378,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1378,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-173",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 1033,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1033.4,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-174",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 2337,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2337,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-175",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 2170,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2170.4,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-176",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 4155,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4154.75,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-177",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 4096,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4096,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-178",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 520,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 520,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-179",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 3782,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3782,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-180",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 3679,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3679,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-181",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 4220,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4220.4,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-182",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 872,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 872,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-183",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 4620,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4620,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-184",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 2375,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2375,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-185",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 385,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 384.75,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-186",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 630,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 630,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-187",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 4064,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4064,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-188",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 3056,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3056,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-189",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 3636,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3636,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-190",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 2205,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2205,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-191",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 1272,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1272,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-192",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Le choc a tué le moteur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-193",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "J'ai heurté un chien, radiateur cassé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-194",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Panne depuis l'accident de mardi."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-195",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Embrayage cassé dans la collision."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-196",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Battery died when he hit me."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-197",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Percuté, puis voyant moteur allumé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-198",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "À voir."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-199",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Je vous appelle."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-200",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Ça recommence."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-201",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 1624,
+    "description": "Moteur cassé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1624,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-202",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 3134,
+    "description": "Panne de turbo."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3134.4,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-203",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 595,
+    "description": "Surchauffe."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 595,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-204",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1625,
+    "description": "Gearbox failure."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1625,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-205",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 2407,
+    "description": "L'alternateur est mort."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2407,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-206",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-09",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-207",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-20",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-208",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-04-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-209",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2027-01-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-210",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-211",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-212",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-213",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-214",
+   "why": "Police inconnue",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-404",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-215",
+   "why": "Sinistre habitation",
+   "files": [],
+   "claim": {
+    "domain": "home",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-216",
+   "why": "Responsabilité civile",
+   "files": [],
+   "claim": {
+    "domain": "liability",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-217",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-218",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-219",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-220",
+   "why": "PDF cassé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-221",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4195,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4195,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-222",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 2152,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2152.4,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-223",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 4762,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4762,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-224",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 2472,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2471.75,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-225",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 3704,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3704.4,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-226",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 4204,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4204.4,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-227",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 3521,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3521.4,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-228",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 1958,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1958,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-229",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 3283,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3283,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-230",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 2234,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2234,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-231",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 2135,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2135,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-232",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-233",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-234",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-235",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-236",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 2155,
+    "description": "On m'a heurté du côté droit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2155,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-237",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 1592,
+    "description": "Embouti à l'arrière."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1592.4,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-238",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 2820,
+    "description": "Choc à l'avant contre un mur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2819.75,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-239",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1737,
+    "description": "Collision, porte passager."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1737,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-240",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 7388,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1055.4,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-241",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 22284,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3183.4,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-242",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 8086,
+    "description": "I crashed into a fence."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4043,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-243",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 6336,
+    "description": "On m'a percuté à l'arrêt."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3727,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-244",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 3553,
+    "description": "Un chauffard m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2090,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-245",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 7678,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3839,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-246",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 3944,
+    "description": "Une voiture m'a coupé la route et percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1127,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-247",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 5840,
+    "description": "Choc en reculant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3435,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-248",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 7988,
+    "description": "Accident hier soir."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4698.75,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-249",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 6709,
+    "description": "I crashed into a fence."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1916.75,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-250",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 7071,
+    "description": "On m'a percuté à l'arrêt."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3535.4,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-251",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 3718,
+    "description": "Un chauffard m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1858.75,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-252",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 6921,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4071,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-253",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 7313,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4302,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-254",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1620,
+    "description": "J'ai touché un plot."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 462.75,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-255",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 4821,
+    "description": "Une voiture m'a coupé la route et percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2410.4,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-256",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 3372,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1983.75,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-257",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 3651,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2147.75,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-258",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 3197,
+    "description": "J'ai frotté un poteau."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 456.75,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-259",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 7693,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2198,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-260",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 1732,
+    "description": "Choc en reculant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 866,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-261",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 7340,
+    "description": "J'ai frotté un poteau."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2097,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-262",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 4732,
+    "description": "Collision à basse vitesse."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4731.75,
+    "date": "2025-10-30"
+   }
+  },
+  {
+   "claim_id": "LA-263",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 3808,
+    "description": "Choc en reculant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3807.75,
+    "date": "2025-10-30"
+   }
+  },
+  {
+   "claim_id": "LA-264",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1521,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1521.4,
+    "date": "2025-10-30"
+   }
+  },
+  {
+   "claim_id": "LA-265",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 1489,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1488.75,
+    "date": "2025-10-30"
+   }
+  },
+  {
+   "claim_id": "LA-266",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 410,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 409.75,
+    "date": "2025-10-30"
+   }
+  },
+  {
+   "claim_id": "LA-267",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 1380,
+    "description": "Choc en reculant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1379.75,
+    "date": "2025-10-30"
+   }
+  },
+  {
+   "claim_id": "LA-268",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4145,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4145.4,
+    "date": "2025-10-30"
+   }
+  },
+  {
+   "claim_id": "LA-269",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 4441,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4441,
+    "date": "2025-10-30"
+   }
+  },
+  {
+   "claim_id": "LA-270",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 4469,
+    "description": "Choc en reculant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4469,
+    "date": "2025-10-30"
+   }
+  },
+  {
+   "claim_id": "LA-271",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 1850,
+    "description": "J'ai frotté un poteau."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1850.4,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-272",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 1026,
+    "description": "J'ai dérapé dans un virage et tapé un arbre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1026,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-273",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1393,
+    "description": "Une voiture m'a coupé la route et percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1393.4,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-274",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 1548,
+    "description": "Accrochage sur le périphérique."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1548,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-275",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 1169,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1169,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-276",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 1995,
+    "description": "Accident hier soir."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1995,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-277",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 3604,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3604,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-278",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 2132,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2131.75,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-279",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 2815,
+    "description": "Une voiture m'a coupé la route et percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2815,
+    "date": "2025-10-30"
+   }
+  },
+  {
+   "claim_id": "LA-280",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 2345,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2345.4,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-281",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 512,
+    "description": "Merci de votre aide."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 512,
+    "date": "2025-10-30"
+   }
+  },
+  {
+   "claim_id": "LA-282",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4375,
+    "description": "Un chauffard m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4374.75,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-283",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4601,
+    "description": "Un chauffard m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4601.4,
+    "date": "2025-10-30"
+   }
+  },
+  {
+   "claim_id": "LA-284",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 739,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 738.75,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-285",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 3026,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3026,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-286",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 2192,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2192.4,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-287",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4540,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4540.4,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-288",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 2712,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2712,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-289",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 2180,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2179.75,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-290",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1691,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1690.75,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-291",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 1665,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1665,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-292",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 3143,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3142.75,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-293",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 1422,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1422,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-294",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 4686,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1171.4,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-295",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 1812,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 453,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-296",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 10430,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2607.4,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-297",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 3792,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 948,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-298",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 10078,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2519.4,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-299",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 7456,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1864,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-300",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 1747,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 436.75,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-301",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 17932,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4483,
+    "date": "2025-05-05"
+   }
+  },
+  {
+   "claim_id": "LA-302",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 2236,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-303",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 1736,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-304",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 4237,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-305",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 3565,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-306",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 2668,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "LA-307",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 297,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 297.4,
+    "date": "2028-12-01"
+   }
+  },
+  {
+   "claim_id": "LA-308",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 2387,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2387,
+    "date": "2028-12-01"
+   }
+  },
+  {
+   "claim_id": "LA-309",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 3676,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3676,
+    "date": "2028-12-01"
+   }
+  },
+  {
+   "claim_id": "LA-310",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 4114,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4114,
+    "date": "2028-12-01"
+   }
+  },
+  {
+   "claim_id": "LA-311",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 880,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2641,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-312",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 1437,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4311,
+    "date": "2026-01-12"
+   }
+  },
+  {
+   "claim_id": "LA-313",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 1298,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3892.75,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-314",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 1277,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3832.4,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-315",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 1108,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3324,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-316",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 4682,
+    "description": "On m'a volé la voiture, je l'ai retrouvée accidentée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4682,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-317",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2026-06-18",
+    "incident_type": "collision",
+    "amount_eur": 2729,
+    "description": "Choc en sortant de soirée, j'avais bu quelques verres."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2729,
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "claim_id": "LA-318",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 3590,
+    "description": "J'ai provoqué l'accident volontairement."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3590,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-319",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 3140,
+    "description": "Accident, je n'ai pas le permis."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3140,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-320",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 3919,
+    "description": "I was drunk and hit a wall."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3919.4,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-321",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 2268,
+    "description": "Collision avec une voiture de police que je fuyais."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2268,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-322",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2025-12-24",
+    "incident_type": "collision",
+    "amount_eur": 1111,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 605.75
+   },
+   "truth": {
+    "amount": 1110.75,
+    "date": "2025-12-29"
+   }
+  },
+  {
+   "claim_id": "LA-323",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-3",
+    "incident_date": "2027-04-02",
+    "incident_type": "collision",
+    "amount_eur": 2918,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2723
+   },
+   "truth": {
+    "amount": 2918,
+    "date": "2027-04-06"
+   }
+  },
+  {
+   "claim_id": "LA-324",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 1732,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1381.75
+   },
+   "truth": {
+    "amount": 1731.75,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-325",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 1533,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1183
+   },
+   "truth": {
+    "amount": 1533,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-326",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-2",
+    "incident_date": "2026-11-19",
+    "incident_type": "collision",
+    "amount_eur": 2231,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1725.75
+   },
+   "truth": {
+    "amount": 2230.75,
+    "date": "2026-11-19"
+   }
+  },
+  {
+   "claim_id": "LA-327",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-07-30",
+    "incident_type": "collision",
+    "amount_eur": 1523,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1172.75
+   },
+   "truth": {
+    "amount": 1522.75,
+    "date": "2026-08-02"
+   }
+  },
+  {
+   "claim_id": "LA-328",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "SK-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 3383,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3033
+   },
+   "truth": {
+    "amount": 3383,
+    "date": "2026-01-12"
+   }
+  }
+ ]
+}

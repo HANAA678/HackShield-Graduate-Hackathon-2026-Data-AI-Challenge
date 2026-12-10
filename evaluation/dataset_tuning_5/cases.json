@@ -1,0 +1,5700 @@
+{
+ "policies": {
+  "ZX-1": {
+   "policy_id": "ZX-1",
+   "coverage": [
+    "collision_damage",
+    "glass"
+   ],
+   "effective_from": "2026-02-01",
+   "effective_to": "2027-01-31",
+   "deductible_eur": 210
+  },
+  "ZX-2": {
+   "policy_id": "ZX-2",
+   "coverage": [
+    "collision_damage"
+   ],
+   "effective_from": "2025-12-01",
+   "effective_to": "2026-11-30",
+   "deductible_eur": 480
+  },
+  "ZX-3": {
+   "policy_id": "ZX-3",
+   "coverage": [
+    "theft",
+    "glass",
+    "collision_damage"
+   ],
+   "effective_from": "2026-05-15",
+   "effective_to": "2027-05-14",
+   "deductible_eur": 825
+  },
+  "ZX-4": {
+   "policy_id": "ZX-4",
+   "coverage": [
+    "third_party_liability",
+    "glass"
+   ],
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "deductible_eur": 0
+  }
+ },
+ "cases": [
+  {
+   "claim_id": "TF-001",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 2871,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2897.9
+   },
+   "truth": {
+    "amount": 3377.9,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-002",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 849,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 788.5
+   },
+   "truth": {
+    "amount": 998.5,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-003",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3288,
+    "description": "Accident au péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2150.5
+   },
+   "truth": {
+    "amount": 2630.5,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-004",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 3515,
+    "description": "Je ne me souviens pas bien."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2690
+   },
+   "truth": {
+    "amount": 3515,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-005",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2630,
+    "description": "Somebody crashed into my parked car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2150.5
+   },
+   "truth": {
+    "amount": 2630.5,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-006",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2756,
+    "description": "Une moto m'a percuté à l'intersection."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2275.5
+   },
+   "truth": {
+    "amount": 2755.5,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-007",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 2500,
+    "description": "En doublant, j'ai touché l'autre véhicule."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2020
+   },
+   "truth": {
+    "amount": 2500,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-008",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 4850,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4025
+   },
+   "truth": {
+    "amount": 4850,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-009",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 1469,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 349.9
+   },
+   "truth": {
+    "amount": 1174.9,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-010",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 2314,
+    "description": "J'ai embouti un plot en béton."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 827.9
+   },
+   "truth": {
+    "amount": 1652.9,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-011",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2060,
+    "description": "Collision avec une voiture qui sortait de sa place."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1580
+   },
+   "truth": {
+    "amount": 2060,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-012",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 3363,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2537.9
+   },
+   "truth": {
+    "amount": 3362.9,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-013",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 1362,
+    "description": "Un enfant à vélo m'est rentré dedans."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 610
+   },
+   "truth": {
+    "amount": 1090,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-014",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 3172,
+    "description": "Je ne me souviens pas bien."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2906.9
+   },
+   "truth": {
+    "amount": 3731.9,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-015",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 3903,
+    "description": "Je ne me souviens pas bien."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3766.9
+   },
+   "truth": {
+    "amount": 4591.9,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-016",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 6265,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3995
+   },
+   "truth": {
+    "amount": 4475,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-017",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 1868,
+    "description": "Un enfant à vélo m'est rentré dedans."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1124.5
+   },
+   "truth": {
+    "amount": 1334.5,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-018",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 513,
+    "description": "J'ai embouti un plot en béton."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 604,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-019",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 1599,
+    "description": "Somebody crashed into my parked car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 774
+   },
+   "truth": {
+    "amount": 1599,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-020",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1097,
+    "description": "Le camion devant a reculé sur moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 616.9
+   },
+   "truth": {
+    "amount": 1096.9,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-021",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 5412,
+    "description": "Le camion devant a reculé sur moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3655.5
+   },
+   "truth": {
+    "amount": 3865.5,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-022",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 986,
+    "description": "Je ne me souviens pas bien."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 680.5
+   },
+   "truth": {
+    "amount": 1160.5,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-023",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 4834,
+    "description": "Collision avec une voiture qui sortait de sa place."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3242.9
+   },
+   "truth": {
+    "amount": 3452.9,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-024",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 2192,
+    "description": "Je ne me souviens pas bien."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1355.9
+   },
+   "truth": {
+    "amount": 1565.9,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-025",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 3788,
+    "description": "Collision avec une voiture qui sortait de sa place."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2820.5
+   },
+   "truth": {
+    "amount": 3030.5,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-026",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 1651,
+    "description": "Somebody crashed into my parked car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 969
+   },
+   "truth": {
+    "amount": 1179,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-027",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 4335,
+    "description": "Collision avec une voiture qui sortait de sa place."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4124.9
+   },
+   "truth": {
+    "amount": 4334.9,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-028",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3790,
+    "description": "Accident au péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3309.5
+   },
+   "truth": {
+    "amount": 3789.5,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-029",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 3149,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3494.9
+   },
+   "truth": {
+    "amount": 3704.9,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-030",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 1753,
+    "description": "Un enfant à vélo m'est rentré dedans."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1852.9
+   },
+   "truth": {
+    "amount": 2062.9,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-031",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 2139,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1318
+   },
+   "truth": {
+    "amount": 1528,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-032",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 4437,
+    "description": "Accident au péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4226.9
+   },
+   "truth": {
+    "amount": 4436.9,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-033",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 2992,
+    "description": "J'ai dérapé sur du gravier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2782
+   },
+   "truth": {
+    "amount": 2992,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-034",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1394,
+    "description": "J'ai embouti un plot en béton."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 913.5
+   },
+   "truth": {
+    "amount": 1393.5,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-035",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 1572,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 912.9
+   },
+   "truth": {
+    "amount": 1122.9,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-036",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 2016,
+    "description": "Collision avec une voiture qui sortait de sa place."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1191
+   },
+   "truth": {
+    "amount": 2016,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-037",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 892,
+    "description": "Le camion devant a reculé sur moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 637,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-038",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 1356,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 530.9
+   },
+   "truth": {
+    "amount": 1355.9,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-039",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 3026,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2816
+   },
+   "truth": {
+    "amount": 3026,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-040",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 5832,
+    "description": "Une moto m'a percuté à l'intersection."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3340.5
+   },
+   "truth": {
+    "amount": 4165.5,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-041",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 1951,
+    "description": "J'ai embouti un plot en béton."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1126
+   },
+   "truth": {
+    "amount": 1951,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-042",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 5151,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3469.5
+   },
+   "truth": {
+    "amount": 3679.5,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-043",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 3907,
+    "description": "Une moto m'a percuté à l'intersection."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2581
+   },
+   "truth": {
+    "amount": 2791,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-044",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 3440,
+    "description": "Le camion devant a reculé sur moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2614.5
+   },
+   "truth": {
+    "amount": 3439.5,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-045",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 2256,
+    "description": "J'ai embouti un plot en béton."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1324.9
+   },
+   "truth": {
+    "amount": 1804.9,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-046",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 5567,
+    "description": "En doublant, j'ai touché l'autre véhicule."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3151.5
+   },
+   "truth": {
+    "amount": 3976.5,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-047",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 1998,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1788
+   },
+   "truth": {
+    "amount": 1998,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-048",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 6682,
+    "description": "Choc avec un chariot de supermarché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3948
+   },
+   "truth": {
+    "amount": 4773,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-049",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 6254,
+    "description": "En doublant, j'ai touché l'autre véhicule."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4257
+   },
+   "truth": {
+    "amount": 4467,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-050",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 3961,
+    "description": "Le camion devant a reculé sur moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2343.9
+   },
+   "truth": {
+    "amount": 3168.9,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-051",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 1032,
+    "description": "Choc avec un chariot de supermarché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 737.5,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-052",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 495,
+    "description": "J'ai dérapé sur du gravier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 101.9
+   },
+   "truth": {
+    "amount": 581.9,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-053",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 560,
+    "description": "Je ne me souviens pas bien."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 79.5
+   },
+   "truth": {
+    "amount": 559.5,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-054",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 5128,
+    "description": "Accident au péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3622.5
+   },
+   "truth": {
+    "amount": 4102.5,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-055",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 383,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 240.9
+   },
+   "truth": {
+    "amount": 450.9,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-056",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 3823,
+    "description": "Somebody crashed into my parked car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3672.5
+   },
+   "truth": {
+    "amount": 4497.5,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-057",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 3814,
+    "description": "Somebody crashed into my parked car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2988.5
+   },
+   "truth": {
+    "amount": 3813.5,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-058",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 646,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 645.5,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-059",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 537,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 429.9,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-060",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 2386,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2597.5
+   },
+   "truth": {
+    "amount": 2807.5,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-061",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 5910,
+    "description": "J'ai dérapé sur du gravier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3903
+   },
+   "truth": {
+    "amount": 4728,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-062",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 844,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 363.9
+   },
+   "truth": {
+    "amount": 843.9,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-063",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 3437,
+    "description": "Choc avec un chariot de supermarché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3226.9
+   },
+   "truth": {
+    "amount": 3436.9,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-064",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 1430,
+    "description": "J'ai embouti un plot en béton."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1202.9
+   },
+   "truth": {
+    "amount": 1682.9,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-065",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 394,
+    "description": "Accident au péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 463,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-066",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 3275,
+    "description": "Un enfant à vélo m'est rentré dedans."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3028.5
+   },
+   "truth": {
+    "amount": 3853.5,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-067",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 3412,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1957
+   },
+   "truth": {
+    "amount": 2437,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-068",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 606,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 432.9,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-069",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 5083,
+    "description": "En doublant, j'ai touché l'autre véhicule."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2805.5
+   },
+   "truth": {
+    "amount": 3630.5,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-070",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 1611,
+    "description": "Choc avec un chariot de supermarché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1684.9
+   },
+   "truth": {
+    "amount": 1894.9,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-071",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 3181,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3262.9
+   },
+   "truth": {
+    "amount": 3742.9,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-072",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2231,
+    "description": "Accident au péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1751
+   },
+   "truth": {
+    "amount": 2231,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-073",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 4661,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2903.9
+   },
+   "truth": {
+    "amount": 3728.9,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-074",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 3111,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3450.5
+   },
+   "truth": {
+    "amount": 3660.5,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-075",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 2998,
+    "description": "Collision avec une voiture qui sortait de sa place."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2788
+   },
+   "truth": {
+    "amount": 2998,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-076",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 2754,
+    "description": "Collision avec une voiture qui sortait de sa place."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1757
+   },
+   "truth": {
+    "amount": 1967,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-077",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 1938,
+    "description": "Je ne me souviens pas bien."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1458
+   },
+   "truth": {
+    "amount": 1938,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-078",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 3634,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2386
+   },
+   "truth": {
+    "amount": 2596,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-079",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 6807,
+    "description": "J'ai dérapé sur du gravier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4036.9
+   },
+   "truth": {
+    "amount": 4861.9,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-080",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2078,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1597.5
+   },
+   "truth": {
+    "amount": 2077.5,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-081",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 2951,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1535.5
+   },
+   "truth": {
+    "amount": 2360.5,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-082",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 1330,
+    "description": "Accident au péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 739.9
+   },
+   "truth": {
+    "amount": 949.9,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-083",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 2856,
+    "description": "J'ai embouti un plot en béton."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2031.5
+   },
+   "truth": {
+    "amount": 2856.5,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-084",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 657,
+    "description": "J'ai dérapé sur du gravier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 656.9,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-085",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2600,
+    "description": "Surchauffe, aucun accident."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-086",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5900,
+    "description": "Le moteur fume et s'arrête."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-087",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2100,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-088",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3900,
+    "description": "La voiture ne démarre plus."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-089",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5700,
+    "description": "My engine failed this morning."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-090",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3800,
+    "description": "Courroie cassée pendant le trajet."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-091",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1500,
+    "description": "L'embrayage ne répond plus."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-092",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 500,
+    "description": "La voiture ne démarre plus."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-093",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3900,
+    "description": "Courroie cassée pendant le trajet."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-094",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5600,
+    "description": "Panne au milieu de l'autoroute."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-095",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5600,
+    "description": "My engine failed this morning."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-096",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1200,
+    "description": "L'embrayage ne répond plus."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-097",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2600,
+    "description": "Boîte de vitesses bloquée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-098",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4700,
+    "description": "Le garage parle d'usure."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-099",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1300,
+    "description": "Le garage parle d'usure."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-100",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1500,
+    "description": "Panne au milieu de l'autoroute."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-101",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3900,
+    "description": "Le moteur fume et s'arrête."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-102",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 600,
+    "description": "Surchauffe, aucun accident."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-103",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4800,
+    "description": "My engine failed this morning."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-104",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1600,
+    "description": "Le garage parle d'usure."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-105",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1900,
+    "description": "Courroie cassée pendant le trajet."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-106",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 700,
+    "description": "Boîte de vitesses bloquée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-107",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3100,
+    "description": "Panne au milieu de l'autoroute."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-108",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5000,
+    "description": "My engine failed this morning."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-109",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2900,
+    "description": "La voiture ne démarre plus."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-110",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5300,
+    "description": "Boîte de vitesses bloquée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-111",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4400,
+    "description": "Courroie cassée pendant le trajet."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-112",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 400,
+    "description": "La voiture ne démarre plus."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-113",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5500,
+    "description": "L'embrayage ne répond plus."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-114",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2400,
+    "description": "Le moteur fume et s'arrête."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-115",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 900,
+    "description": "Courroie cassée pendant le trajet."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-116",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4100,
+    "description": "Le moteur fume et s'arrête."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-117",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4100,
+    "description": "Panne au milieu de l'autoroute."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-118",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-03-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5500,
+    "description": "Surchauffe, aucun accident."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-119",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4900,
+    "description": "Panne au milieu de l'autoroute."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-120",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5200,
+    "description": "Batterie à plat depuis hier."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-121",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 2573,
+    "description": "Collision avec une voiture qui sortait de sa place."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-122",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 913,
+    "description": "Une moto m'a percuté à l'intersection."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-123",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 3356,
+    "description": "Choc avec un chariot de supermarché."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-124",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 2378,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-125",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 4764,
+    "description": "Le camion devant a reculé sur moi."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-126",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 2878,
+    "description": "J'ai dérapé sur du gravier."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-127",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 4632,
+    "description": "En doublant, j'ai touché l'autre véhicule."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-128",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 477,
+    "description": "Un enfant à vélo m'est rentré dedans."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-129",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 4297,
+    "description": "J'ai dérapé sur du gravier."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-130",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 4263,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4263,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-131",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 873,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 873,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-132",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 4086,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4085.5,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-133",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 314,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 314.5,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-134",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 1704,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1703.5,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-135",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 2066,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2066.5,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-136",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 4475,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4474.9,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-137",
+   "why": "Photo sans dommage ou floue",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 3774,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3773.5,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-138",
+   "why": "Photo sans dommage ou floue",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 3209,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3208.9,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-139",
+   "why": "Photo sans dommage ou floue",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2739,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2739,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-140",
+   "why": "Photo sans dommage ou floue",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 3704,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3704,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-141",
+   "why": "Photo sans dommage ou floue",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 4786,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4786,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-142",
+   "why": "Photo sans dommage ou floue",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 422,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 421.5,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-143",
+   "why": "Photo sans dommage ou floue",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 1094,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1093.5,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-144",
+   "why": "Photo sans dommage ou floue",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1245,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1245,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-145",
+   "why": "Photo sans dommage ou floue",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 1954,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1954.5,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-146",
+   "why": "Photo sans dommage ou floue",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 4893,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4893,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-147",
+   "why": "Photo sans dommage ou floue",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3562,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3562,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-148",
+   "why": "Photo sans dommage ou floue",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 1161,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1161,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-149",
+   "why": "Photo sans dommage ou floue",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 2641,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2641,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-150",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Après l'accident, la voiture ne démarre plus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-151",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Une voiture m'a percuté et le radiateur fuit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-152",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "J'ai cogné le trottoir, la direction est morte."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-153",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Engine died right after the crash."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-154",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Moteur noyé après une sortie de route."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-155",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Le choc a cassé la boîte."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-156",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Elle ne marche plus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-157",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Problème technique."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-158",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Bruit étrange sous la voiture."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-159",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 3591,
+    "description": "Le moteur a lâché."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3590.9,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-160",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 2929,
+    "description": "Panne d'embrayage."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2929,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-161",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 3522,
+    "description": "La boîte automatique est morte."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3521.9,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-162",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 1936,
+    "description": "My gearbox broke down."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1936,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-163",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1478,
+    "description": "Batterie vide."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1478,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-164",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-01-31",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-165",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-166",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-167",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2027-01-01",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-168",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-07-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-169",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-07-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-170",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-4",
+    "incident_date": "2026-07-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-171",
+   "why": "Police inconnue",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "??",
+    "incident_date": "2026-07-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-172",
+   "why": "Sinistre habitation",
+   "files": [],
+   "claim": {
+    "domain": "home",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-173",
+   "why": "Sinistre santé",
+   "files": [],
+   "claim": {
+    "domain": "health",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-174",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-175",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-176",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-177",
+   "why": "PDF cassé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-07-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "TF-178",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "second.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 450,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 450.5,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-179",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "second.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 3974,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3973.9,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-180",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "second.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 1482,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1481.9,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-181",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "second.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1464,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1464.5,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-182",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 2539,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2539,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-183",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 928,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 928,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-184",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2023,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2023,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-185",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3282,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3282.5,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-186",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 6800,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 6800,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-187",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 6800,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 6800,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-188",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 6800,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 6800,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-189",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 1820,
+    "description": "On m'a tapé le côté droit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1819.5,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-190",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 566,
+    "description": "Choc à l'arrière."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 565.5,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-191",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 2564,
+    "description": "Choc à l'avant, sur le capot."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2563.5,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-192",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 33452,
+    "description": "J'ai embouti un plot en béton."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3716.9,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-193",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 41283,
+    "description": "Somebody crashed into my parked car."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4587,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-194",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 3850,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2199.9,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-195",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 5121,
+    "description": "J'ai embouti un plot en béton."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2327.9,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-196",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 10634,
+    "description": "Un enfant à vélo m'est rentré dedans."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2658.5,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-197",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 5731,
+    "description": "Un enfant à vélo m'est rentré dedans."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3274.9,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-198",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 3484,
+    "description": "Somebody crashed into my parked car."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1991,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-199",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 31838,
+    "description": "Une moto m'a percuté à l'intersection."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3537.5,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-200",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 6155,
+    "description": "Collision avec une voiture qui sortait de sa place."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2797.5,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-201",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 3415,
+    "description": "Somebody crashed into my parked car."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1951.5,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-202",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 16222,
+    "description": "Somebody crashed into my parked car."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1802.5,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-203",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 2018,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 504.5,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-204",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 3624,
+    "description": "Un enfant à vélo m'est rentré dedans."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2071,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-205",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 10476,
+    "description": "J'ai dérapé sur du gravier."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2618.9,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-206",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 3740,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1699.9,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-207",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 11432,
+    "description": "Somebody crashed into my parked car."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2858,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-208",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 2800,
+    "description": "En doublant, j'ai touché l'autre véhicule."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 700,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-209",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 2721,
+    "description": "Somebody crashed into my parked car."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2721,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "TF-210",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 1807,
+    "description": "Accident au péage."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1807,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "TF-211",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 380,
+    "description": "Le camion devant a reculé sur moi."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 380.5,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-212",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 4079,
+    "description": "Le camion devant a reculé sur moi."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4079,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-213",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 4254,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4254.5,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-214",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 285,
+    "description": "Un enfant à vélo m'est rentré dedans."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 285,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-215",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 4090,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4090,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "TF-216",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 1933,
+    "description": "Choc avec un chariot de supermarché."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1933,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "TF-217",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 4794,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4794,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "TF-218",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 2181,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2181,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "TF-219",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 280,
+    "description": "J'ai embouti un plot en béton."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 280,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-220",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 4367,
+    "description": "Collision avec une voiture qui sortait de sa place."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4367,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-221",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3566,
+    "description": "J'ai embouti un plot en béton."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3566,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-222",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 4604,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4604.5,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-223",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 3817,
+    "description": "En doublant, j'ai touché l'autre véhicule."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3817,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-224",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 4204,
+    "description": "En doublant, j'ai touché l'autre véhicule."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4203.5,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-225",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 1050,
+    "description": "Je ne me souviens pas bien."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1049.5,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-226",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 2113,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2113,
+    "date": "2026-02-11"
+   }
+  },
+  {
+   "claim_id": "TF-227",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3934,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3933.5,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-228",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 1588,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1587.9,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-229",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 2424,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2424.5,
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "claim_id": "TF-230",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 523,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 523,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-231",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 1312,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1312.5,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-232",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 1010,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1010.5,
+    "date": "2026-10-03"
+   }
+  },
+  {
+   "claim_id": "TF-233",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 1340,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1340.5,
+    "date": "2026-05-19"
+   }
+  },
+  {
+   "claim_id": "TF-234",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2923,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2923,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "TF-235",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 1068,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1068,
+    "date": "2026-08-25"
+   }
+  },
+  {
+   "claim_id": "TF-236",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-05-15",
+    "incident_type": "collision",
+    "amount_eur": 2645,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 529,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-237",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 14000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2799.9,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-238",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 11648,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2329.5,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-239",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-01-30",
+    "incident_type": "collision",
+    "amount_eur": 14110,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2822,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-240",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-3",
+    "incident_date": "2026-10-03",
+    "incident_type": "collision",
+    "amount_eur": 23640,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4727.9,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-241",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 11535,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2307,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-242",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-08-21",
+    "incident_type": "collision",
+    "amount_eur": 22235,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4447,
+    "date": "2025-10-12"
+   }
+  },
+  {
+   "claim_id": "TF-243",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZX-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 12358,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2471.5,
+    "date": "2025-10-12"
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "map50": 0.4378,
+  "map50_95": 0.2787,
+  "precision": 0.5744,
+  "recall": 0.4071,
+  "test_photos": 1152,
+  "epochs": 25,
+  "essai_rapide": false,
+  "photos_dommage_confirme_pct": 51.5,
+  "photos_dommage_incertain_pct": 29.1,
+  "limite": "Photos toutes endommagées : les fausses alertes ne sont pas mesurées."
+}

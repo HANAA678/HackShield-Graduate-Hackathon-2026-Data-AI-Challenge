@@ -1,0 +1,4 @@
+Invoice
+Date: 25 mars 2027
+Zone endommagée : porte gauche
+Total due: 3400 EUR

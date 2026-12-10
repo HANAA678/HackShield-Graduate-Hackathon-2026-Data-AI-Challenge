@@ -1,0 +1,59 @@
+{
+  "dossiers": 291,
+  "resultats": {
+    "Système complet": {
+      "decision": 273,
+      "route": 272,
+      "graves": 0,
+      "automatiques": 129
+    },
+    "Sans lecture du récit": {
+      "decision": 258,
+      "route": 257,
+      "graves": 15,
+      "automatiques": 144
+    },
+    "Sans la photo": {
+      "decision": 186,
+      "route": 175,
+      "graves": 0,
+      "automatiques": 42
+    },
+    "Sans le devis": {
+      "decision": 186,
+      "route": 124,
+      "graves": 0,
+      "automatiques": 42
+    },
+    "Premier document seulement": {
+      "decision": 264,
+      "route": 263,
+      "graves": 9,
+      "automatiques": 138
+    },
+    "Sans comparaison des zones": {
+      "decision": 261,
+      "route": 259,
+      "graves": 12,
+      "automatiques": 141
+    },
+    "Sans contradictions ni fraude": {
+      "decision": 200,
+      "route": 187,
+      "graves": 73,
+      "automatiques": 202
+    },
+    "Arbitre fautif, avec contrôle": {
+      "decision": 273,
+      "route": 211,
+      "graves": 0,
+      "automatiques": 129
+    },
+    "Arbitre fautif, sans contrôle": {
+      "decision": 172,
+      "route": 172,
+      "graves": 119,
+      "automatiques": 266
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Courbes et comparaisons, pour l evaluation seulement
+matplotlib
+scikit-learn

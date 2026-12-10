@@ -1,0 +1,7505 @@
+{
+ "policies": {
+  "ZL-1": {
+   "policy_id": "ZL-1",
+   "coverage": [
+    "collision_damage",
+    "theft"
+   ],
+   "effective_from": "2026-01-20",
+   "effective_to": "2027-01-19",
+   "deductible_eur": 410
+  },
+  "ZL-2": {
+   "policy_id": "ZL-2",
+   "coverage": [
+    "collision_damage"
+   ],
+   "effective_from": "2025-11-05",
+   "effective_to": "2026-11-04",
+   "deductible_eur": 180
+  },
+  "ZL-3": {
+   "policy_id": "ZL-3",
+   "coverage": [
+    "glass",
+    "collision_damage"
+   ],
+   "effective_from": "2026-04-02",
+   "effective_to": "2027-04-01",
+   "deductible_eur": 650
+  },
+  "ZL-4": {
+   "policy_id": "ZL-4",
+   "coverage": [
+    "theft"
+   ],
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "deductible_eur": 120
+  }
+ },
+ "cases": [
+  {
+   "claim_id": "KR-001",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 5642,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3690
+   },
+   "truth": {
+    "amount": 4340,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-002",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 3282,
+    "description": "Un bus m'a accroché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1874.4
+   },
+   "truth": {
+    "amount": 2524.4,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-003",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 1867,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 786.4
+   },
+   "truth": {
+    "amount": 1436.4,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-004",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 2007,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1580
+   },
+   "truth": {
+    "amount": 2230,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-005",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 2710,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2831
+   },
+   "truth": {
+    "amount": 3011,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-006",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 2855,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2762
+   },
+   "truth": {
+    "amount": 3172,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-007",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 584,
+    "description": "Une moto m'est rentrée dedans."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 449.4,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-008",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3518,
+    "description": "Collision au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2867.75
+   },
+   "truth": {
+    "amount": 3517.75,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-009",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2913,
+    "description": "Collision au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2061
+   },
+   "truth": {
+    "amount": 2241,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-010",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 310,
+    "description": "Someone hit my car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 164.75
+   },
+   "truth": {
+    "amount": 344.75,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-011",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 3682,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2937
+   },
+   "truth": {
+    "amount": 3347,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-012",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 780,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 190
+   },
+   "truth": {
+    "amount": 600,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-013",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 2766,
+    "description": "J'ai heurté un poteau en manœuvrant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2356
+   },
+   "truth": {
+    "amount": 2766,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-014",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 2848,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2754
+   },
+   "truth": {
+    "amount": 3164,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-015",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 3268,
+    "description": "J'ai glissé sur le verglas et percuté un trottoir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3087.75
+   },
+   "truth": {
+    "amount": 3267.75,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-016",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 2046,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1636
+   },
+   "truth": {
+    "amount": 2046,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-017",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 805,
+    "description": "J'ai heurté un poteau en manœuvrant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 484.4
+   },
+   "truth": {
+    "amount": 894.4,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-018",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3510,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2541
+   },
+   "truth": {
+    "amount": 3191,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-019",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 3578,
+    "description": "Un bus m'a accroché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2572.4
+   },
+   "truth": {
+    "amount": 2752.4,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-020",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 1257,
+    "description": "Collision au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 746.4
+   },
+   "truth": {
+    "amount": 1396.4,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-021",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 2201,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1821
+   },
+   "truth": {
+    "amount": 2001,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-022",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1155,
+    "description": "Collision au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 708.75
+   },
+   "truth": {
+    "amount": 888.75,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-023",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 2417,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1449
+   },
+   "truth": {
+    "amount": 1859,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-024",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 2661,
+    "description": "J'ai glissé sur le verglas et percuté un trottoir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2011
+   },
+   "truth": {
+    "amount": 2661,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-025",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 3686,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3445.4
+   },
+   "truth": {
+    "amount": 4095.4,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-026",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 1597,
+    "description": "Un bus m'a accroché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 578.75
+   },
+   "truth": {
+    "amount": 1228.75,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-027",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 841,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 284.4
+   },
+   "truth": {
+    "amount": 934.4,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-028",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 3495,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3473.4
+   },
+   "truth": {
+    "amount": 3883.4,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-029",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3955,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3305
+   },
+   "truth": {
+    "amount": 3955,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-030",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 3561,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3151
+   },
+   "truth": {
+    "amount": 3561,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-031",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2392,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1995
+   },
+   "truth": {
+    "amount": 2175,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-032",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 4693,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4043
+   },
+   "truth": {
+    "amount": 4693,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-033",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 241,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 241.4,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-034",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 4087,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3305.4
+   },
+   "truth": {
+    "amount": 3715.4,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-035",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 5073,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3252
+   },
+   "truth": {
+    "amount": 3902,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-036",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 477,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 67
+   },
+   "truth": {
+    "amount": 477,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-037",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 4258,
+    "description": "Une moto m'est rentrée dedans."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3848
+   },
+   "truth": {
+    "amount": 4258,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-038",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 2059,
+    "description": "J'ai heurté un poteau en manœuvrant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1878
+   },
+   "truth": {
+    "amount": 2288,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-039",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 960,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 309.75
+   },
+   "truth": {
+    "amount": 959.75,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-040",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1016,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 949.4
+   },
+   "truth": {
+    "amount": 1129.4,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-041",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 1934,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1523.75
+   },
+   "truth": {
+    "amount": 1933.75,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-042",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 2286,
+    "description": "J'ai glissé sur le verglas et percuté un trottoir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1635.75
+   },
+   "truth": {
+    "amount": 2285.75,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-043",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1342,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1311
+   },
+   "truth": {
+    "amount": 1491,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-044",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2328,
+    "description": "Un bus m'a accroché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2147.75
+   },
+   "truth": {
+    "amount": 2327.75,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-045",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 1474,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1294.4
+   },
+   "truth": {
+    "amount": 1474.4,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-046",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 1062,
+    "description": "J'ai glissé sur le verglas et percuté un trottoir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 769.75
+   },
+   "truth": {
+    "amount": 1179.75,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-047",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2122,
+    "description": "J'ai glissé sur le verglas et percuté un trottoir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1749
+   },
+   "truth": {
+    "amount": 1929,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-048",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 5061,
+    "description": "J'ai heurté un poteau en manœuvrant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4420.75
+   },
+   "truth": {
+    "amount": 4600.75,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-049",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 587,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 472.4
+   },
+   "truth": {
+    "amount": 652.4,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-050",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 1378,
+    "description": "J'ai glissé sur le verglas et percuté un trottoir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 968.4
+   },
+   "truth": {
+    "amount": 1378.4,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-051",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 3712,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3714.75
+   },
+   "truth": {
+    "amount": 4124.75,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-052",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 1914,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1733.75
+   },
+   "truth": {
+    "amount": 1913.75,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-053",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 5108,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3279.4
+   },
+   "truth": {
+    "amount": 3929.4,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-054",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 4728,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2986.75
+   },
+   "truth": {
+    "amount": 3636.75,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-055",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 2855,
+    "description": "Collision au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2205
+   },
+   "truth": {
+    "amount": 2855,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-056",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 4389,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3738.75
+   },
+   "truth": {
+    "amount": 4388.75,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-057",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 3776,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2255
+   },
+   "truth": {
+    "amount": 2905,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-058",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 2689,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2039.4
+   },
+   "truth": {
+    "amount": 2689.4,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-059",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 730,
+    "description": "Someone hit my car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 631.4
+   },
+   "truth": {
+    "amount": 811.4,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-060",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 3267,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3220.4
+   },
+   "truth": {
+    "amount": 3630.4,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-061",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 4102,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3922
+   },
+   "truth": {
+    "amount": 4102,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-062",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3837,
+    "description": "Collision au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3187
+   },
+   "truth": {
+    "amount": 3837,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-063",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 4690,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4040
+   },
+   "truth": {
+    "amount": 4690,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-064",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 341,
+    "description": "Un bus m'a accroché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 262.4,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-065",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 2010,
+    "description": "Une moto m'est rentrée dedans."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1136.4
+   },
+   "truth": {
+    "amount": 1546.4,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-066",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 3577,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3167
+   },
+   "truth": {
+    "amount": 3577,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-067",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 3321,
+    "description": "J'ai glissé sur le verglas et percuté un trottoir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2670.75
+   },
+   "truth": {
+    "amount": 3320.75,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-068",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 2526,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2346
+   },
+   "truth": {
+    "amount": 2526,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-069",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3652,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3139.75
+   },
+   "truth": {
+    "amount": 3319.75,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-070",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 3115,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3050.75
+   },
+   "truth": {
+    "amount": 3460.75,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-071",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 261,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 109.75
+   },
+   "truth": {
+    "amount": 289.75,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-072",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1533,
+    "description": "Collision au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 999
+   },
+   "truth": {
+    "amount": 1179,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-073",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3112,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2807.75
+   },
+   "truth": {
+    "amount": 3457.75,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-074",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 604,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 54.75
+   },
+   "truth": {
+    "amount": 464.75,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-075",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 1476,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 825.75
+   },
+   "truth": {
+    "amount": 1475.75,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-076",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 1063,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 771
+   },
+   "truth": {
+    "amount": 1181,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-077",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 5211,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4327
+   },
+   "truth": {
+    "amount": 4737,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-078",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 3792,
+    "description": "Accident sur l'autoroute."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3563.4
+   },
+   "truth": {
+    "amount": 4213.4,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-079",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 1780,
+    "description": "J'ai glissé sur le verglas et percuté un trottoir."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1130
+   },
+   "truth": {
+    "amount": 1780,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-080",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 4388,
+    "description": "Accident sur l'autoroute."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4208
+   },
+   "truth": {
+    "amount": 4388,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-081",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 2056,
+    "description": "Accident sur l'autoroute."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1406.4
+   },
+   "truth": {
+    "amount": 2056.4,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-082",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3479,
+    "description": "Collision au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3299
+   },
+   "truth": {
+    "amount": 3479,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-083",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 1229,
+    "description": "Collision au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 579
+   },
+   "truth": {
+    "amount": 1229,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-084",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 2621,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1606.4
+   },
+   "truth": {
+    "amount": 2016.4,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-085",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 4679,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2949
+   },
+   "truth": {
+    "amount": 3599,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-086",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2485,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2305
+   },
+   "truth": {
+    "amount": 2485,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-087",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3064,
+    "description": "Une moto m'est rentrée dedans."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2605
+   },
+   "truth": {
+    "amount": 2785,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-088",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 2107,
+    "description": "Un bus m'a accroché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1697
+   },
+   "truth": {
+    "amount": 2107,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-089",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 2045,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1449
+   },
+   "truth": {
+    "amount": 1859,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-090",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 5286,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3656.4
+   },
+   "truth": {
+    "amount": 4066.4,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-091",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 1168,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 881.75
+   },
+   "truth": {
+    "amount": 1061.75,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-092",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3205,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3381.4
+   },
+   "truth": {
+    "amount": 3561.4,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-093",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 1749,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 935.75
+   },
+   "truth": {
+    "amount": 1345.75,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-094",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 1357,
+    "description": "Accident sur l'autoroute."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 863.75
+   },
+   "truth": {
+    "amount": 1043.75,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-095",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3969,
+    "description": "Un bus m'a accroché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3319.4
+   },
+   "truth": {
+    "amount": 3969.4,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-096",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 4195,
+    "description": "J'ai heurté un poteau en manœuvrant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3545.4
+   },
+   "truth": {
+    "amount": 4195.4,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-097",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 1425,
+    "description": "Accident sur l'autoroute."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 933
+   },
+   "truth": {
+    "amount": 1583,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-098",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 1862,
+    "description": "Un bus m'a accroché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1888.75
+   },
+   "truth": {
+    "amount": 2068.75,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-099",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 6219,
+    "description": "Un bus m'a accroché."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4133.75
+   },
+   "truth": {
+    "amount": 4783.75,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-100",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 3700,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3701
+   },
+   "truth": {
+    "amount": 4111,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-101",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 2962,
+    "description": "Collision au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2311.75
+   },
+   "truth": {
+    "amount": 2961.75,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-102",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 5013,
+    "description": "Accident sur l'autoroute."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4147
+   },
+   "truth": {
+    "amount": 4557,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-103",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 1024,
+    "description": "Someone hit my car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 281
+   },
+   "truth": {
+    "amount": 931,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-104",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 1379,
+    "description": "Someone hit my car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 410.4
+   },
+   "truth": {
+    "amount": 1060.4,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-105",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 4149,
+    "description": "Une moto m'est rentrée dedans."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3739
+   },
+   "truth": {
+    "amount": 4149,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-106",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2500,
+    "description": "Panne sans aucun choc."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-107",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 500,
+    "description": "Panne sèche d'alternateur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-108",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 900,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-109",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1000,
+    "description": "Plus de batterie ce matin."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-110",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 700,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-111",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1200,
+    "description": "Le turbo a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-112",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 900,
+    "description": "Le turbo a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-113",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1200,
+    "description": "Injecteurs à changer."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-114",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2400,
+    "description": "Fuite d'huile."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-115",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3700,
+    "description": "Le démarreur est mort."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-116",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 800,
+    "description": "Panne sans aucun choc."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-117",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5300,
+    "description": "La boîte est bloquée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-118",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Fuite d'huile."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-119",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 600,
+    "description": "Moteur en surchauffe."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-120",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5300,
+    "description": "Le démarreur est mort."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-121",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5700,
+    "description": "Engine failure."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-122",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1300,
+    "description": "Fuite d'huile."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-123",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4900,
+    "description": "Injecteurs à changer."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-124",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1300,
+    "description": "Panne sans aucun choc."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-125",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6100,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-126",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5100,
+    "description": "Fuite d'huile."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-127",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4200,
+    "description": "Panne sans aucun choc."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-128",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1100,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-129",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5700,
+    "description": "Moteur en surchauffe."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-130",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6600,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-131",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3900,
+    "description": "Le démarreur est mort."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-132",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 600,
+    "description": "Le turbo a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-133",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5600,
+    "description": "Injecteurs à changer."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-134",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3300,
+    "description": "Panne sèche d'alternateur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-135",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6800,
+    "description": "Panne sans aucun choc."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-136",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2500,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-137",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1700,
+    "description": "Fuite d'huile."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-138",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2600,
+    "description": "Panne sèche d'alternateur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-139",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1700,
+    "description": "Plus de batterie ce matin."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-140",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6800,
+    "description": "La boîte est bloquée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-141",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6700,
+    "description": "L'embrayage patine."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-142",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4900,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-143",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4700,
+    "description": "La boîte est bloquée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-144",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 700,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-145",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-03-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1700,
+    "description": "Le turbo a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-146",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3600,
+    "description": "Moteur en surchauffe."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-147",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-12-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6200,
+    "description": "Panne sans aucun choc."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-148",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 3746,
+    "description": "J'ai glissé sur le verglas et percuté un trottoir."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-149",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 3081,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-150",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 1716,
+    "description": "J'ai glissé sur le verglas et percuté un trottoir."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-151",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 3509,
+    "description": "J'ai heurté un poteau en manœuvrant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-152",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2838,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-153",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3430,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-154",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2622,
+    "description": "Collision au carrefour."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-155",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 2308,
+    "description": "J'ai glissé sur le verglas et percuté un trottoir."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-156",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 4703,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-157",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 1645,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-158",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 4321,
+    "description": "J'ai glissé sur le verglas et percuté un trottoir."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-159",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 757,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 757,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-160",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 1268,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1268,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-161",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 2028,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2028,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-162",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 2519,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2519.4,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-163",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 1270,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1269.75,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-164",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 4714,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4713.75,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-165",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 4309,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4308.75,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-166",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1457,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1457,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-167",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 2440,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2440,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-168",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 831,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 831,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-169",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 910,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 910,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-170",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 1198,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1198,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-171",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 1841,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1841.4,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-172",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1977,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1977.4,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-173",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 1928,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1928,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-174",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 4217,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4217,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-175",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 1909,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1908.75,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-176",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 853,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 852.75,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-177",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 2337,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2337,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-178",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 2552,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2552,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-179",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3391,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3391.4,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-180",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 1294,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1294,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-181",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 532,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 532,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-182",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "La panne est arrivée après un choc."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-183",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "J'ai percuté un sanglier, plus rien ne démarre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-184",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Moteur cassé suite à l'accident."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-185",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Collision, et depuis la boîte craque."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-186",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Engine died after the crash."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-187",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "J'ai tapé un trottoir, la direction est bloquée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-188",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Elle fait un bruit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-189",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Je ne sais pas."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-190",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Problème habituel."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-191",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3546,
+    "description": "Panne de moteur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3545.75,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-192",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 3447,
+    "description": "Boîte de vitesses bloquée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3447,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-193",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1723,
+    "description": "Plus de freins."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1723,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-194",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 409,
+    "description": "The battery is dead."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 409,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-195",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 2352,
+    "description": "Courroie cassée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2352.4,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-196",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-19",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-197",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-05",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-198",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-04-01",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-199",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2027-01-20",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-200",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-201",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-202",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-203",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-204",
+   "why": "Police inconnue",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-404",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-205",
+   "why": "Sinistre habitation",
+   "files": [],
+   "claim": {
+    "domain": "home",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-206",
+   "why": "Responsabilité civile",
+   "files": [],
+   "claim": {
+    "domain": "liability",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-207",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-208",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-209",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-210",
+   "why": "PDF cassé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-211",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 2780,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2779.75,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-212",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 4652,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4652.4,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-213",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 3386,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3386,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-214",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 2570,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2570,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-215",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3956,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3955.75,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-216",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 2203,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2203,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-217",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 333,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 333,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-218",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 3370,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3370,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-219",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 2494,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2494.4,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-220",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3130,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3130.4,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-221",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 4033,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4033.4,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-222",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-223",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-224",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-225",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-226",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 511,
+    "description": "Choc sur la portière passager."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 511,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-227",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 4525,
+    "description": "On m'a embouti à l'arrière."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4525,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-228",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 4202,
+    "description": "J'ai tapé un mur avec le capot."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4201.75,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-229",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 3288,
+    "description": "Accroché sur le côté droit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3288,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-230",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 13755,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3930,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-231",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 16516,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4718.75,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-232",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 13394,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3826.75,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-233",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 4707,
+    "description": "Accident sur l'autoroute."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2769,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-234",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 7470,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2134.4,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-235",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 29130,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4161.4,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-236",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 4813,
+    "description": "Une moto m'est rentrée dedans."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2831,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-237",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 4088,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2044,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-238",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 3252,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1626,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-239",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 9410,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4705,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-240",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 13963,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3989.4,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-241",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 4316,
+    "description": "Une moto m'est rentrée dedans."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2538.75,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-242",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 7425,
+    "description": "J'ai heurté un poteau en manœuvrant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1060.75,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-243",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 497,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 292.4,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-244",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 1158,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 331,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-245",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 2008,
+    "description": "Collision au carrefour."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1181,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-246",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 2012,
+    "description": "J'ai heurté un poteau en manœuvrant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 574.75,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-247",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 4025,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2012.4,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-248",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 869,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 511,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-249",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 6584,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3291.75,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-250",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 14574,
+    "description": "Collision au carrefour."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2082,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-251",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 7726,
+    "description": "Choc à un feu rouge."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3862.75,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-252",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 4392,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4392,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-253",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 1110,
+    "description": "Someone hit my car."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1110.4,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-254",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 521,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 520.75,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-255",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3334,
+    "description": "J'ai heurté un poteau en manœuvrant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3334,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-256",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3032,
+    "description": "Une moto m'est rentrée dedans."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3031.75,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-257",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 897,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 897,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-258",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 2449,
+    "description": "J'ai heurté un poteau en manœuvrant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2449,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-259",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 612,
+    "description": "Un bus m'a accroché."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 612,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-260",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 4113,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4112.75,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-261",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 741,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 741,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-262",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 512,
+    "description": "J'ai touché un muret."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 511.75,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-263",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 1930,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1930.4,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-264",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 2973,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2973,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-265",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 1386,
+    "description": "J'ai glissé sur le verglas et percuté un trottoir."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1385.75,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-266",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2999,
+    "description": "J'ai heurté un poteau en manœuvrant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2999.4,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-267",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 4778,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4777.75,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-268",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 1425,
+    "description": "Une moto m'est rentrée dedans."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1424.75,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-269",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 2100,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2100,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-270",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 3601,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3601,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-271",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2594,
+    "description": "Voir les photos."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2593.75,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-272",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 1760,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1760,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-273",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1232,
+    "description": "On m'a embouti sur le parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1232.4,
+    "date": "2025-10-10"
+   }
+  },
+  {
+   "claim_id": "KR-274",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 2478,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2478,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-275",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3228,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3228,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-276",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 2388,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2388,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-277",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3734,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3734.4,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-278",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3124,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3124,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-279",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 1836,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1836,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-280",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 732,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 732,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-281",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 2811,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2810.75,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-282",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3029,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3029,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-283",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 2708,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2707.75,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-284",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 8004,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2001,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-285",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 11919,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2979.75,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-286",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 12194,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3048.4,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-287",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 12524,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3131,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-288",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 1636,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 409,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-289",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 16867,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4216.75,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-290",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 15939,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3984.75,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-291",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 5770,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1442.4,
+    "date": "2025-08-08"
+   }
+  },
+  {
+   "claim_id": "KR-292",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 2653,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-293",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 2847,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-294",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 428,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-295",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1612,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-296",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 468,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "KR-297",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 1594,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1594.4,
+    "date": "2028-06-01"
+   }
+  },
+  {
+   "claim_id": "KR-298",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 4636,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4636.4,
+    "date": "2028-06-01"
+   }
+  },
+  {
+   "claim_id": "KR-299",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1236,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1235.75,
+    "date": "2028-06-01"
+   }
+  },
+  {
+   "claim_id": "KR-300",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 3733,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3733,
+    "date": "2028-06-01"
+   }
+  },
+  {
+   "claim_id": "KR-301",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 622,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1866.75,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-302",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 995,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2985,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-303",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 282,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 845,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-304",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 1207,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3621.4,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-305",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 692,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2076.75,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-306",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 4502,
+    "description": "Ma voiture a été volée puis retrouvée avec un choc."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4502,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-307",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 4059,
+    "description": "J'ai bu, puis j'ai percuté un arbre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4058.75,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-308",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 595,
+    "description": "Je l'ai cognée volontairement."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 595,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-309",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 4322,
+    "description": "Choc, je roulais sans permis."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4322,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-310",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3550,
+    "description": "Le conducteur en face était ivre, collision."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3549.75,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-311",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-10-14",
+    "incident_type": "collision",
+    "amount_eur": 1271,
+    "description": "J'ai fait exprès de toucher le mur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1271.4,
+    "date": "2026-10-14"
+   }
+  },
+  {
+   "claim_id": "KR-312",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2025-11-30",
+    "incident_type": "collision",
+    "amount_eur": 4642,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4462
+   },
+   "truth": {
+    "amount": 4642,
+    "date": "2025-12-04"
+   }
+  },
+  {
+   "claim_id": "KR-313",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-2",
+    "incident_date": "2026-11-04",
+    "incident_type": "collision",
+    "amount_eur": 2122,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1942
+   },
+   "truth": {
+    "amount": 2122,
+    "date": "2026-11-06"
+   }
+  },
+  {
+   "claim_id": "KR-314",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 4011,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3360.75
+   },
+   "truth": {
+    "amount": 4010.75,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-315",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-1",
+    "incident_date": "2026-01-20",
+    "incident_type": "collision",
+    "amount_eur": 1690,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1280.4
+   },
+   "truth": {
+    "amount": 1690.4,
+    "date": "2026-01-22"
+   }
+  },
+  {
+   "claim_id": "KR-316",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 3973,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3323
+   },
+   "truth": {
+    "amount": 3973,
+    "date": "2026-07-20"
+   }
+  },
+  {
+   "claim_id": "KR-317",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2027-01-09",
+    "incident_type": "collision",
+    "amount_eur": 2422,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1772
+   },
+   "truth": {
+    "amount": 2422,
+    "date": "2027-01-11"
+   }
+  },
+  {
+   "claim_id": "KR-318",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZL-3",
+    "incident_date": "2026-07-07",
+    "incident_type": "collision",
+    "amount_eur": 2683,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2033
+   },
+   "truth": {
+    "amount": 2683,
+    "date": "2026-07-20"
+   }
+  }
+ ]
+}

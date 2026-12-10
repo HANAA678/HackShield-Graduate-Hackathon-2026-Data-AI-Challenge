@@ -1,0 +1,7756 @@
+{
+ "policies": {
+  "MK-1": {
+   "policy_id": "MK-1",
+   "coverage": [
+    "collision_damage"
+   ],
+   "effective_from": "2026-02-10",
+   "effective_to": "2027-02-09",
+   "deductible_eur": 365
+  },
+  "MK-2": {
+   "policy_id": "MK-2",
+   "coverage": [
+    "glass",
+    "theft",
+    "collision_damage"
+   ],
+   "effective_from": "2025-12-01",
+   "effective_to": "2026-11-30",
+   "deductible_eur": 240
+  },
+  "MK-3": {
+   "policy_id": "MK-3",
+   "coverage": [
+    "collision_damage",
+    "theft"
+   ],
+   "effective_from": "2026-03-25",
+   "effective_to": "2027-03-24",
+   "deductible_eur": 610
+  },
+  "MK-4": {
+   "policy_id": "MK-4",
+   "coverage": [
+    "glass"
+   ],
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "deductible_eur": 75
+  }
+ },
+ "cases": [
+  {
+   "claim_id": "HV-001",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 1324,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1231
+   },
+   "truth": {
+    "amount": 1471,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-002",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 1104,
+    "description": "Accident sur une route mouillée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 239.4
+   },
+   "truth": {
+    "amount": 849.4,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-003",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 1096,
+    "description": "J'ai heurté une barrière de péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 852.75
+   },
+   "truth": {
+    "amount": 1217.75,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-004",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 4208,
+    "description": "Un camping-car m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2872
+   },
+   "truth": {
+    "amount": 3237,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-005",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 1008,
+    "description": "J'ai heurté une barrière de péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 643.4
+   },
+   "truth": {
+    "amount": 1008.4,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-006",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2774,
+    "description": "Dérapage, puis choc contre un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1768.75
+   },
+   "truth": {
+    "amount": 2133.75,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-007",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 512,
+    "description": "J'ai frotté un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 225
+   },
+   "truth": {
+    "amount": 465,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-008",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 2740,
+    "description": "J'ai heurté une barrière de péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2434
+   },
+   "truth": {
+    "amount": 3044,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-009",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 575,
+    "description": "A car bumped me."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 209.75
+   },
+   "truth": {
+    "amount": 574.75,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-010",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 1517,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 802
+   },
+   "truth": {
+    "amount": 1167,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-011",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 1852,
+    "description": "J'ai frotté un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1073.75
+   },
+   "truth": {
+    "amount": 1683.75,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-012",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 3711,
+    "description": "J'ai heurté une barrière de péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3883.75
+   },
+   "truth": {
+    "amount": 4123.75,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-013",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 916,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 306.4
+   },
+   "truth": {
+    "amount": 916.4,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-014",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 5064,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4363.75
+   },
+   "truth": {
+    "amount": 4603.75,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-015",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 493,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 182.75
+   },
+   "truth": {
+    "amount": 547.75,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-016",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 2240,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2000
+   },
+   "truth": {
+    "amount": 2240,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-017",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 3568,
+    "description": "Dérapage, puis choc contre un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2878.4
+   },
+   "truth": {
+    "amount": 3243.4,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-018",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 2266,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1378.4
+   },
+   "truth": {
+    "amount": 1743.4,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-019",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 4530,
+    "description": "J'ai touché un pilier de parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4290.4
+   },
+   "truth": {
+    "amount": 4530.4,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-020",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 937,
+    "description": "J'ai frotté un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 486.4
+   },
+   "truth": {
+    "amount": 851.4,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-021",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 561,
+    "description": "Un camping-car m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 13.75
+   },
+   "truth": {
+    "amount": 623.75,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-022",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 4420,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3652.75
+   },
+   "truth": {
+    "amount": 4017.75,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-023",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2811,
+    "description": "Dérapage, puis choc contre un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2446
+   },
+   "truth": {
+    "amount": 2811,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-024",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 4718,
+    "description": "Dérapage, puis choc contre un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3679
+   },
+   "truth": {
+    "amount": 4289,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-025",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1417,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 850
+   },
+   "truth": {
+    "amount": 1090,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-026",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 1448,
+    "description": "Un camping-car m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1082.75
+   },
+   "truth": {
+    "amount": 1447.75,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-027",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 5750,
+    "description": "Accident sur une route mouillée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3813
+   },
+   "truth": {
+    "amount": 4423,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-028",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 1772,
+    "description": "J'ai frotté un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1161.75
+   },
+   "truth": {
+    "amount": 1771.75,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-029",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 2944,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3031
+   },
+   "truth": {
+    "amount": 3271,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-030",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 2770,
+    "description": "J'ai heurté une barrière de péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2467.4
+   },
+   "truth": {
+    "amount": 3077.4,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-031",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 4619,
+    "description": "Accident sur une route mouillée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4379
+   },
+   "truth": {
+    "amount": 4619,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-032",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 1976,
+    "description": "Un camping-car m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1186
+   },
+   "truth": {
+    "amount": 1796,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-033",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 833,
+    "description": "Dérapage, puis choc contre un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 31
+   },
+   "truth": {
+    "amount": 641,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-034",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2058,
+    "description": "J'ai heurté une barrière de péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1818
+   },
+   "truth": {
+    "amount": 2058,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-035",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 947,
+    "description": "Un camping-car m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 707
+   },
+   "truth": {
+    "amount": 947,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-036",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 4702,
+    "description": "Choc en changeant de file."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4336.75
+   },
+   "truth": {
+    "amount": 4701.75,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-037",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 5768,
+    "description": "Merci d'avance."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3827
+   },
+   "truth": {
+    "amount": 4437,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-038",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 1020,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 655
+   },
+   "truth": {
+    "amount": 1020,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-039",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 1624,
+    "description": "A car bumped me."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 884.4
+   },
+   "truth": {
+    "amount": 1249.4,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-040",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 387,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 22
+   },
+   "truth": {
+    "amount": 387,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-041",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2887,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2522
+   },
+   "truth": {
+    "amount": 2887,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-042",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2826,
+    "description": "Choc en changeant de file."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2775.4
+   },
+   "truth": {
+    "amount": 3140.4,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-043",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 5490,
+    "description": "Merci d'avance."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3612.75
+   },
+   "truth": {
+    "amount": 4222.75,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-044",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3452,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3212
+   },
+   "truth": {
+    "amount": 3452,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-045",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 1584,
+    "description": "J'ai touché un pilier de parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1075
+   },
+   "truth": {
+    "amount": 1440,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-046",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 3804,
+    "description": "Merci d'avance."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3193.75
+   },
+   "truth": {
+    "amount": 3803.75,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-047",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 1803,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1022
+   },
+   "truth": {
+    "amount": 1387,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-048",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3283,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3043
+   },
+   "truth": {
+    "amount": 3283,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-049",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 4382,
+    "description": "Choc en changeant de file."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3772.4
+   },
+   "truth": {
+    "amount": 4382.4,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-050",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 4247,
+    "description": "J'ai heurté une barrière de péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3882
+   },
+   "truth": {
+    "amount": 4247,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-051",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3411,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3171
+   },
+   "truth": {
+    "amount": 3411,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-052",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3308,
+    "description": "Merci d'avance."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3068
+   },
+   "truth": {
+    "amount": 3308,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-053",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 650,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 284.75
+   },
+   "truth": {
+    "amount": 649.75,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-054",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 1956,
+    "description": "J'ai heurté une barrière de péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1716
+   },
+   "truth": {
+    "amount": 1956,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-055",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 4516,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4151
+   },
+   "truth": {
+    "amount": 4516,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-056",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 3675,
+    "description": "J'ai heurté une barrière de péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3435.4
+   },
+   "truth": {
+    "amount": 3675.4,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-057",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1024,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 784
+   },
+   "truth": {
+    "amount": 1024,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-058",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 2704,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2765
+   },
+   "truth": {
+    "amount": 3005,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-059",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 4752,
+    "description": "J'ai touché un pilier de parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4141.75
+   },
+   "truth": {
+    "amount": 4751.75,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-060",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2459,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1870.4
+   },
+   "truth": {
+    "amount": 2235.4,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-061",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 1591,
+    "description": "J'ai frotté un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1351
+   },
+   "truth": {
+    "amount": 1591,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-062",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1677,
+    "description": "Choc en changeant de file."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1437
+   },
+   "truth": {
+    "amount": 1677,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-063",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 505,
+    "description": "Accident sur une route mouillée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 140
+   },
+   "truth": {
+    "amount": 505,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-064",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 2636,
+    "description": "Un cycliste m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1786.75
+   },
+   "truth": {
+    "amount": 2396.75,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-065",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2213,
+    "description": "Un camping-car m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1462
+   },
+   "truth": {
+    "amount": 1702,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-066",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2240,
+    "description": "J'ai touché un pilier de parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1874.75
+   },
+   "truth": {
+    "amount": 2239.75,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-067",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 1707,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1467
+   },
+   "truth": {
+    "amount": 1707,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-068",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 341,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 379.4,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-069",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 1902,
+    "description": "J'ai heurté une barrière de péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1536.75
+   },
+   "truth": {
+    "amount": 1901.75,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-070",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 886,
+    "description": "Choc en changeant de file."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 619
+   },
+   "truth": {
+    "amount": 984,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-071",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 714,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 428
+   },
+   "truth": {
+    "amount": 793,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-072",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 2389,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1597.75
+   },
+   "truth": {
+    "amount": 1837.75,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-073",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 1500,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1057
+   },
+   "truth": {
+    "amount": 1667,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-074",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 6156,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4125
+   },
+   "truth": {
+    "amount": 4735,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-075",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3471,
+    "description": "Merci d'avance."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2915.4
+   },
+   "truth": {
+    "amount": 3155.4,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-076",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 4528,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3751
+   },
+   "truth": {
+    "amount": 4116,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-077",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 4003,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3393.4
+   },
+   "truth": {
+    "amount": 4003.4,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-078",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 4214,
+    "description": "J'ai touché un pilier de parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3591
+   },
+   "truth": {
+    "amount": 3831,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-079",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3985,
+    "description": "Merci d'avance."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3745
+   },
+   "truth": {
+    "amount": 3985,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-080",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 3719,
+    "description": "J'ai frotté un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2496
+   },
+   "truth": {
+    "amount": 2861,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-081",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 4555,
+    "description": "Choc en changeant de file."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3944.75
+   },
+   "truth": {
+    "amount": 4554.75,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-082",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 5178,
+    "description": "Dérapage, puis choc contre un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3618
+   },
+   "truth": {
+    "amount": 3983,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-083",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 3439,
+    "description": "Dérapage, puis choc contre un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2516
+   },
+   "truth": {
+    "amount": 3126,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-084",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 1157,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 524.75
+   },
+   "truth": {
+    "amount": 889.75,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-085",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 695,
+    "description": "Merci d'avance."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 330
+   },
+   "truth": {
+    "amount": 695,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-086",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 1317,
+    "description": "Un cycliste m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 952
+   },
+   "truth": {
+    "amount": 1317,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-087",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2586,
+    "description": "Un camping-car m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1749.4
+   },
+   "truth": {
+    "amount": 1989.4,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-088",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 856,
+    "description": "Merci d'avance."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 246.4
+   },
+   "truth": {
+    "amount": 856.4,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-089",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2479,
+    "description": "J'ai touché un pilier de parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1888.75
+   },
+   "truth": {
+    "amount": 2253.75,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-090",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 4452,
+    "description": "Un cycliste m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3059.4
+   },
+   "truth": {
+    "amount": 3424.4,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-091",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 3691,
+    "description": "J'ai frotté un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3491
+   },
+   "truth": {
+    "amount": 4101,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-092",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1040,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 915
+   },
+   "truth": {
+    "amount": 1155,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-093",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 3768,
+    "description": "Un camping-car m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2815
+   },
+   "truth": {
+    "amount": 3425,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-094",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 3848,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3238
+   },
+   "truth": {
+    "amount": 3848,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-095",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 1612,
+    "description": "Dérapage, puis choc contre un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 629.75
+   },
+   "truth": {
+    "amount": 1239.75,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-096",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3461,
+    "description": "J'ai heurté une barrière de péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3220.75
+   },
+   "truth": {
+    "amount": 3460.75,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-097",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 2712,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2403.4
+   },
+   "truth": {
+    "amount": 3013.4,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-098",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 4079,
+    "description": "Dérapage, puis choc contre un arbre."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2528
+   },
+   "truth": {
+    "amount": 3138,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-099",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 633,
+    "description": "J'ai frotté un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 247
+   },
+   "truth": {
+    "amount": 487,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-100",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 3935,
+    "description": "J'ai frotté un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3762.4
+   },
+   "truth": {
+    "amount": 4372.4,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-101",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 5229,
+    "description": "J'ai frotté un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3657.4
+   },
+   "truth": {
+    "amount": 4022.4,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-102",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 3561,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2951
+   },
+   "truth": {
+    "amount": 3561,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-103",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 2788,
+    "description": "Accident sur une route mouillée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1534.75
+   },
+   "truth": {
+    "amount": 2144.75,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-104",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 6128,
+    "description": "Un cycliste m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4349
+   },
+   "truth": {
+    "amount": 4714,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-105",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 1483,
+    "description": "A car bumped me."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 983
+   },
+   "truth": {
+    "amount": 1348,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-106",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 400,
+    "description": "Boîte de vitesses hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-107",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": "Alternateur mort."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-108",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2100,
+    "description": "Boîte de vitesses hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-109",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4800,
+    "description": "Moteur bloqué."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-110",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4600,
+    "description": "Alternateur mort."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-111",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5900,
+    "description": "Turbo en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-112",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 900,
+    "description": "Pompe à injection cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-113",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3000,
+    "description": "Surchauffe du moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-114",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 600,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-115",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3200,
+    "description": "Panne mécanique, aucune collision."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-116",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2400,
+    "description": "Alternateur mort."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-117",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-118",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5000,
+    "description": "Batterie fichue, panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-119",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1400,
+    "description": "Pompe à injection cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-120",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4900,
+    "description": "Surchauffe du moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-121",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3300,
+    "description": "The gearbox failed."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-122",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3100,
+    "description": "Boîte de vitesses hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-123",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 500,
+    "description": "Boîte de vitesses hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-124",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6000,
+    "description": "Radiateur qui fuit."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-125",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": "Pompe à injection cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-126",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3600,
+    "description": "Batterie fichue, panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-127",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1700,
+    "description": "Plus de freinage."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-128",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3900,
+    "description": "Boîte de vitesses hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-129",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 200,
+    "description": "Radiateur qui fuit."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-130",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1600,
+    "description": "Moteur bloqué."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-131",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3200,
+    "description": "Boîte de vitesses hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-132",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Batterie fichue, panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-133",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2900,
+    "description": "Boîte de vitesses hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-134",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3500,
+    "description": "Moteur bloqué."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-135",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4000,
+    "description": "Surchauffe du moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-136",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6200,
+    "description": "Pompe à injection cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-137",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 400,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-138",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1200,
+    "description": "Boîte de vitesses hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-139",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5900,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-140",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4700,
+    "description": "Boîte de vitesses hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-141",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6500,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-142",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1400,
+    "description": "Alternateur mort."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-143",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4100,
+    "description": "The gearbox failed."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-144",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1100,
+    "description": "Alternateur mort."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-145",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 200,
+    "description": "Turbo en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-146",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 900,
+    "description": "Alternateur mort."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-147",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-09-27",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5500,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-148",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3216,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-149",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1081,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-150",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 3088,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-151",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 4751,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-152",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 4794,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-153",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 3321,
+    "description": "Dérapage, puis choc contre un arbre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-154",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 463,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-155",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3973,
+    "description": "J'ai touché un pilier de parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-156",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 1629,
+    "description": "Merci d'avance."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-157",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 1079,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-158",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 1867,
+    "description": "Accident sur une route mouillée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-159",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 4650,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4650.4,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-160",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 4587,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4587.4,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-161",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 3576,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3576,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-162",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 4611,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4611.4,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-163",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 787,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 787,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-164",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1259,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1259,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-165",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 4156,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4156,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-166",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 3210,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3210,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-167",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 2733,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2733,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-168",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 366,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 366.4,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-169",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 4227,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4227.4,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-170",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 263,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 263.4,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-171",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2454,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2453.75,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-172",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 2455,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2455.4,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-173",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 3675,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3675.4,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-174",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 3503,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3502.75,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-175",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 3944,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3944,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-176",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 4373,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4373,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-177",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 2803,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2803,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-178",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2943,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2943,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-179",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 765,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 765,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-180",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 4695,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4695.4,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-181",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 1944,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1944,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-182",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 4395,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4395,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-183",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 2611,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2610.75,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-184",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 3972,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3972.4,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-185",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 4738,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4738,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-186",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 4026,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4026.4,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-187",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2922,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2922,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-188",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 985,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 985,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-189",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 4724,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4723.75,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-190",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 3748,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3748,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-191",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 3706,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3706,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-192",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Le radiateur a cassé quand j'ai tapé le mur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-193",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Panne après une collision."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-194",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "J'ai heurté une pierre, le carter fuit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-195",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Le choc a abîmé le moteur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-196",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Engine failed after the accident."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-197",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Embouti par un bus, la boîte ne marche plus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-198",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Comme d'habitude."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-199",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Elle vibre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-200",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "On verra."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-201",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2768,
+    "description": "Moteur fichu."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2768.4,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-202",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3187,
+    "description": "Panne d'alternateur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3186.75,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-203",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 3765,
+    "description": "La batterie est vide."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3765,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-204",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 3951,
+    "description": "Broken clutch."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3951.4,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-205",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 1577,
+    "description": "Courroie à changer."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1577,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-206",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-09",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-207",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-208",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-03-24",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-209",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2027-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-210",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-211",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-212",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-213",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-214",
+   "why": "Police inconnue",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-404",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-215",
+   "why": "Sinistre habitation",
+   "files": [],
+   "claim": {
+    "domain": "home",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-216",
+   "why": "Responsabilité civile",
+   "files": [],
+   "claim": {
+    "domain": "liability",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-217",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-218",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-219",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-220",
+   "why": "PDF cassé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-221",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 614,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 613.75,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-222",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 3291,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3291,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-223",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 403,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 403,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-224",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 1814,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1814,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-225",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 2431,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2431.4,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-226",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 2450,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2450.4,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-227",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 4067,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4067,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-228",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 3334,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3334,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-229",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 752,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 751.75,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-230",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 1296,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1296.4,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-231",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2125,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2125,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-232",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-233",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-234",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-235",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-236",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 3022,
+    "description": "Percuté sur la droite."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3022.4,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-237",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 2175,
+    "description": "Choc par l'arrière."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2175,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-238",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 834,
+    "description": "J'ai embouti un camion par l'avant, capot plié."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 833.75,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-239",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2956,
+    "description": "Un choc côté passager."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2956,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-240",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 3463,
+    "description": "Dérapage, puis choc contre un arbre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1731.4,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-241",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 13524,
+    "description": "Un cycliste m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1932,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-242",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3564,
+    "description": "Accident sur une route mouillée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1782,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-243",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 15130,
+    "description": "J'ai heurté une barrière de péage."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4323,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-244",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 16454,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4701,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-245",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 2009,
+    "description": "Un cycliste m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1004.4,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-246",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 8645,
+    "description": "Accident sur une route mouillée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2470,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-247",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 26939,
+    "description": "Accident sur une route mouillée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3848.4,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-248",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 6335,
+    "description": "Un cycliste m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 905,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-249",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 16754,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4787,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-250",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 6542,
+    "description": "Un camping-car m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3271,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-251",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 11921,
+    "description": "A car bumped me."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3406,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-252",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3689,
+    "description": "Choc en changeant de file."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1844.4,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-253",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 7859,
+    "description": "Un camping-car m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2245.4,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-254",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 1174,
+    "description": "A car bumped me."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 587,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-255",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 6962,
+    "description": "Un camping-car m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3481,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-256",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 32284,
+    "description": "Un camping-car m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4612,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-257",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 1786,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1050.75,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-258",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 6309,
+    "description": "Accident sur une route mouillée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3711,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-259",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 3416,
+    "description": "J'ai heurté une barrière de péage."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 976,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-260",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 4026,
+    "description": "A car bumped me."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2368.4,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-261",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 26355,
+    "description": "Un camping-car m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3765,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-262",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 1407,
+    "description": "Un cycliste m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1407.4,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-263",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1312,
+    "description": "Accident sur une route mouillée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1312,
+    "date": "2025-11-10"
+   }
+  },
+  {
+   "claim_id": "HV-264",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 2112,
+    "description": "J'ai touché un pilier de parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2112,
+    "date": "2025-11-10"
+   }
+  },
+  {
+   "claim_id": "HV-265",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2008,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2007.75,
+    "date": "2025-11-10"
+   }
+  },
+  {
+   "claim_id": "HV-266",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 4722,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4722,
+    "date": "2025-11-10"
+   }
+  },
+  {
+   "claim_id": "HV-267",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 287,
+    "description": "Choc en changeant de file."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 287,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-268",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 931,
+    "description": "J'ai touché un pilier de parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 931,
+    "date": "2025-11-10"
+   }
+  },
+  {
+   "claim_id": "HV-269",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 918,
+    "description": "Choc en changeant de file."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 918,
+    "date": "2025-11-10"
+   }
+  },
+  {
+   "claim_id": "HV-270",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 4576,
+    "description": "Accident sur une route mouillée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4576,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-271",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 4638,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4638.4,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-272",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 2754,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2754,
+    "date": "2025-11-10"
+   }
+  },
+  {
+   "claim_id": "HV-273",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 2315,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2315,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-274",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 3254,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3254.4,
+    "date": "2025-11-10"
+   }
+  },
+  {
+   "claim_id": "HV-275",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 4592,
+    "description": "J'ai touché un pilier de parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4592,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-276",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 4355,
+    "description": "Accident sur une route mouillée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4355,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-277",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 2099,
+    "description": "Dérapage, puis choc contre un arbre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2099.4,
+    "date": "2025-11-10"
+   }
+  },
+  {
+   "claim_id": "HV-278",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1346,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1346,
+    "date": "2025-11-10"
+   }
+  },
+  {
+   "claim_id": "HV-279",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 4106,
+    "description": "Merci d'avance."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4106,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-280",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 4373,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4373,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-281",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1719,
+    "description": "Collision à une intersection."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1719,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-282",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 4595,
+    "description": "On a percuté mon auto garée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4594.75,
+    "date": "2025-11-10"
+   }
+  },
+  {
+   "claim_id": "HV-283",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 755,
+    "description": "Un cycliste m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 755.4,
+    "date": "2025-11-10"
+   }
+  },
+  {
+   "claim_id": "HV-284",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 2719,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2719,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-285",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 4738,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4737.75,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-286",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 1318,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1318.4,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-287",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 511,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 511,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-288",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 2844,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2844,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-289",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 2465,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2465,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-290",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 2251,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2251,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-291",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 4672,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4672,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-292",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 4587,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4586.75,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-293",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 3049,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3049,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-294",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 13916,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3479,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-295",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 8358,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2089.4,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-296",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 4203,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1050.75,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-297",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 17063,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4265.75,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-298",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 4024,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1006,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-299",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 10242,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2560.4,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-300",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 3314,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 828.4,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-301",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 15452,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3863,
+    "date": "2025-03-03"
+   }
+  },
+  {
+   "claim_id": "HV-302",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 2161,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-303",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 738,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-304",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 2294,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-305",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 2523,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-306",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 1931,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "HV-307",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 1943,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1943,
+    "date": "2028-09-09"
+   }
+  },
+  {
+   "claim_id": "HV-308",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 4074,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4074.4,
+    "date": "2028-09-09"
+   }
+  },
+  {
+   "claim_id": "HV-309",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 4669,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4669,
+    "date": "2028-09-09"
+   }
+  },
+  {
+   "claim_id": "HV-310",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 4057,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4056.75,
+    "date": "2028-09-09"
+   }
+  },
+  {
+   "claim_id": "HV-311",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 690,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2068.75,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-312",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 1535,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4605.75,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-313",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 159,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 476.75,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-314",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 956,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2867.75,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-315",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1396,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4187,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-316",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 3270,
+    "description": "Ma voiture m'a été dérobée, puis abandonnée accidentée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3269.75,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-317",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 4089,
+    "description": "Je me suis endormi et j'ai percuté un arbre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4089.4,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-318",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 3196,
+    "description": "Choc provoqué pour toucher l'assurance."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3196.4,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-319",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 2563,
+    "description": "Accident avec deux grammes d'alcool."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2563,
+    "date": "2026-10-21"
+   }
+  },
+  {
+   "claim_id": "HV-320",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2027-03-02",
+    "incident_type": "collision",
+    "amount_eur": 439,
+    "description": "I was texting and hit a pole."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 439,
+    "date": "2027-03-05"
+   }
+  },
+  {
+   "claim_id": "HV-321",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 2862,
+    "description": "J'avais prêté la voiture à un mineur, choc."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2862,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-322",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1869,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1629
+   },
+   "truth": {
+    "amount": 1869,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-323",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 1103,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 863
+   },
+   "truth": {
+    "amount": 1103,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-324",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2025-12-16",
+    "incident_type": "collision",
+    "amount_eur": 4555,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4315
+   },
+   "truth": {
+    "amount": 4555,
+    "date": "2025-12-20"
+   }
+  },
+  {
+   "claim_id": "HV-325",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-02-10",
+    "incident_type": "collision",
+    "amount_eur": 400,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 34.75
+   },
+   "truth": {
+    "amount": 399.75,
+    "date": "2026-02-14"
+   }
+  },
+  {
+   "claim_id": "HV-326",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-2",
+    "incident_date": "2026-11-30",
+    "incident_type": "collision",
+    "amount_eur": 2354,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2113.75
+   },
+   "truth": {
+    "amount": 2353.75,
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "claim_id": "HV-327",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-3",
+    "incident_date": "2026-05-27",
+    "incident_type": "collision",
+    "amount_eur": 1504,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 894
+   },
+   "truth": {
+    "amount": 1504,
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "claim_id": "HV-328",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "MK-1",
+    "incident_date": "2026-10-21",
+    "incident_type": "collision",
+    "amount_eur": 3042,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2677
+   },
+   "truth": {
+    "amount": 3042,
+    "date": "2026-10-21"
+   }
+  }
+ ]
+}

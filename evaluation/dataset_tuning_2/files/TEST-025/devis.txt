@@ -1,0 +1,6 @@
+Carrosserie Exemple
+Devis emis le 2026-11-12
+Zone a reparer : cote gauche
+Total HT : 3275.42
+TVA 20 % : 655.08
+Total TTC : 3 930,50 EUR

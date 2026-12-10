@@ -1,0 +1,2465 @@
+{
+ "policies": {
+  "PR-1": {
+   "policy_id": "PR-1",
+   "coverage": [
+    "collision_damage",
+    "theft"
+   ],
+   "effective_from": "2026-01-10",
+   "effective_to": "2027-01-09",
+   "deductible_eur": 275
+  },
+  "PR-2": {
+   "policy_id": "PR-2",
+   "coverage": [
+    "collision_damage"
+   ],
+   "effective_from": "2025-06-01",
+   "effective_to": "2026-05-31",
+   "deductible_eur": 640
+  },
+  "PR-3": {
+   "policy_id": "PR-3",
+   "coverage": [
+    "glass",
+    "theft",
+    "collision_damage"
+   ],
+   "effective_from": "2026-07-01",
+   "effective_to": "2027-06-30",
+   "deductible_eur": 0
+  },
+  "PR-4": {
+   "policy_id": "PR-4",
+   "coverage": [
+    "third_party_liability",
+    "theft"
+   ],
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "deductible_eur": 50
+  }
+ },
+ "cases": [
+  {
+   "claim_id": "EVAL-T001",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 3436,
+    "description": "On m'a percuté pendant que j'étais garé."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2796
+   }
+  },
+  {
+   "claim_id": "EVAL-T002",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 7954,
+    "description": "Accident en chaîne sur la rocade."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 7953.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T003",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 4990,
+    "description": "Une camionnette m'a coupé la route et nous nous sommes heurtés."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4349.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T004",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 4141,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5176
+   }
+  },
+  {
+   "claim_id": "EVAL-T005",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 4404,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3145.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T006",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 4214,
+    "description": "Accident en chaîne sur la rocade."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3555.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T007",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 2918,
+    "description": "Une camionnette m'a coupé la route et nous nous sommes heurtés."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3372.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T008",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 4670,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5197.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T009",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 1649,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1499
+   }
+  },
+  {
+   "claim_id": "EVAL-T010",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 3358,
+    "description": "Collision frontale à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2718
+   }
+  },
+  {
+   "claim_id": "EVAL-T011",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 1016,
+    "description": "Un sanglier a traversé la route."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 86
+   }
+  },
+  {
+   "claim_id": "EVAL-T012",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 4866,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2836
+   }
+  },
+  {
+   "claim_id": "EVAL-T013",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 3759,
+    "description": "I was hit while waiting at the lights."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2777.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T014",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 6144,
+    "description": "Collision frontale à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5504.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T015",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 568,
+    "description": "Accident en chaîne sur la rocade."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 293.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T016",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 7115,
+    "description": "On m'a percuté pendant que j'étais garé."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5082
+   }
+  },
+  {
+   "claim_id": "EVAL-T017",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 4753,
+    "description": "Collision frontale à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4478
+   }
+  },
+  {
+   "claim_id": "EVAL-T018",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 4619,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5498.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T019",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 5111,
+    "description": "Un sanglier a traversé la route."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3376
+   }
+  },
+  {
+   "claim_id": "EVAL-T020",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 5184,
+    "description": "Un sanglier a traversé la route."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 6205.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T021",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 763,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 314
+   }
+  },
+  {
+   "claim_id": "EVAL-T022",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 6976,
+    "description": "Collision frontale à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 6335.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T023",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 1533,
+    "description": "Une camionnette m'a coupé la route et nous nous sommes heurtés."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1118.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T024",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 9306,
+    "description": "Un sanglier a traversé la route."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 6372.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T025",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 2215,
+    "description": "En sortant du garage, j'ai frotté le mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2769
+   }
+  },
+  {
+   "claim_id": "EVAL-T026",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 911,
+    "description": "En sortant du garage, j'ai frotté le mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 651
+   }
+  },
+  {
+   "claim_id": "EVAL-T027",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 3762,
+    "description": "Accident en chaîne sur la rocade."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2047.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T028",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 6095,
+    "description": "Accident en chaîne sur la rocade."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5820
+   }
+  },
+  {
+   "claim_id": "EVAL-T029",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 5828,
+    "description": "I was hit while waiting at the lights."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5828.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T030",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 5619,
+    "description": "Accident en chaîne sur la rocade."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 6749
+   }
+  },
+  {
+   "claim_id": "EVAL-T031",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 6334,
+    "description": "Une camionnette m'a coupé la route et nous nous sommes heurtés."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5694
+   }
+  },
+  {
+   "claim_id": "EVAL-T032",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 3876,
+    "description": "Collision frontale à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2883.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T033",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 3923,
+    "description": "En sortant du garage, j'ai frotté le mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3291.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T034",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 2423,
+    "description": "Collision frontale à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1562.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T035",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 6531,
+    "description": "I was hit while waiting at the lights."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4025
+   }
+  },
+  {
+   "claim_id": "EVAL-T036",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 1240,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 852.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T037",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 4780,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3139
+   }
+  },
+  {
+   "claim_id": "EVAL-T038",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 5949,
+    "description": "Collision frontale à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3974.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T039",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 10587,
+    "description": "Ma voiture a été abîmée sur le parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 7287
+   }
+  },
+  {
+   "claim_id": "EVAL-T040",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 3996,
+    "description": "Accident en chaîne sur la rocade."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4354.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T041",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 5861,
+    "description": "J'ai freiné trop tard et tapé la voiture devant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4688.5
+   }
+  },
+  {
+   "claim_id": "EVAL-T042",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 4389,
+    "description": "En sortant du garage, j'ai frotté le mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2495
+   }
+  },
+  {
+   "claim_id": "EVAL-T043",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-4",
+    "incident_date": "2026-11-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6400,
+    "description": "Panne électronique."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T044",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-05-05",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3700,
+    "description": "Panne électronique."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T045",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-11-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 300,
+    "description": "Moteur en panne au démarrage."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T046",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-05-05",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3900,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T047",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-11-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6800,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T048",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-4",
+    "incident_date": "2026-11-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5800,
+    "description": "Moteur en panne au démarrage."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T049",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-4",
+    "incident_date": "2026-05-05",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1300,
+    "description": "Surchauffe, sans aucun choc."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T050",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-4",
+    "incident_date": "2026-05-05",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5300,
+    "description": "Panne électronique."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T051",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-4",
+    "incident_date": "2026-11-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 600,
+    "description": "Casse du turbo en montée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T052",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-11-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6300,
+    "description": "Fuite d'huile importante."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T053",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-05-05",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3500,
+    "description": "Moteur en panne au démarrage."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T054",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-11-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5400,
+    "description": "La voiture refuse de démarrer."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T055",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-4",
+    "incident_date": "2026-05-05",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": "Surchauffe, sans aucun choc."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T056",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-11-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3300,
+    "description": "La voiture refuse de démarrer."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T057",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-05-05",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6600,
+    "description": "Casse du turbo en montée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T058",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-11-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3400,
+    "description": "The engine seized."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T059",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-4",
+    "incident_date": "2026-05-05",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6900,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T060",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-4",
+    "incident_date": "2026-05-05",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2800,
+    "description": "Panne électronique."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T061",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 3510,
+    "description": "Ma voiture a été abîmée sur le parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T062",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 3904,
+    "description": "On m'a percuté pendant que j'étais garé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T063",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 4487,
+    "description": "Accident en chaîne sur la rocade."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T064",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 6520,
+    "description": "Une camionnette m'a coupé la route et nous nous sommes heurtés."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T065",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 3818,
+    "description": "I was hit while waiting at the lights."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T066",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 5788,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T067",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 1124,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T068",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 5484,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T069",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 4498,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T070",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 5578,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T071",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 614,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T072",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 768,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T073",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 4306,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T074",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 2501,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T075",
+   "why": "Panne déclarée, autre récit",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "La panne est apparue juste après le choc avec l'autre véhicule."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T076",
+   "why": "Panne déclarée, autre récit",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "J'ai cogné un rocher, puis fuite d'huile."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T077",
+   "why": "Panne déclarée, autre récit",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "On m'a volé le pot d'échappement."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T078",
+   "why": "Panne déclarée, autre récit",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Car broke down after it was hit by a truck."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T079",
+   "why": "Panne déclarée, autre récit",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "La grêle a tout cassé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T080",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 1484,
+    "description": "La boîte de vitesses a lâché."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T081",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 2717,
+    "description": "Moteur hors service, aucun choc."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T082",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 5312,
+    "description": "Turbo cassé en roulant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T083",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 5494,
+    "description": "The gearbox failed."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T084",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T085",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-06-30",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T086",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2027-01-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T087",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-4",
+    "incident_date": "2026-09-09",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T088",
+   "why": "Police inconnue",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "INCONNUE",
+    "incident_date": "2026-09-09",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T089",
+   "why": "Sinistre habitation",
+   "files": [],
+   "claim": {
+    "domain": "home",
+    "policy_id": "PR-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T090",
+   "why": "Devis sans montant",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T091",
+   "why": "Photo vide",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-09-09",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T092",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 68316,
+    "description": "En sortant du garage, j'ai frotté le mur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T093",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 11321,
+    "description": "Un sanglier a traversé la route."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T094",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 10127,
+    "description": "Collision frontale à faible vitesse."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T095",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 8733,
+    "description": "On m'a percuté pendant que j'étais garé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T096",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 21252,
+    "description": "J'ai freiné trop tard et tapé la voiture devant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T097",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 13276,
+    "description": "Accident en chaîne sur la rocade."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T098",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 91794,
+    "description": "En sortant du garage, j'ai frotté le mur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T099",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 4219,
+    "description": "On m'a percuté pendant que j'étais garé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T100",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 12029,
+    "description": "On m'a percuté pendant que j'étais garé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T101",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 1456,
+    "description": "En sortant du garage, j'ai frotté le mur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T102",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 6409,
+    "description": "Ma voiture a été abîmée sur le parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T103",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 5120,
+    "description": "J'ai freiné trop tard et tapé la voiture devant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T104",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 1418,
+    "description": "En sortant du garage, j'ai frotté le mur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T105",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 2194,
+    "description": "J'ai freiné trop tard et tapé la voiture devant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T106",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 2164,
+    "description": "Un sanglier a traversé la route."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T107",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 6890,
+    "description": "On m'a percuté pendant que j'étais garé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T108",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 1346,
+    "description": "On m'a percuté pendant que j'étais garé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T109",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 3818,
+    "description": "Accident en chaîne sur la rocade."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T110",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 7370,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T111",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 1877,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T112",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 341,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T113",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 7087,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T114",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 3643,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T115",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-3",
+    "incident_date": "2026-12-05",
+    "incident_type": "collision",
+    "amount_eur": 6699,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T116",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 23572,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T117",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-01-10",
+    "incident_type": "collision",
+    "amount_eur": 17984,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T118",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-2",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 15072,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-T119",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "PR-1",
+    "incident_date": "2026-04-22",
+    "incident_type": "collision",
+    "amount_eur": 22950,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  }
+ ]
+}

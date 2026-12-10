@@ -1,0 +1,7757 @@
+{
+ "policies": {
+  "BR-1": {
+   "policy_id": "BR-1",
+   "coverage": [
+    "collision_damage",
+    "theft",
+    "glass"
+   ],
+   "effective_from": "2026-01-15",
+   "effective_to": "2027-01-14",
+   "deductible_eur": 420
+  },
+  "BR-2": {
+   "policy_id": "BR-2",
+   "coverage": [
+    "collision_damage"
+   ],
+   "effective_from": "2025-10-10",
+   "effective_to": "2026-10-09",
+   "deductible_eur": 310
+  },
+  "BR-3": {
+   "policy_id": "BR-3",
+   "coverage": [
+    "glass",
+    "collision_damage"
+   ],
+   "effective_from": "2026-06-01",
+   "effective_to": "2027-05-31",
+   "deductible_eur": 590
+  },
+  "BR-4": {
+   "policy_id": "BR-4",
+   "coverage": [
+    "glass",
+    "theft"
+   ],
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "deductible_eur": 100
+  }
+ },
+ "cases": [
+  {
+   "claim_id": "ED-001",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 796,
+    "description": "J'ai perdu le contrôle et heurté un talus."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 574.75
+   },
+   "truth": {
+    "amount": 884.75,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-002",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 1535,
+    "description": "J'ai percuté un cerf."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 975.4
+   },
+   "truth": {
+    "amount": 1395.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-003",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 2586,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1399
+   },
+   "truth": {
+    "amount": 1989,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-004",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 3675,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3773
+   },
+   "truth": {
+    "amount": 4083,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-005",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3844,
+    "description": "Un fourgon m'a embouti."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2536.75
+   },
+   "truth": {
+    "amount": 2956.75,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-006",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 1114,
+    "description": "J'ai perdu le contrôle et heurté un talus."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 422.75
+   },
+   "truth": {
+    "amount": 1012.75,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-007",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 4405,
+    "description": "J'ai perdu le contrôle et heurté un talus."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3584.75
+   },
+   "truth": {
+    "amount": 4004.75,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-008",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 4686,
+    "description": "Choc contre une bordure."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3949.75
+   },
+   "truth": {
+    "amount": 4259.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-009",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3388,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3344.75
+   },
+   "truth": {
+    "amount": 3764.75,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-010",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 4131,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3541.4
+   },
+   "truth": {
+    "amount": 4131.4,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-011",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 2496,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2185.75
+   },
+   "truth": {
+    "amount": 2495.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-012",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 692,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 112
+   },
+   "truth": {
+    "amount": 532,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-013",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 5267,
+    "description": "Un fourgon m'a embouti."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3631.4
+   },
+   "truth": {
+    "amount": 4051.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-014",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 780,
+    "description": "J'ai accroché un portail."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 360.4
+   },
+   "truth": {
+    "amount": 780.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-015",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 1106,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 686.4
+   },
+   "truth": {
+    "amount": 1106.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-016",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 776,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 356.4
+   },
+   "truth": {
+    "amount": 776.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-017",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 4298,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3707.75
+   },
+   "truth": {
+    "amount": 4297.75,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-018",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 3748,
+    "description": "Un fourgon m'a embouti."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2293.4
+   },
+   "truth": {
+    "amount": 2883.4,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-019",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 3400,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2810
+   },
+   "truth": {
+    "amount": 3400,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-020",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 5102,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3614.4
+   },
+   "truth": {
+    "amount": 3924.4,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-021",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 1241,
+    "description": "Choc contre une bordure."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 818
+   },
+   "truth": {
+    "amount": 1128,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-022",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 646,
+    "description": "J'ai accroché un portail."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 56.4
+   },
+   "truth": {
+    "amount": 646.4,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-023",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 688,
+    "description": "Accrochage léger au péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 344.4
+   },
+   "truth": {
+    "amount": 764.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-024",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 1162,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 572.4
+   },
+   "truth": {
+    "amount": 1162.4,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-025",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 3933,
+    "description": "Voilà mon dossier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3343
+   },
+   "truth": {
+    "amount": 3933,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-026",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 4598,
+    "description": "Un fourgon m'a embouti."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3760
+   },
+   "truth": {
+    "amount": 4180,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-027",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 3305,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2694.75
+   },
+   "truth": {
+    "amount": 3004.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-028",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 4750,
+    "description": "J'ai accroché un portail."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4159.75
+   },
+   "truth": {
+    "amount": 4749.75,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-029",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 664,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 14
+   },
+   "truth": {
+    "amount": 604,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-030",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 584,
+    "description": "Choc contre une bordure."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 273.75
+   },
+   "truth": {
+    "amount": 583.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-031",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 1668,
+    "description": "J'ai percuté un cerf."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1543
+   },
+   "truth": {
+    "amount": 1853,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-032",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 4115,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3430.75
+   },
+   "truth": {
+    "amount": 3740.75,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-033",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 1248,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 937.75
+   },
+   "truth": {
+    "amount": 1247.75,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-034",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 2726,
+    "description": "Voilà mon dossier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2057.75
+   },
+   "truth": {
+    "amount": 2477.75,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-035",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 931,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 341
+   },
+   "truth": {
+    "amount": 931,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-036",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 835,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 525
+   },
+   "truth": {
+    "amount": 835,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-037",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 3764,
+    "description": "J'ai perdu le contrôle et heurté un talus."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2475
+   },
+   "truth": {
+    "amount": 2895,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-038",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 3611,
+    "description": "Accrochage léger au péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2972.75
+   },
+   "truth": {
+    "amount": 3282.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-039",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 3231,
+    "description": "J'ai perdu le contrôle et heurté un talus."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2811
+   },
+   "truth": {
+    "amount": 3231,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-040",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 1797,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1207
+   },
+   "truth": {
+    "amount": 1797,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-041",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 1018,
+    "description": "J'ai percuté un cerf."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 711
+   },
+   "truth": {
+    "amount": 1131,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-042",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 4217,
+    "description": "Voilà mon dossier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2824
+   },
+   "truth": {
+    "amount": 3244,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-043",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 4688,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3841.75
+   },
+   "truth": {
+    "amount": 4261.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-044",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 2027,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1139
+   },
+   "truth": {
+    "amount": 1559,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-045",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3622,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3604.4
+   },
+   "truth": {
+    "amount": 4024.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-046",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 910,
+    "description": "Voilà mon dossier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 421
+   },
+   "truth": {
+    "amount": 1011,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-047",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 2834,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2839
+   },
+   "truth": {
+    "amount": 3149,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-048",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 1462,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1315
+   },
+   "truth": {
+    "amount": 1625,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-049",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 337,
+    "description": "Voilà mon dossier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 374.75,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-050",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 4589,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2939.75
+   },
+   "truth": {
+    "amount": 3529.75,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-051",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 2540,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1949.75
+   },
+   "truth": {
+    "amount": 2539.75,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-052",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 1812,
+    "description": "Voilà mon dossier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1502
+   },
+   "truth": {
+    "amount": 1812,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-053",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 2603,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2183
+   },
+   "truth": {
+    "amount": 2603,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-054",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3883,
+    "description": "Accrochage léger au péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3463.4
+   },
+   "truth": {
+    "amount": 3883.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-055",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 2767,
+    "description": "Voilà mon dossier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2347.4
+   },
+   "truth": {
+    "amount": 2767.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-056",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 3390,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3080
+   },
+   "truth": {
+    "amount": 3390,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-057",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 4261,
+    "description": "Accrochage léger au péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4314.75
+   },
+   "truth": {
+    "amount": 4734.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-058",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 1110,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 923.4
+   },
+   "truth": {
+    "amount": 1233.4,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-059",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 909,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 599
+   },
+   "truth": {
+    "amount": 909,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-060",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 2317,
+    "description": "Un fourgon m'a embouti."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1984.4
+   },
+   "truth": {
+    "amount": 2574.4,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-061",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 4343,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3922.75
+   },
+   "truth": {
+    "amount": 4342.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-062",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 6058,
+    "description": "Accrochage léger au péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4239.75
+   },
+   "truth": {
+    "amount": 4659.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-063",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 904,
+    "description": "Accrochage léger au péage."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 231.4
+   },
+   "truth": {
+    "amount": 821.4,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-064",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 6153,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4313
+   },
+   "truth": {
+    "amount": 4733,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-065",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 1339,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1029.4
+   },
+   "truth": {
+    "amount": 1339.4,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-066",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 1722,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 904.4
+   },
+   "truth": {
+    "amount": 1324.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-067",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 3414,
+    "description": "J'ai accroché un portail."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3104
+   },
+   "truth": {
+    "amount": 3414,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-068",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 4094,
+    "description": "J'ai percuté un cerf."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3674.4
+   },
+   "truth": {
+    "amount": 4094.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-069",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3677,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3665.4
+   },
+   "truth": {
+    "amount": 4085.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-070",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 2152,
+    "description": "J'ai percuté un cerf."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1366.4
+   },
+   "truth": {
+    "amount": 1956.4,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-071",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 2382,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1962
+   },
+   "truth": {
+    "amount": 2382,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-072",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 4460,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3869.75
+   },
+   "truth": {
+    "amount": 4459.75,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-073",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 1931,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1341
+   },
+   "truth": {
+    "amount": 1931,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-074",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 454,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 504.75,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-075",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 4393,
+    "description": "J'ai perdu le contrôle et heurté un talus."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4082.75
+   },
+   "truth": {
+    "amount": 4392.75,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-076",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 3179,
+    "description": "J'ai percuté un cerf."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2589.4
+   },
+   "truth": {
+    "amount": 3179.4,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-077",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 2690,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2100
+   },
+   "truth": {
+    "amount": 2690,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-078",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 3245,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3295.75
+   },
+   "truth": {
+    "amount": 3605.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-079",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 1833,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1246
+   },
+   "truth": {
+    "amount": 1666,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-080",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 1036,
+    "description": "Voilà mon dossier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 486.75
+   },
+   "truth": {
+    "amount": 796.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-081",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 3505,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3304.4
+   },
+   "truth": {
+    "amount": 3894.4,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-082",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 2898,
+    "description": "Choc contre une bordure."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1919
+   },
+   "truth": {
+    "amount": 2229,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-083",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 3936,
+    "description": "Un fourgon m'a embouti."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3783
+   },
+   "truth": {
+    "amount": 4373,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-084",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 4229,
+    "description": "Choc contre une bordure."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2662.75
+   },
+   "truth": {
+    "amount": 3252.75,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-085",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 1184,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 874
+   },
+   "truth": {
+    "amount": 1184,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-086",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 4505,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4085.4
+   },
+   "truth": {
+    "amount": 4505.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-087",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3818,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3397.75
+   },
+   "truth": {
+    "amount": 3817.75,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-088",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 5832,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3896
+   },
+   "truth": {
+    "amount": 4486,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-089",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 4260,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4423
+   },
+   "truth": {
+    "amount": 4733,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-090",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 253,
+    "description": "Voilà mon dossier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 281.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-091",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 1171,
+    "description": "J'ai percuté un cerf."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 751
+   },
+   "truth": {
+    "amount": 1171,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-092",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 3137,
+    "description": "J'ai percuté un cerf."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2826.75
+   },
+   "truth": {
+    "amount": 3136.75,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-093",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3108,
+    "description": "J'ai perdu le contrôle et heurté un talus."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3033.4
+   },
+   "truth": {
+    "amount": 3453.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-094",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 2952,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1961
+   },
+   "truth": {
+    "amount": 2271,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-095",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3909,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3488.75
+   },
+   "truth": {
+    "amount": 3908.75,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-096",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 1963,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1653
+   },
+   "truth": {
+    "amount": 1963,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-097",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 3031,
+    "description": "Voilà mon dossier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2721
+   },
+   "truth": {
+    "amount": 3031,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-098",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 3483,
+    "description": "Un fourgon m'a embouti."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3173
+   },
+   "truth": {
+    "amount": 3483,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-099",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 1620,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1030
+   },
+   "truth": {
+    "amount": 1620,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-100",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 3006,
+    "description": "J'ai perdu le contrôle et heurté un talus."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3029.75
+   },
+   "truth": {
+    "amount": 3339.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-101",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 4700,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3305
+   },
+   "truth": {
+    "amount": 3615,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-102",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 1609,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1198
+   },
+   "truth": {
+    "amount": 1788,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-103",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 675,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 99.4
+   },
+   "truth": {
+    "amount": 519.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-104",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 1841,
+    "description": "J'ai accroché un portail."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1421.4
+   },
+   "truth": {
+    "amount": 1841.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-105",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 2765,
+    "description": "J'ai perdu le contrôle et heurté un talus."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2175
+   },
+   "truth": {
+    "amount": 2765,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-106",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5800,
+    "description": "Panne, sans accident."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-107",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 300,
+    "description": "La pompe à eau a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-108",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4500,
+    "description": "Embrayage fini."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-109",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6500,
+    "description": "Boîte cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-110",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2900,
+    "description": "Boîte cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-111",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5400,
+    "description": "Panne moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-112",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": "L'alternateur a grillé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-113",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 700,
+    "description": "Panne, sans accident."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-114",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2400,
+    "description": "Boîte cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-115",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5300,
+    "description": "Batterie hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-116",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4200,
+    "description": "Démarreur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-117",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1000,
+    "description": "La pompe à eau a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-118",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6100,
+    "description": "Boîte cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-119",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6100,
+    "description": "Panne moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-120",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5200,
+    "description": "Boîte cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-121",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6600,
+    "description": "L'alternateur a grillé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-122",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4900,
+    "description": "Démarreur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-123",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3300,
+    "description": "Embrayage fini."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-124",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 900,
+    "description": "Batterie hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-125",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-126",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6400,
+    "description": "Embrayage fini."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-127",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1500,
+    "description": "Démarreur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-128",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 700,
+    "description": "Panne, sans accident."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-129",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Démarreur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-130",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6100,
+    "description": "Panne, sans accident."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-131",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1800,
+    "description": "La pompe à eau a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-132",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1900,
+    "description": "Courroie de distribution rompue."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-133",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4700,
+    "description": "Panne, sans accident."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-134",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 200,
+    "description": "Freins usés."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-135",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6200,
+    "description": "Batterie hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-136",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6100,
+    "description": "Panne moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-137",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5100,
+    "description": "Panne moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-138",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2200,
+    "description": "Embrayage fini."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-139",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": "Engine overheating."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-140",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1400,
+    "description": "Engine overheating."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-141",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3600,
+    "description": "Boîte cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-142",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6300,
+    "description": "L'alternateur a grillé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-143",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4100,
+    "description": "Démarreur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-144",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-145",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 300,
+    "description": "Boîte cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-146",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 400,
+    "description": "Démarreur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-147",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-05-19",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3700,
+    "description": "Embrayage fini."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-148",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 4748,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-149",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 2178,
+    "description": "Accrochage léger au péage."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-150",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 1613,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-151",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 3394,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-152",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 1525,
+    "description": "J'ai percuté un cerf."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-153",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 3009,
+    "description": "J'ai accroché un portail."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-154",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 2699,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-155",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 680,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-156",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 1024,
+    "description": "Un fourgon m'a embouti."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-157",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 925,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-158",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 2870,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-159",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 1569,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1569,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-160",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 2209,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2208.75,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-161",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3123,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3123,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-162",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 1521,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1521,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-163",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 1683,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1683,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-164",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 4763,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4763,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-165",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 394,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 394.4,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-166",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 1923,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1922.75,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-167",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 1718,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1718,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-168",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 1451,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1451,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-169",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 391,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 391.4,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-170",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 4703,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4703,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-171",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 1706,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1705.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-172",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 2083,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2083,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-173",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 2842,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2842,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-174",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 2295,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2294.75,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-175",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 2879,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2879,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-176",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 4339,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4338.75,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-177",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 412,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 412,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-178",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 4612,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4611.75,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-179",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 4324,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4324,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-180",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 4714,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4714,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-181",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 1947,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1947,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-182",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3299,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3299.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-183",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 3666,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3666.4,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-184",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 3727,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3726.75,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-185",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 3769,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3769,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-186",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 1175,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1175,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-187",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 398,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 398,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-188",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 1829,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1828.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-189",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 1212,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1212,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-190",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 4306,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4305.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-191",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 1666,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1666,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-192",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Le moteur est mort dans l'accident."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-193",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "J'ai percuté une souche, carter cassé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-194",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Panne à cause d'un choc."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-195",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Boîte cassée après l'accrochage."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-196",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "The battery broke in the collision."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-197",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "On m'a embouti, le moteur ne démarre plus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-198",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Aucune idée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-199",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "À vérifier."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-200",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Elle ne va pas bien."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-201",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 4117,
+    "description": "Panne de démarreur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4117,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-202",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 3986,
+    "description": "Moteur grillé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3986,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-203",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3066,
+    "description": "Boîte en panne."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3065.75,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-204",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3755,
+    "description": "Engine dead."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3755,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-205",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 3934,
+    "description": "Les freins ont lâché."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3934,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-206",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-207",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-208",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-05-31",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-209",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2027-01-15",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-210",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-211",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-212",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-213",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-214",
+   "why": "Police inconnue",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-404",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-215",
+   "why": "Sinistre habitation",
+   "files": [],
+   "claim": {
+    "domain": "home",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-216",
+   "why": "Responsabilité civile",
+   "files": [],
+   "claim": {
+    "domain": "liability",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-217",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-218",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-219",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-220",
+   "why": "PDF cassé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-221",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 2602,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2602,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-222",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 4649,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4648.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-223",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 3540,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3540.4,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-224",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 959,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 958.75,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-225",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 1716,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1716,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-226",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 2431,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2430.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-227",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 1244,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1244.4,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-228",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 3852,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3851.75,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-229",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 3163,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3163.4,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-230",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 3371,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3371,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-231",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 2931,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2930.75,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-232",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-233",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-234",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-235",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-236",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 2594,
+    "description": "Choc, aile droite."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2594,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-237",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 1439,
+    "description": "Percuté à l'arrière au feu."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1439.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-238",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 754,
+    "description": "Collision frontale, capot touché."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 754,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-239",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 1110,
+    "description": "Accident, côté passager."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1109.75,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-240",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 8034,
+    "description": "J'ai perdu le contrôle et heurté un talus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2295.4,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-241",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 6417,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3774.75,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-242",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 1738,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 868.75,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-243",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 8310,
+    "description": "J'ai accroché un portail."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4154.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-244",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 4320,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2541,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-245",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 412,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 242.4,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-246",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 4763,
+    "description": "J'ai perdu le contrôle et heurté un talus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1360.75,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-247",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 8879,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1268.4,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-248",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 13357,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3816.4,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-249",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 22662,
+    "description": "Un fourgon m'a embouti."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3237.4,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-250",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 2667,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 381,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-251",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 4393,
+    "description": "J'ai accroché un portail."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2584.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-252",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 8414,
+    "description": "J'ai perdu le contrôle et heurté un talus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4206.75,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-253",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 8306,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4153,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-254",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 6044,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3555,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-255",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 24647,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3521,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-256",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 5536,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3256.75,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-257",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 6288,
+    "description": "Voilà mon dossier."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3699,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-258",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3481,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1740.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-259",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 3470,
+    "description": "Un fourgon m'a embouti."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2041,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-260",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 5581,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3283,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-261",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 6628,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3314,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-262",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 1847,
+    "description": "J'ai accroché un portail."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1847,
+    "date": "2025-09-01"
+   }
+  },
+  {
+   "claim_id": "ED-263",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 957,
+    "description": "Collision en ville."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 957.4,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-264",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 1728,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1728,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-265",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 1963,
+    "description": "J'ai percuté un cerf."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1963.4,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-266",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 4653,
+    "description": "J'ai percuté un cerf."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4653,
+    "date": "2025-09-01"
+   }
+  },
+  {
+   "claim_id": "ED-267",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 2157,
+    "description": "Choc contre une bordure."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2157,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-268",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 4408,
+    "description": "Un fourgon m'a embouti."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4408,
+    "date": "2025-09-01"
+   }
+  },
+  {
+   "claim_id": "ED-269",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 2990,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2989.75,
+    "date": "2025-09-01"
+   }
+  },
+  {
+   "claim_id": "ED-270",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 700,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 700,
+    "date": "2025-09-01"
+   }
+  },
+  {
+   "claim_id": "ED-271",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 4546,
+    "description": "Accident en me garant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4546,
+    "date": "2025-09-01"
+   }
+  },
+  {
+   "claim_id": "ED-272",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 2332,
+    "description": "Une voiture a grillé le feu et m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2332,
+    "date": "2025-09-01"
+   }
+  },
+  {
+   "claim_id": "ED-273",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 860,
+    "description": "Voilà mon dossier."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 860,
+    "date": "2025-09-01"
+   }
+  },
+  {
+   "claim_id": "ED-274",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 1646,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1646,
+    "date": "2025-09-01"
+   }
+  },
+  {
+   "claim_id": "ED-275",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 277,
+    "description": "Accrochage léger au péage."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 277.4,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-276",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 409,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 409,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-277",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 1396,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1396,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-278",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 2925,
+    "description": "J'ai percuté un cerf."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2925,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-279",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 2278,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2278.4,
+    "date": "2025-09-01"
+   }
+  },
+  {
+   "claim_id": "ED-280",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 4235,
+    "description": "On a cogné ma voiture."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4235,
+    "date": "2025-09-01"
+   }
+  },
+  {
+   "claim_id": "ED-281",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3178,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3177.75,
+    "date": "2025-09-01"
+   }
+  },
+  {
+   "claim_id": "ED-282",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 3216,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3216,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-283",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 2851,
+    "description": "My car was hit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2851,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-284",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 735,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 735.4,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-285",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 1313,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1313,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-286",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 2895,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2894.75,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-287",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 3744,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3744,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-288",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 3460,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3460.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-289",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3973,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3973,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-290",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 1049,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1049,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-291",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 399,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 399,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-292",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3826,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3826.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-293",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 2785,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2785.4,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-294",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 12179,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3044.75,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-295",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 16947,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4236.75,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-296",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 15970,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3992.4,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-297",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 7363,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1840.75,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-298",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 13767,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3441.75,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-299",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 14884,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3721,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-300",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 16060,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4015,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-301",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 10230,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2557.4,
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "claim_id": "ED-302",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 2214,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-303",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 2673,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-304",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 622,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-305",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 2541,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-306",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 1514,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "ED-307",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 3677,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3677.4,
+    "date": "2028-07-07"
+   }
+  },
+  {
+   "claim_id": "ED-308",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 318,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 318,
+    "date": "2028-07-07"
+   }
+  },
+  {
+   "claim_id": "ED-309",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 3705,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3704.75,
+    "date": "2028-07-07"
+   }
+  },
+  {
+   "claim_id": "ED-310",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 1201,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1201,
+    "date": "2028-07-07"
+   }
+  },
+  {
+   "claim_id": "ED-311",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 962,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2887,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-312",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 972,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2917,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-313",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 846,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2537,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-314",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 930,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2790,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-315",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 1028,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3083.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-316",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 2756,
+    "description": "Accident avec une voiture volée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2756,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-317",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 4454,
+    "description": "J'étais alcoolisé, choc contre un muret."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4454,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-318",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-11-28",
+    "incident_type": "collision",
+    "amount_eur": 1808,
+    "description": "J'ai embouti sa voiture exprès."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1808.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "ED-319",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 837,
+    "description": "Collision, permis retiré."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 836.75,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-320",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 2401,
+    "description": "Drunk driver hit me."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2400.75,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-321",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 2682,
+    "description": "Course de rue, j'ai percuté un mur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2682.4,
+    "date": "2025-12-06"
+   }
+  },
+  {
+   "claim_id": "ED-322",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 3631,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3211.4
+   },
+   "truth": {
+    "amount": 3631.4,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-323",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2027-03-17",
+    "incident_type": "collision",
+    "amount_eur": 3583,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2993
+   },
+   "truth": {
+    "amount": 3583,
+    "date": "2027-03-25"
+   }
+  },
+  {
+   "claim_id": "ED-324",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-3",
+    "incident_date": "2026-06-01",
+    "incident_type": "collision",
+    "amount_eur": 3963,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3373
+   },
+   "truth": {
+    "amount": 3963,
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "claim_id": "ED-325",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 4401,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3981
+   },
+   "truth": {
+    "amount": 4401,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-326",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2026-10-09",
+    "incident_type": "collision",
+    "amount_eur": 2015,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1704.75
+   },
+   "truth": {
+    "amount": 2014.75,
+    "date": "2026-10-12"
+   }
+  },
+  {
+   "claim_id": "ED-327",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-1",
+    "incident_date": "2026-01-15",
+    "incident_type": "collision",
+    "amount_eur": 280,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 280,
+    "date": "2026-01-18"
+   }
+  },
+  {
+   "claim_id": "ED-328",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "BR-2",
+    "incident_date": "2025-12-05",
+    "incident_type": "collision",
+    "amount_eur": 2787,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2477.4
+   },
+   "truth": {
+    "amount": 2787.4,
+    "date": "2025-12-06"
+   }
+  }
+ ]
+}

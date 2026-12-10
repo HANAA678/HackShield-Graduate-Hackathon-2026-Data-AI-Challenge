@@ -1,0 +1,14 @@
+{
+  "MiniLM multilingue": {
+    "precision_at_1": 0.769,
+    "recall_at_3": 0.885,
+    "mrr": 0.85,
+    "questions": 26
+  },
+  "E5 multilingue": {
+    "precision_at_1": 0.731,
+    "recall_at_3": 0.923,
+    "mrr": 0.825,
+    "questions": 26
+  }
+}

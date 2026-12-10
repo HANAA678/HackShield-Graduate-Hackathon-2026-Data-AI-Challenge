@@ -1,0 +1,3 @@
+Invoice
+Date: 06-12-2025
+Total due: 836,75 EUR

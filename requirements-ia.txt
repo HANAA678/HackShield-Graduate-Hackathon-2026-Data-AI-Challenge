@@ -1,0 +1,7 @@
+# IA facultative : pip install -r requirements-ia.txt
+ultralytics
+faster-whisper
+rapidocr-onnxruntime
+pypdfium2
+
+sentence-transformers

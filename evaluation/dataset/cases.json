@@ -1,0 +1,942 @@
+{
+ "policies": {
+  "EV-1": {
+   "policy_id": "EV-1",
+   "coverage": [
+    "collision_damage",
+    "theft"
+   ],
+   "effective_from": "2026-03-01",
+   "effective_to": "2027-02-28",
+   "deductible_eur": 250
+  },
+  "EV-2": {
+   "policy_id": "EV-2",
+   "coverage": [
+    "collision_damage"
+   ],
+   "effective_from": "2026-01-15",
+   "effective_to": "2026-09-30",
+   "deductible_eur": 600
+  },
+  "EV-3": {
+   "policy_id": "EV-3",
+   "coverage": [
+    "third_party_liability"
+   ],
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "deductible_eur": 0
+  },
+  "EV-4": {
+   "policy_id": "EV-4",
+   "coverage": [
+    "collision_damage",
+    "glass"
+   ],
+   "effective_from": "2025-07-01",
+   "effective_to": "2026-06-30",
+   "deductible_eur": 1200
+  },
+  "EV-5": {
+   "policy_id": "EV-5",
+   "coverage": [
+    "collision_damage"
+   ],
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "deductible_eur": 0
+  }
+ },
+ "cases": [
+  {
+   "claim_id": "EVAL-001",
+   "why": "Dossier simple",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1750
+   }
+  },
+  {
+   "claim_id": "EVAL-002",
+   "why": "Devis en PDF",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1750
+   }
+  },
+  {
+   "claim_id": "EVAL-003",
+   "why": "Montant avec virgule",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 1235,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 984.5
+   }
+  },
+  {
+   "claim_id": "EVAL-004",
+   "why": "Montant avec point des milliers",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2340,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2090
+   }
+  },
+  {
+   "claim_id": "EVAL-005",
+   "why": "Premier jour du contrat",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-03-01",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1750
+   }
+  },
+  {
+   "claim_id": "EVAL-006",
+   "why": "Dernier jour du contrat",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1400
+   }
+  },
+  {
+   "claim_id": "EVAL-007",
+   "why": "Franchise nulle",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-5",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2000
+   }
+  },
+  {
+   "claim_id": "EVAL-008",
+   "why": "Montant déclaré un peu supérieur au devis",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2400,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1750
+   }
+  },
+  {
+   "claim_id": "EVAL-009",
+   "why": "Pare-chocs rayé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1750
+   }
+  },
+  {
+   "claim_id": "EVAL-010",
+   "why": "Choc arrière",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1750
+   }
+  },
+  {
+   "claim_id": "EVAL-011",
+   "why": "Trois photos, un seul dommage",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "damage-front-bumper.svg",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1750
+   }
+  },
+  {
+   "claim_id": "EVAL-012",
+   "why": "Devis le jour du sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1750
+   }
+  },
+  {
+   "claim_id": "EVAL-013",
+   "why": "Franchise supérieure au devis : couvert, rien à verser",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-4",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 900,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   }
+  },
+  {
+   "claim_id": "EVAL-014",
+   "why": "Devis qui écrit « Total à payer »",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1750
+   }
+  },
+  {
+   "claim_id": "EVAL-015",
+   "why": "Date du devis au format français",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1750
+   }
+  },
+  {
+   "claim_id": "EVAL-016",
+   "why": "Photo décrite avec un mot inattendu",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1750
+   }
+  },
+  {
+   "claim_id": "EVAL-017",
+   "why": "Panne sans devis",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-018",
+   "why": "Panne avec devis",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-019",
+   "why": "Panne, responsabilité civile seule",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-3",
+    "incident_date": "2026-05-10",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-020",
+   "why": "Panne avec photo d'une voiture intacte",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-021",
+   "why": "Panne le dernier jour du contrat",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-4",
+    "incident_date": "2026-06-30",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-022",
+   "why": "Panne très chère",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 18000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-023",
+   "why": "Panne qui aurait suivi un choc : récit contradictoire",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Le moteur a cassé après un choc violent contre un trottoir."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-024",
+   "why": "Devis manquant",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-025",
+   "why": "Aucune photo",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-026",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-027",
+   "why": "PDF illisible",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-028",
+   "why": "Photo vide",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-029",
+   "why": "Police inconnue",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-9",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-030",
+   "why": "Sinistre habitation",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "home",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-031",
+   "why": "Type de sinistre non prévu",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "other",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-032",
+   "why": "Collision sans garantie collision",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-3",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-033",
+   "why": "Sinistre avant le début du contrat",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-02-28",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-034",
+   "why": "Contrat expiré",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-2",
+    "incident_date": "2026-10-01",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-035",
+   "why": "Devis sans montant",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-036",
+   "why": "Montant 4 fois le devis et devis antérieur",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 8000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-037",
+   "why": "Montant 10 fois le devis et devis antérieur",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-5",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 9000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-038",
+   "why": "Double contradiction, devis PDF",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 6000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-039",
+   "why": "Double contradiction, choc arrière",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-2",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 7000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-040",
+   "why": "Montant 5 fois le devis seulement",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 10000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-041",
+   "why": "Devis antérieur de deux mois seulement",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-042",
+   "why": "Devis daté de la veille",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "EVAL-043",
+   "why": "Montant 3 fois le devis, photo arrière",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "EV-1",
+    "incident_date": "2026-05-10",
+    "incident_type": "collision",
+    "amount_eur": 6000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  }
+ ]
+}

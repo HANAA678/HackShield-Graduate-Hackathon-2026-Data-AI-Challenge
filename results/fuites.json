@@ -1,0 +1,31 @@
+{
+  "dossiers_sans_phrase_commune": 228,
+  "justes_sans_phrase_commune": 210,
+  "phrases_test": 96,
+  "phrases_reglage": 791,
+  "phrases_identiques": 5,
+  "phrases_tres_proches": 12,
+  "dossiers_identiques": 0,
+  "seuil_ressemblance": 0.85,
+  "identiques": [
+    "bas de caisse gauche abime.",
+    "hayon cabosse.",
+    "image trop sombre.",
+    "pare-chocs avant decroche.",
+    "the gearbox failed."
+  ],
+  "tres_proches": [
+    "alternateur mort.",
+    "choc par l'arriere.",
+    "le choc a abime le moteur.",
+    "lunette arriere eclatee.",
+    "panne d'alternateur.",
+    "panne mecanique, aucune collision.",
+    "pare-chocs arriere tordu.",
+    "plus de freinage.",
+    "rear bumper cracked.",
+    "retroviseur gauche fendu.",
+    "surchauffe du moteur.",
+    "un choc cote passager."
+  ]
+}

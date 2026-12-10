@@ -1,0 +1,5 @@
+Carrosserie Exemple
+Devis emis le 09.01.2026
+Total HT : 3000.42
+TVA 20 % : 600.08
+Total TTC : 3.600,50 EUR

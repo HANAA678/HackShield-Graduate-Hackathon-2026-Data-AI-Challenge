@@ -1,0 +1,29 @@
+{
+  "frozen_at": "2026-12-10T19:15:50+00:00",
+  "fraud_threshold": 0.6,
+  "fraud_ratio": 1.5,
+  "files": {
+    "backend/agents/arbiter.py": "7f9bd6a8edf2929d49988f27ec2dfacaffd61f9b10f398f0f7a3dbc3d738688a",
+    "backend/agents/audit.py": "4588c7b2c673b49ce26c005fe655184f82356c4df83c69741351a1b97a53df81",
+    "backend/agents/fraud.py": "09ff840f403f12d4e4e445f544b1ce5090b9c0150b8696a7e3d3ad8821ba70f9",
+    "backend/agents/contract.py": "4bc7be5354ca9269f1cdbbd7795ad10ab1171d07131cacde67f84496cdac8c40",
+    "backend/agents/form.py": "4a28d83b8b577f4b19f3504cdc03bcf02161ab68c92efafedc42893e4287a3c6",
+    "backend/agents/pdf.py": "f36504a3d495f4e1714eb6d9c1a972620c5f257f16e6430731122beb5ee95e48",
+    "backend/agents/image.py": "05f4cbc09375e6c5050a08190da77fe393640ebb86bdb2f913c3787d712c6f15",
+    "backend/agents/audio.py": "1edf5380785be4cf7d41d7ae20d114036b3ebc56a9be7b1160448f002321286e",
+    "backend/citations.py": "bfd0fac30d570515daac000d703993fed215d209d02e63d490b0e829d0311e63",
+    "backend/evidence.py": "5cafc030862f6570a701eed744725597959b92650fd1e48f51afcea7b74873e8",
+    "backend/orchestrator.py": "98ed9ad06a8fea8e96601ebbda14a875e5332deca41ca2c3066b6a0bee32fd34",
+    "backend/ingest.py": "fb7b291d2a9399aa24c6ab62a411c46d2ab3da5308ff601ecbf21a38783fc0ec",
+    "backend/reading.py": "3fa3bc4a7cec3617cdf5e1b1476112cff51b08465d0634a34e68d294eac44745",
+    "backend/rag.py": "10de70695254e7a582dce1be85e723b954db2874a784891e38a70ebfa033dced",
+    "backend/ocr.py": "e06031d6cf10c7006e6c0b7f673657b059c79d2d22bf56cfbe3c5a3b6aaacc39",
+    "backend/lexical.py": "108411ce12123eae3c84f76bdc2b4eac9761cffe2d4457ea7dc4564776becb8d",
+    "backend/semantic.py": "2e509977f9214c87e420659ade040a1a86e368d6a7d7e2d2a3b0a395629a6f42",
+    "backend/vision.py": "5008344b11fa70e37e2832bef6aa721d643fb74238c47396c49d7319ec7ddcc2",
+    "backend/media.py": "a637e7f192d452ca8c56f224367b78a2f7b6b1a6dc76a0c6318b4879bd44feff",
+    "backend/speech.py": "9601947e353a20c898a501e56e908bc7a725bd0953990819d24546c4ecb02825",
+    "backend/models.py": "7233b0b30d59ad0771c37aa419334366ca66b5b3aeff937012252b5d9d5921a9",
+    "backend/quality.py": "f174b4d8620435b743f5282beb0ed07aa38bc50a1f7d02c62b6d3eb4ab84d524"
+  }
+}

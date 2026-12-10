@@ -1,0 +1,23 @@
+{
+  "claim_id": "CLM-SYN-003",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud_score": 0.83,
+  "fraud_signals": [
+    "Montant déclaré 5.3 fois supérieur au devis (ev-form-amount, ev-pdf-estimate-amount).",
+    "Devis antérieur au sinistre (ev-form-incident-date, ev-pdf-estimate-amount)."
+  ],
+  "eligible_amount_eur": null,
+  "citations": [
+    "ev-form-amount",
+    "ev-pdf-estimate-amount",
+    "ev-form-incident-date",
+    "ev-clause-c-01",
+    "C-01",
+    "ev-clause-c-04",
+    "C-04"
+  ],
+  "confidence": 0.82,
+  "needs_human_review": true,
+  "explanation": "Contradictions à vérifier par un gestionnaire (clause C-04). Un signal n'est pas une preuve de fraude."
+}

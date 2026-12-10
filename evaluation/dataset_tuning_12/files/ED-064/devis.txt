@@ -1,0 +1,4 @@
+Invoice
+Date: 18/01/2026
+Zone endommagée : hayon
+Total due: 4 733,00 EUR

@@ -1,0 +1,2463 @@
+{
+ "policies": {
+  "FN-1": {
+   "policy_id": "FN-1",
+   "coverage": [
+    "collision_damage"
+   ],
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "deductible_eur": 350
+  },
+  "FN-2": {
+   "policy_id": "FN-2",
+   "coverage": [
+    "collision_damage",
+    "glass",
+    "theft"
+   ],
+   "effective_from": "2025-09-15",
+   "effective_to": "2026-09-14",
+   "deductible_eur": 75
+  },
+  "FN-3": {
+   "policy_id": "FN-3",
+   "coverage": [
+    "glass",
+    "collision_damage"
+   ],
+   "effective_from": "2026-05-01",
+   "effective_to": "2027-04-30",
+   "deductible_eur": 1500
+  },
+  "FN-4": {
+   "policy_id": "FN-4",
+   "coverage": [
+    "third_party_liability"
+   ],
+   "effective_from": "2026-03-01",
+   "effective_to": "2027-02-28",
+   "deductible_eur": 0
+  }
+ },
+ "cases": [
+  {
+   "claim_id": "FINAL-001",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 336,
+    "description": "Le conducteur d'en face n'a pas respecté le stop."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 261
+   }
+  },
+  {
+   "claim_id": "FINAL-002",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 1554,
+    "description": "J'ai mal évalué la distance et j'ai embouti la voiture de devant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 53.99
+   }
+  },
+  {
+   "claim_id": "FINAL-003",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 4435,
+    "description": "Voiture rayée par un inconnu devant chez moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4084.99
+   }
+  },
+  {
+   "claim_id": "FINAL-004",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 10144,
+    "description": "Le conducteur d'en face n'a pas respecté le stop."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 6645.99
+   }
+  },
+  {
+   "claim_id": "FINAL-005",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 6037,
+    "description": "Le conducteur d'en face n'a pas respecté le stop."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 6357.99
+   }
+  },
+  {
+   "claim_id": "FINAL-006",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 4366,
+    "description": "Choc léger dans un parking souterrain."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4500.99
+   }
+  },
+  {
+   "claim_id": "FINAL-007",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 1922,
+    "description": "Choc léger dans un parking souterrain."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1527
+   }
+  },
+  {
+   "claim_id": "FINAL-008",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 5536,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3467.99
+   }
+  },
+  {
+   "claim_id": "FINAL-009",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 5579,
+    "description": "J'ai mal évalué la distance et j'ai embouti la voiture de devant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5228.99
+   }
+  },
+  {
+   "claim_id": "FINAL-010",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 8014,
+    "description": "Collision avec un vélo au rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 6328
+   }
+  },
+  {
+   "claim_id": "FINAL-011",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 986,
+    "description": "Voiture rayée par un inconnu devant chez moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   }
+  },
+  {
+   "claim_id": "FINAL-012",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 6149,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5798.99
+   }
+  },
+  {
+   "claim_id": "FINAL-013",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 4859,
+    "description": "Voiture rayée par un inconnu devant chez moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2549
+   }
+  },
+  {
+   "claim_id": "FINAL-014",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 4345,
+    "description": "Choc léger dans un parking souterrain."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3271
+   }
+  },
+  {
+   "claim_id": "FINAL-015",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 2555,
+    "description": "A lorry crashed into my car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2763.99
+   }
+  },
+  {
+   "claim_id": "FINAL-016",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 1179,
+    "description": "Collision avec un vélo au rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   }
+  },
+  {
+   "claim_id": "FINAL-017",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 7398,
+    "description": "Voiture rayée par un inconnu devant chez moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4751.99
+   }
+  },
+  {
+   "claim_id": "FINAL-018",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 5205,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4855
+   }
+  },
+  {
+   "claim_id": "FINAL-019",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 5272,
+    "description": "A lorry crashed into my car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5508
+   }
+  },
+  {
+   "claim_id": "FINAL-020",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 3506,
+    "description": "Un bus a accroché ma voiture en tournant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3820
+   }
+  },
+  {
+   "claim_id": "FINAL-021",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 10067,
+    "description": "Un bus a accroché ma voiture en tournant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 6867.99
+   }
+  },
+  {
+   "claim_id": "FINAL-022",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 1831,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1684
+   }
+  },
+  {
+   "claim_id": "FINAL-023",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 4449,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4867.99
+   }
+  },
+  {
+   "claim_id": "FINAL-024",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 5817,
+    "description": "J'ai mal évalué la distance et j'ai embouti la voiture de devant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3937
+   }
+  },
+  {
+   "claim_id": "FINAL-025",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 3294,
+    "description": "Le conducteur d'en face n'a pas respecté le stop."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3218.99
+   }
+  },
+  {
+   "claim_id": "FINAL-026",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 9631,
+    "description": "Le conducteur d'en face n'a pas respecté le stop."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5142
+   }
+  },
+  {
+   "claim_id": "FINAL-027",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 10420,
+    "description": "J'ai mal évalué la distance et j'ai embouti la voiture de devant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5686
+   }
+  },
+  {
+   "claim_id": "FINAL-028",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 1235,
+    "description": "Voiture rayée par un inconnu devant chez moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 501.99
+   }
+  },
+  {
+   "claim_id": "FINAL-029",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 1815,
+    "description": "A lorry crashed into my car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1941.99
+   }
+  },
+  {
+   "claim_id": "FINAL-030",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 4647,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3663
+   }
+  },
+  {
+   "claim_id": "FINAL-031",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 4754,
+    "description": "A lorry crashed into my car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4931.99
+   }
+  },
+  {
+   "claim_id": "FINAL-032",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 5190,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3228.99
+   }
+  },
+  {
+   "claim_id": "FINAL-033",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 6022,
+    "description": "Voiture rayée par un inconnu devant chez moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 6340.99
+   }
+  },
+  {
+   "claim_id": "FINAL-034",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 3438,
+    "description": "Un bus a accroché ma voiture en tournant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3363
+   }
+  },
+  {
+   "claim_id": "FINAL-035",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 4946,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5145.99
+   }
+  },
+  {
+   "claim_id": "FINAL-036",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 4808,
+    "description": "Un bus a accroché ma voiture en tournant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3308
+   }
+  },
+  {
+   "claim_id": "FINAL-037",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 5174,
+    "description": "Le conducteur d'en face n'a pas respecté le stop."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5399
+   }
+  },
+  {
+   "claim_id": "FINAL-038",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 5324,
+    "description": "Choc léger dans un parking souterrain."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 5249
+   }
+  },
+  {
+   "claim_id": "FINAL-039",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 6356,
+    "description": "Un bus a accroché ma voiture en tournant."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 6006
+   }
+  },
+  {
+   "claim_id": "FINAL-040",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 5833,
+    "description": "Collision avec un vélo au rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4786
+   }
+  },
+  {
+   "claim_id": "FINAL-041",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 2352,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1546.99
+   }
+  },
+  {
+   "claim_id": "FINAL-042",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 1278,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1345
+   }
+  },
+  {
+   "claim_id": "FINAL-043",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-03-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2600,
+    "description": "Alternator dead, engine will not start."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-044",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-03-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 500,
+    "description": "Alternator dead, engine will not start."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-045",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-4",
+    "incident_date": "2026-03-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5300,
+    "description": "Alternator dead, engine will not start."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-046",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-03-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": "Problème de boîte automatique."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-047",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-03-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "La courroie de distribution a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-048",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-4",
+    "incident_date": "2026-07-07",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 7000,
+    "description": "Alternator dead, engine will not start."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-049",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-4",
+    "incident_date": "2026-07-07",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4800,
+    "description": "Problème de boîte automatique."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-050",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-03-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-051",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-4",
+    "incident_date": "2026-07-07",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 7200,
+    "description": "La courroie de distribution a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-052",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-4",
+    "incident_date": "2026-07-07",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 8100,
+    "description": "Problème de boîte automatique."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-053",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-4",
+    "incident_date": "2026-03-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4500,
+    "description": "Surchauffe du moteur en plein été."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-054",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-07-07",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1000,
+    "description": "Problème de boîte automatique."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-055",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-4",
+    "incident_date": "2026-07-07",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 8600,
+    "description": "Pompe à injection défectueuse."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-056",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-03-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4400,
+    "description": "Alternator dead, engine will not start."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-057",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-07-07",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3900,
+    "description": "Panne sur l'autoroute, dépannage demandé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-058",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-03-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6700,
+    "description": "Panne sur l'autoroute, dépannage demandé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-059",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-4",
+    "incident_date": "2026-03-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5500,
+    "description": "Panne sur l'autoroute, dépannage demandé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-060",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-4",
+    "incident_date": "2026-03-01",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1600,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-061",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 4388,
+    "description": "Collision avec un vélo au rond-point."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-062",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 5017,
+    "description": "Collision avec un vélo au rond-point."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-063",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 3727,
+    "description": "Le conducteur d'en face n'a pas respecté le stop."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-064",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 1810,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-065",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 4398,
+    "description": "A lorry crashed into my car."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-066",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 2933,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-067",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 1998,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-068",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 6388,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-069",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 5606,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-070",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 1979,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-071",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 2913,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-072",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 1904,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-073",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 1096,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-074",
+   "why": "Photo sans dommage",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 5638,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-075",
+   "why": "Panne déclarée, autre récit",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Après une collision sur la nationale, la voiture a calé définitivement."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-076",
+   "why": "Panne déclarée, autre récit",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Moteur cassé : une voiture m'avait percuté la veille."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-077",
+   "why": "Panne déclarée, autre récit",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "J'ai roulé dans un nid-de-poule, le carter est percé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-078",
+   "why": "Panne déclarée, autre récit",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Breakdown following an accident with a van."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-079",
+   "why": "Panne déclarée, autre récit",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Quelqu'un a forcé la serrure."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-080",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 983,
+    "description": "Le moteur ne tourne plus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-081",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 3618,
+    "description": "Panne totale de la boîte de vitesses."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-082",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 5439,
+    "description": "Plus de freins, le garage dit que c'est l'usure."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-083",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 3718,
+    "description": "Dead battery."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-084",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-15",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-085",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-04-30",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-086",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-4",
+    "incident_date": "2026-02-28",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-087",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-088",
+   "why": "Police inconnue",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "ZZ",
+    "incident_date": "2026-08-03",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-089",
+   "why": "Sinistre santé",
+   "files": [],
+   "claim": {
+    "domain": "health",
+    "policy_id": "FN-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-090",
+   "why": "Devis vide",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-091",
+   "why": "Devis PDF cassé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-092",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 56208,
+    "description": "J'ai mal évalué la distance et j'ai embouti la voiture de devant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-093",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 15742,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-094",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 2884,
+    "description": "Le conducteur d'en face n'a pas respecté le stop."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-095",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 13720,
+    "description": "Voiture rayée par un inconnu devant chez moi."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-096",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 17547,
+    "description": "Choc léger dans un parking souterrain."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-097",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 3211,
+    "description": "J'ai mal évalué la distance et j'ai embouti la voiture de devant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-098",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 14352,
+    "description": "Voiture rayée par un inconnu devant chez moi."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-099",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 53248,
+    "description": "Voiture rayée par un inconnu devant chez moi."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-100",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 7951,
+    "description": "Choc léger dans un parking souterrain."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-101",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 5688,
+    "description": "Choc léger dans un parking souterrain."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-102",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 2389,
+    "description": "J'ai mal évalué la distance et j'ai embouti la voiture de devant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-103",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 5136,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-104",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 2734,
+    "description": "A lorry crashed into my car."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-105",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 1311,
+    "description": "Le conducteur d'en face n'a pas respecté le stop."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-106",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 2563,
+    "description": "J'ai mal évalué la distance et j'ai embouti la voiture de devant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-107",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 1578,
+    "description": "J'ai mal évalué la distance et j'ai embouti la voiture de devant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-108",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 6054,
+    "description": "Choc léger dans un parking souterrain."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-109",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 6694,
+    "description": "J'ai mal évalué la distance et j'ai embouti la voiture de devant."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-110",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 1803,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-111",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-09-14",
+    "incident_type": "collision",
+    "amount_eur": 6475,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-112",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 6577,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-113",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-2",
+    "incident_date": "2026-06-11",
+    "incident_type": "collision",
+    "amount_eur": 5568,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-114",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 769,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-115",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 1586,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-116",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 6120,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-117",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-12-01",
+    "incident_type": "collision",
+    "amount_eur": 14275,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-118",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-3",
+    "incident_date": "2026-10-19",
+    "incident_type": "collision",
+    "amount_eur": 29395,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FINAL-119",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "FN-1",
+    "incident_date": "2026-01-01",
+    "incident_type": "collision",
+    "amount_eur": 4525,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   }
+  }
+ ]
+}

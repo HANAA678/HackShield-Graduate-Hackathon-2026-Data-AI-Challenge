@@ -1,0 +1,134 @@
+{
+  "claim_id": "CLM-SYN-004",
+  "domain": "auto",
+  "evidences": [
+    {
+      "evidence_id": "ev-form-incident-date",
+      "source_type": "form",
+      "source_ref": "claims.json#/3/incident/date",
+      "claim": "Le sinistre est déclaré le 2026-11-28.",
+      "confidence": 1.0,
+      "attributes": {
+        "incident_date": "2026-11-28"
+      }
+    },
+    {
+      "evidence_id": "ev-form-incident-type",
+      "source_type": "form",
+      "source_ref": "claims.json#/3/incident/type",
+      "claim": "Type de sinistre déclaré : mechanical_failure.",
+      "confidence": 1.0,
+      "attributes": {
+        "incident_type": "mechanical_failure"
+      }
+    },
+    {
+      "evidence_id": "ev-form-amount",
+      "source_type": "form",
+      "source_ref": "claims.json#/3/estimated_amount_eur",
+      "claim": "Montant déclaré : 3100 EUR.",
+      "confidence": 1.0,
+      "attributes": {
+        "amount_eur": 3100.0
+      }
+    },
+    {
+      "evidence_id": "ev-form-description",
+      "source_type": "form",
+      "source_ref": "claims.json#/3/incident/description",
+      "claim": "Récit du client : une panne est décrite.",
+      "confidence": 0.75,
+      "attributes": {
+        "incident_type": "mechanical_failure",
+        "zones": []
+      }
+    },
+    {
+      "evidence_id": "ev-pdf-estimate-amount",
+      "source_type": "pdf",
+      "source_ref": "repair-estimate.txt#Montant total TTC",
+      "claim": "Le devis indique 1850 EUR TTC, daté du 2026-11-18.",
+      "confidence": 0.99,
+      "attributes": {
+        "amount_eur": 1850.0,
+        "estimate_date": "2026-11-18",
+        "zones": [
+          "avant",
+          "gauche"
+        ]
+      }
+    },
+    {
+      "evidence_id": "ev-clause-c-02",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#C-02",
+      "claim": "Mechanical failure without an insured collision is excluded from `collision_damage` coverage.",
+      "confidence": 1.0,
+      "attributes": {
+        "clause_id": "C-02"
+      }
+    },
+    {
+      "evidence_id": "ev-clause-c-03",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#C-03",
+      "claim": "The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+      "confidence": 1.0,
+      "attributes": {
+        "clause_id": "C-03"
+      }
+    },
+    {
+      "evidence_id": "ev-clause-c-04",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#C-04",
+      "claim": "Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+      "confidence": 1.0,
+      "attributes": {
+        "clause_id": "C-04"
+      }
+    },
+    {
+      "evidence_id": "ev-policy-scope",
+      "source_type": "contract",
+      "source_ref": "policies.json#POL-SYN-AUTO-004",
+      "claim": "Garanties : third_party_liability",
+      "confidence": 0.95,
+      "attributes": {
+        "collision": false
+      }
+    },
+    {
+      "evidence_id": "ev-policy-deductible",
+      "source_type": "contract",
+      "source_ref": "policies.json#POL-SYN-AUTO-004",
+      "claim": "Franchise : 0 EUR.",
+      "confidence": 1.0,
+      "attributes": {
+        "deductible_eur": 0
+      }
+    },
+    {
+      "evidence_id": "ev-policy-period",
+      "source_type": "contract",
+      "source_ref": "policies.json#POL-SYN-AUTO-004",
+      "claim": "Police valable du 2026-01-01 au 2026-12-31.",
+      "confidence": 1.0,
+      "attributes": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      }
+    }
+  ],
+  "fraud": {
+    "score": 0.12,
+    "signals": [],
+    "assessed": true
+  },
+  "consistency": {
+    "status": "inconsistent",
+    "issues": [
+      "Le devis de carrosserie ne correspond pas à la panne déclarée."
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+Invoice
+Date: 18-01-2026
+Zone endommagée : porte gauche
+Total due: 780,40 EUR

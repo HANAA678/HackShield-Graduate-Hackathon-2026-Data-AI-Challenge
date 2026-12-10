@@ -1,0 +1,21 @@
+{
+  "frozen_at": "2026-12-10T13:58:24+00:00",
+  "fraud_threshold": 0.6,
+  "fraud_ratio": 1.5,
+  "files": {
+    "backend/agents/arbiter.py": "7f9bd6a8edf2929d49988f27ec2dfacaffd61f9b10f398f0f7a3dbc3d738688a",
+    "backend/agents/audit.py": "cdc443e13d892a5bd572c3255ccc4b276e417e6b40b272868c401986f4cf76e2",
+    "backend/agents/fraud.py": "2bee3d7619c98f3207884557a8a33101370de525d0d1f2d922781ce5ab8bd4fa",
+    "backend/agents/contract.py": "fcb8b3f15d968ab15f7b46d5a3b4bce341549b62a2651eb87dfa938eecd7da36",
+    "backend/agents/form.py": "693297480db4113ff54648236e5286b31ae0a0ac20736d0e31ecf8bc4ca93892",
+    "backend/agents/pdf.py": "44483d64a2208a7d27f922337792350d42c34a26a64165d4fede72617503fbe5",
+    "backend/agents/image.py": "99d462976934bb00527a9fd6a03ccf34be88d7d6b510d0e4ab75004a716e0e76",
+    "backend/agents/audio.py": "ce52eb7c4c38dc858082c436e90ed6a75ef14d67e9ad4249845b09238607fdc5",
+    "backend/citations.py": "bfd0fac30d570515daac000d703993fed215d209d02e63d490b0e829d0311e63",
+    "backend/evidence.py": "5cafc030862f6570a701eed744725597959b92650fd1e48f51afcea7b74873e8",
+    "backend/orchestrator.py": "98ed9ad06a8fea8e96601ebbda14a875e5332deca41ca2c3066b6a0bee32fd34",
+    "backend/ingest.py": "17baa90c77cf309460990b364af58e8ccd1fa48430b17f398d978dae92e21033",
+    "backend/reading.py": "7ed7a1f591032f2df5e2bca73ec269c9fc44a8f2522b15ade9375d5f889e1c9e"
+  },
+  "note": "Oui, sauf la lecture OCR ajoutée après (elle n'agit que sur les PDF scannés, absents de ce test)"
+}

@@ -1,0 +1,6845 @@
+{
+ "policies": {
+  "QK-1": {
+   "policy_id": "QK-1",
+   "coverage": [
+    "glass",
+    "collision_damage"
+   ],
+   "effective_from": "2026-01-20",
+   "effective_to": "2027-01-19",
+   "deductible_eur": 330
+  },
+  "QK-2": {
+   "policy_id": "QK-2",
+   "coverage": [
+    "collision_damage",
+    "theft",
+    "glass"
+   ],
+   "effective_from": "2025-08-01",
+   "effective_to": "2026-07-31",
+   "deductible_eur": 150
+  },
+  "QK-3": {
+   "policy_id": "QK-3",
+   "coverage": [
+    "collision_damage"
+   ],
+   "effective_from": "2026-04-10",
+   "effective_to": "2027-04-09",
+   "deductible_eur": 1100
+  },
+  "QK-4": {
+   "policy_id": "QK-4",
+   "coverage": [
+    "theft",
+    "third_party_liability"
+   ],
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "deductible_eur": 200
+  }
+ },
+ "cases": [
+  {
+   "claim_id": "FX-001",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 2376,
+    "description": "Accident sous la neige."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1498
+   },
+   "truth": {
+    "amount": 1828,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-002",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 5252,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4624.4
+   },
+   "truth": {
+    "amount": 4774.4,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-003",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 1218,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 118
+   },
+   "truth": {
+    "amount": 1218,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-004",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 2539,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1720.75
+   },
+   "truth": {
+    "amount": 2820.75,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-005",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 740,
+    "description": "Choc contre une borne."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 740.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-006",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 821,
+    "description": "Une portière s'est ouverte et je l'ai heurtée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 491
+   },
+   "truth": {
+    "amount": 821,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-007",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 2691,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1346
+   },
+   "truth": {
+    "amount": 2446,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-008",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 4895,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4300
+   },
+   "truth": {
+    "amount": 4450,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-009",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 2376,
+    "description": "Carambolage sur la route nationale."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 727.4
+   },
+   "truth": {
+    "amount": 1827.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-010",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 2895,
+    "description": "Accident sous la neige."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2301.4
+   },
+   "truth": {
+    "amount": 2631.4,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-011",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 3745,
+    "description": "Collision avec un taxi au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2550.4
+   },
+   "truth": {
+    "amount": 2880.4,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-012",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 3539,
+    "description": "Carambolage sur la route nationale."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1622
+   },
+   "truth": {
+    "amount": 2722,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-013",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 1097,
+    "description": "Voiture percutée pendant la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 1097.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-014",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 1059,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1026.4
+   },
+   "truth": {
+    "amount": 1176.4,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-015",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 1446,
+    "description": "Voiture percutée pendant la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 962
+   },
+   "truth": {
+    "amount": 1112,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-016",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 1940,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1342.4
+   },
+   "truth": {
+    "amount": 1492.4,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-017",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 534,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 260.4
+   },
+   "truth": {
+    "amount": 410.4,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-018",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 4518,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3777.4
+   },
+   "truth": {
+    "amount": 4107.4,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-019",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 1370,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1040.4
+   },
+   "truth": {
+    "amount": 1370.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-020",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 1191,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 753
+   },
+   "truth": {
+    "amount": 1083,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-021",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 739,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 491
+   },
+   "truth": {
+    "amount": 821,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-022",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 2138,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2226
+   },
+   "truth": {
+    "amount": 2376,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-023",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 567,
+    "description": "On m'est rentré dedans à l'arrêt."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 630,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-024",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 1873,
+    "description": "Carambolage sur la route nationale."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1751
+   },
+   "truth": {
+    "amount": 2081,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-025",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 5269,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3722.75
+   },
+   "truth": {
+    "amount": 4052.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-026",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 1936,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1606
+   },
+   "truth": {
+    "amount": 1936,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-027",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 1179,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 741.75
+   },
+   "truth": {
+    "amount": 1071.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-028",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 540,
+    "description": "Collision avec un taxi au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 270
+   },
+   "truth": {
+    "amount": 600,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-029",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 2779,
+    "description": "Choc contre une borne."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2938
+   },
+   "truth": {
+    "amount": 3088,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-030",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": "Carambolage sur la route nationale."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1670
+   },
+   "truth": {
+    "amount": 2000,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-031",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 3352,
+    "description": "Choc contre une borne."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2248.75
+   },
+   "truth": {
+    "amount": 2578.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-032",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 3741,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2640.75
+   },
+   "truth": {
+    "amount": 3740.75,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-033",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 2480,
+    "description": "Collision avec un taxi au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 807.4
+   },
+   "truth": {
+    "amount": 1907.4,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-034",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 2837,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1737.4
+   },
+   "truth": {
+    "amount": 2837.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-035",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 2661,
+    "description": "Collision avec un taxi au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2511.4
+   },
+   "truth": {
+    "amount": 2661.4,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-036",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 1903,
+    "description": "Carambolage sur la route nationale."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 802.75
+   },
+   "truth": {
+    "amount": 1902.75,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-037",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 4663,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3563.4
+   },
+   "truth": {
+    "amount": 4663.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-038",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 4531,
+    "description": "Choc contre une borne."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3968.75
+   },
+   "truth": {
+    "amount": 4118.75,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-039",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 3092,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2942.4
+   },
+   "truth": {
+    "amount": 3092.4,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-040",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 3081,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2751
+   },
+   "truth": {
+    "amount": 3081,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-041",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 2230,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1130.4
+   },
+   "truth": {
+    "amount": 2230.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-042",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 1847,
+    "description": "Carambolage sur la route nationale."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 321
+   },
+   "truth": {
+    "amount": 1421,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-043",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 2805,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1449.75
+   },
+   "truth": {
+    "amount": 2549.75,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-044",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 3585,
+    "description": "Choc contre une borne."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3653.75
+   },
+   "truth": {
+    "amount": 3983.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-045",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 4416,
+    "description": "Le bus a frotté ma voiture."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3316.4
+   },
+   "truth": {
+    "amount": 4416.4,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-046",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 1092,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 113.75
+   },
+   "truth": {
+    "amount": 1213.75,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-047",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 4428,
+    "description": "Collision avec un taxi au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3328.4
+   },
+   "truth": {
+    "amount": 4428.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-048",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 693,
+    "description": "Collision avec un taxi au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 533,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-049",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 678,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 191.75
+   },
+   "truth": {
+    "amount": 521.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-050",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 4971,
+    "description": "Choc contre une borne."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4189
+   },
+   "truth": {
+    "amount": 4519,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-051",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 663,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 509.75,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-052",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 3112,
+    "description": "Une portière s'est ouverte et je l'ai heurtée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3127.4
+   },
+   "truth": {
+    "amount": 3457.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-053",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 5130,
+    "description": "Carambolage sur la route nationale."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3563.4
+   },
+   "truth": {
+    "amount": 4663.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-054",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 853,
+    "description": "Choc contre une borne."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 853.4,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-055",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 314,
+    "description": "On m'est rentré dedans à l'arrêt."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 19
+   },
+   "truth": {
+    "amount": 349,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-056",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 5468,
+    "description": "Choc contre une borne."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4056.4
+   },
+   "truth": {
+    "amount": 4206.4,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-057",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 3938,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3788.4
+   },
+   "truth": {
+    "amount": 3938.4,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-058",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 371,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 371,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-059",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 1736,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1779
+   },
+   "truth": {
+    "amount": 1929,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-060",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 2405,
+    "description": "Accident sous la neige."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1700
+   },
+   "truth": {
+    "amount": 1850,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-061",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 2552,
+    "description": "On m'est rentré dedans à l'arrêt."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 863
+   },
+   "truth": {
+    "amount": 1963,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-062",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 3778,
+    "description": "Choc contre une borne."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3448
+   },
+   "truth": {
+    "amount": 3778,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-063",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 2808,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2658
+   },
+   "truth": {
+    "amount": 2808,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-064",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 619,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 687.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-065",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 1775,
+    "description": "Voiture percutée pendant la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 872
+   },
+   "truth": {
+    "amount": 1972,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-066",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 4267,
+    "description": "Le bus a frotté ma voiture."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3167
+   },
+   "truth": {
+    "amount": 4267,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-067",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 1867,
+    "description": "Voiture percutée pendant la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1536.75
+   },
+   "truth": {
+    "amount": 1866.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-068",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 4170,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3840.4
+   },
+   "truth": {
+    "amount": 4170.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-069",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 1464,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1001
+   },
+   "truth": {
+    "amount": 1331,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-070",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 392,
+    "description": "Voiture percutée pendant la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 436,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-071",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 648,
+    "description": "Voiture percutée pendant la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 318.4
+   },
+   "truth": {
+    "amount": 648.4,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-072",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 5847,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4168
+   },
+   "truth": {
+    "amount": 4498,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-073",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 1769,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1635.4
+   },
+   "truth": {
+    "amount": 1965.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-074",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 1740,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 833.4
+   },
+   "truth": {
+    "amount": 1933.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-075",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 2714,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1367.4
+   },
+   "truth": {
+    "amount": 2467.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-076",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 1471,
+    "description": "Accident sous la neige."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1321
+   },
+   "truth": {
+    "amount": 1471,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-077",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 2872,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2461
+   },
+   "truth": {
+    "amount": 2611,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-078",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 2795,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2775.4
+   },
+   "truth": {
+    "amount": 3105.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-079",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 3418,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1529
+   },
+   "truth": {
+    "amount": 2629,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-080",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 4646,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4496
+   },
+   "truth": {
+    "amount": 4646,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-081",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 4231,
+    "description": "Accident sous la neige."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3901
+   },
+   "truth": {
+    "amount": 4231,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-082",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 3005,
+    "description": "Accident sous la neige."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2674.75
+   },
+   "truth": {
+    "amount": 3004.75,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-083",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 479,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 149.4
+   },
+   "truth": {
+    "amount": 479.4,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-084",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 6136,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3620
+   },
+   "truth": {
+    "amount": 4720,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-085",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 5138,
+    "description": "Carambolage sur la route nationale."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4340.75
+   },
+   "truth": {
+    "amount": 4670.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-086",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 1116,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 865
+   },
+   "truth": {
+    "amount": 1015,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-087",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 715,
+    "description": "Voiture percutée pendant la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 384.75
+   },
+   "truth": {
+    "amount": 714.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-088",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 3974,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4266
+   },
+   "truth": {
+    "amount": 4416,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-089",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 852,
+    "description": "Accident sous la neige."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 521.75
+   },
+   "truth": {
+    "amount": 851.75,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-090",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 4145,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3815.4
+   },
+   "truth": {
+    "amount": 4145.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-091",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 5438,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4033
+   },
+   "truth": {
+    "amount": 4183,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-092",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 3335,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3005
+   },
+   "truth": {
+    "amount": 3335,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-093",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 1609,
+    "description": "Le bus a frotté ma voiture."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1087.4
+   },
+   "truth": {
+    "amount": 1237.4,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-094",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 2141,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1040.75
+   },
+   "truth": {
+    "amount": 2140.75,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-095",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 2488,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2434.75
+   },
+   "truth": {
+    "amount": 2764.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-096",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 2229,
+    "description": "On m'est rentré dedans à l'arrêt."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1564.4
+   },
+   "truth": {
+    "amount": 1714.4,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-097",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 3495,
+    "description": "Une portière s'est ouverte et je l'ai heurtée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3345.4
+   },
+   "truth": {
+    "amount": 3495.4,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-098",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 3922,
+    "description": "Une portière s'est ouverte et je l'ai heurtée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3772.4
+   },
+   "truth": {
+    "amount": 3922.4,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-099",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 1319,
+    "description": "Une portière s'est ouverte et je l'ai heurtée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 989
+   },
+   "truth": {
+    "amount": 1319,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-100",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 4813,
+    "description": "Une portière s'est ouverte et je l'ai heurtée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3275.4
+   },
+   "truth": {
+    "amount": 4375.4,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-101",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 1580,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1430
+   },
+   "truth": {
+    "amount": 1580,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-102",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 2254,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2104
+   },
+   "truth": {
+    "amount": 2254,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-103",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 4138,
+    "description": "Voiture percutée pendant la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3808
+   },
+   "truth": {
+    "amount": 4138,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-104",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 2865,
+    "description": "Voiture percutée pendant la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2454.75
+   },
+   "truth": {
+    "amount": 2604.75,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-105",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 1258,
+    "description": "Collision avec un taxi au carrefour."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 158.4
+   },
+   "truth": {
+    "amount": 1258.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-106",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4000,
+    "description": "Panne sèche de la pompe à carburant."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-107",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5400,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-108",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4200,
+    "description": "Voyant rouge puis arrêt du moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-109",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6500,
+    "description": "Engine overheating."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-110",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4600,
+    "description": "Voyant rouge puis arrêt du moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-111",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 400,
+    "description": "Panne sèche de la pompe à carburant."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-112",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 600,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-113",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": "Engine overheating."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-114",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 600,
+    "description": "Panne sèche de la pompe à carburant."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-115",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 600,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-116",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4900,
+    "description": "Batterie morte."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-117",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4000,
+    "description": "Moteur cassé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-118",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6400,
+    "description": "Engine overheating."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-119",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5800,
+    "description": "Les freins ne répondent plus, usure normale."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-120",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1000,
+    "description": "Moteur cassé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-121",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": "Panne électronique sans aucun choc."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-122",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3900,
+    "description": "Les freins ne répondent plus, usure normale."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-123",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1000,
+    "description": "La boîte craque et ne passe plus les vitesses."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-124",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-125",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5800,
+    "description": "Voyant rouge puis arrêt du moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-126",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3200,
+    "description": "Voyant rouge puis arrêt du moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-127",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5900,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-128",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1600,
+    "description": "Alternateur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-129",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5500,
+    "description": "Batterie morte."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-130",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-131",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5400,
+    "description": "Turbo hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-132",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1300,
+    "description": "Fuite d'huile, moteur bloqué."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-133",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6600,
+    "description": "Les freins ne répondent plus, usure normale."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-134",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 700,
+    "description": "Batterie morte."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-135",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 700,
+    "description": "Alternateur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-136",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2900,
+    "description": "Panne électronique sans aucun choc."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-137",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2100,
+    "description": "Panne sèche de la pompe à carburant."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-138",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 300,
+    "description": "Voyant rouge puis arrêt du moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-139",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5500,
+    "description": "La boîte craque et ne passe plus les vitesses."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-140",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2200,
+    "description": "Turbo hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-141",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2600,
+    "description": "Alternateur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-142",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1300,
+    "description": "Les freins ne répondent plus, usure normale."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-143",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6200,
+    "description": "Panne sèche de la pompe à carburant."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-144",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2400,
+    "description": "La boîte craque et ne passe plus les vitesses."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-145",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4900,
+    "description": "Engine overheating."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-146",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-02-14",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5200,
+    "description": "Les freins ne répondent plus, usure normale."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-147",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-10-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6200,
+    "description": "Engine overheating."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-148",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 3797,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-149",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 268,
+    "description": "Une portière s'est ouverte et je l'ai heurtée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-150",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 3122,
+    "description": "On m'est rentré dedans à l'arrêt."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-151",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 568,
+    "description": "Une portière s'est ouverte et je l'ai heurtée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-152",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 1831,
+    "description": "Une portière s'est ouverte et je l'ai heurtée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-153",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 2480,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-154",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 528,
+    "description": "Carambolage sur la route nationale."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-155",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 761,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-156",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 4039,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-157",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 4323,
+    "description": "Accident sous la neige."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-158",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 4595,
+    "description": "Choc contre une borne."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-159",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 1071,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1071.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-160",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 3786,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3785.75,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-161",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 4673,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4673,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-162",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 2273,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2273,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-163",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 389,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 388.75,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-164",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 3250,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3249.75,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-165",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 280,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 280,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-166",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 1989,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1989.4,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-167",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 457,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 456.75,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-168",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 2513,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2513.4,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-169",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 2036,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2036,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-170",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 3080,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3080.4,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-171",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 2728,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2728,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-172",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 3574,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3573.75,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-173",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 1454,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1453.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-174",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 3047,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3047,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-175",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 3334,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3334.4,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-176",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 284,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 284,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-177",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 1075,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1075.4,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-178",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 670,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 670,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-179",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 2764,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2764,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-180",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 4733,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4733,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-181",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 1616,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1616,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-182",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "J'ai percuté un muret puis le moteur a calé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-183",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Depuis l'accident la boîte ne passe plus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-184",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "La voiture a été heurtée et ne démarre plus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-185",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Crash then engine failure."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-186",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Choc sous le véhicule, carter percé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-187",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Suite à une collision, plus de direction."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-188",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Je ne comprends pas ce qui se passe."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-189",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Elle fait un drôle de bruit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-190",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Plus rien."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-191",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 1240,
+    "description": "Moteur hors service depuis ce matin."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1240,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-192",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 3171,
+    "description": "La boîte de vitesses est morte."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3170.75,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-193",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 2463,
+    "description": "Alternateur grillé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2463.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-194",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 1254,
+    "description": "Engine breakdown."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1254,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-195",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 3091,
+    "description": "Panne d'essence, la pompe ne marche plus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3090.75,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-196",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-01-19",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-197",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-08-01",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-198",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-09",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-199",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2027-01-20",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-200",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-201",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-202",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-203",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-204",
+   "why": "Police inconnue",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-404",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-205",
+   "why": "Sinistre habitation",
+   "files": [],
+   "claim": {
+    "domain": "home",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-206",
+   "why": "Responsabilité civile",
+   "files": [],
+   "claim": {
+    "domain": "liability",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-207",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-208",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-209",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-210",
+   "why": "PDF cassé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "FX-211",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 2238,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2238,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-212",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 531,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 531,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-213",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 3377,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3377.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-214",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 1167,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1167,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-215",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 4004,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4004,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-216",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 4524,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4523.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-217",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 3547,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3547.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-218",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 3324,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3324.4,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-219",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 2458,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2457.75,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-220",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 3995,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3995.4,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-221",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 2157,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2156.75,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-222",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-223",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-224",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-225",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-226",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 1786,
+    "description": "Choc sur le flanc droit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1786,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-227",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 2849,
+    "description": "On m'a percuté à l'arrière."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2849,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-228",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 4613,
+    "description": "Choc sur le capot."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4612.75,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-229",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 2588,
+    "description": "Le taxi a touché ma portière passager."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2588,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-230",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 4971,
+    "description": "Accident sous la neige."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2924.4,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-231",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 3573,
+    "description": "Accident sous la neige."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2101.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-232",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 8926,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4463,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-233",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 29449,
+    "description": "Collision avec un taxi au carrefour."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4207,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-234",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 11518,
+    "description": "Accident sous la neige."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3290.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-235",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 2496,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1468,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-236",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 4804,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2401.75,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-237",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 7836,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2238.75,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-238",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 3063,
+    "description": "Une portière s'est ouverte et je l'ai heurtée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1802,
+    "date": "2026-08-04"
+   }
+  },
+  {
+   "claim_id": "FX-239",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 16691,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2384.4,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-240",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 9278,
+    "description": "On m'est rentré dedans à l'arrêt."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2651,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-241",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 2496,
+    "description": "Collision avec un taxi au carrefour."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1468,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-242",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 3892,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1112,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-243",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 3737,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1067.75,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-244",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 5268,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3098.75,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-245",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 6318,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1805,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-246",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 14760,
+    "description": "Une portière s'est ouverte et je l'ai heurtée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4217,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-247",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 9158,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4579,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-248",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 4792,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2395.75,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-249",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 8653,
+    "description": "Carambolage sur la route nationale."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4326.4,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-250",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 30632,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4376,
+    "date": "2026-09-30"
+   }
+  },
+  {
+   "claim_id": "FX-251",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 8672,
+    "description": "Voiture percutée pendant la nuit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4336,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-252",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 4139,
+    "description": "Collision avec un taxi au carrefour."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4139,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-253",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 4677,
+    "description": "Le bus a frotté ma voiture."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4677.4,
+    "date": "2026-01-05"
+   }
+  },
+  {
+   "claim_id": "FX-254",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 2988,
+    "description": "J'ai accroché un poteau en sortant du parking."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2987.75,
+    "date": "2026-01-05"
+   }
+  },
+  {
+   "claim_id": "FX-255",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 1948,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1948,
+    "date": "2026-01-05"
+   }
+  },
+  {
+   "claim_id": "FX-256",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 4197,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4196.75,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-257",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 1932,
+    "description": "Le bus a frotté ma voiture."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1932.4,
+    "date": "2026-01-05"
+   }
+  },
+  {
+   "claim_id": "FX-258",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 1804,
+    "description": "Collision avec un taxi au carrefour."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1804.4,
+    "date": "2026-01-05"
+   }
+  },
+  {
+   "claim_id": "FX-259",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 3630,
+    "description": "Collision avec un taxi au carrefour."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3630.4,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-260",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 1112,
+    "description": "Le bus a frotté ma voiture."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1112.4,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-261",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 481,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 480.75,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-262",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 999,
+    "description": "I crashed into a wall."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 999.4,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-263",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 2319,
+    "description": "Voiture percutée pendant la nuit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2318.75,
+    "date": "2026-01-05"
+   }
+  },
+  {
+   "claim_id": "FX-264",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 3774,
+    "description": "Choc contre une borne."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3773.75,
+    "date": "2026-01-05"
+   }
+  },
+  {
+   "claim_id": "FX-265",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 2049,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2048.75,
+    "date": "2026-01-05"
+   }
+  },
+  {
+   "claim_id": "FX-266",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 3666,
+    "description": "Une portière s'est ouverte et je l'ai heurtée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3666.4,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-267",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 777,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 777,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-268",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 2377,
+    "description": "Une portière s'est ouverte et je l'ai heurtée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2377.4,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-269",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 4634,
+    "description": "C'est allé très vite."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4633.75,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-270",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 2679,
+    "description": "Carambolage sur la route nationale."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2678.75,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-271",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 3314,
+    "description": "Carambolage sur la route nationale."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3314,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-272",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 2701,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2701,
+    "date": "2026-01-05"
+   }
+  },
+  {
+   "claim_id": "FX-273",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 1085,
+    "description": "Voiture percutée pendant la nuit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1085,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-274",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 3486,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3485.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-275",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 615,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 615,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-276",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 3931,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3930.75,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-277",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 721,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 721.4,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-278",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 3103,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3103.4,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-279",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-11-22",
+    "incident_type": "collision",
+    "amount_eur": 1378,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1378.4,
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "claim_id": "FX-280",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 4567,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4567,
+    "date": "2026-03-13"
+   }
+  },
+  {
+   "claim_id": "FX-281",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 1308,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1308,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-282",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-04-10",
+    "incident_type": "collision",
+    "amount_eur": 338,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 337.75,
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "claim_id": "FX-283",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 3293,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3293,
+    "date": "2026-02-20"
+   }
+  },
+  {
+   "claim_id": "FX-284",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 3238,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 809.4,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-285",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 9936,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2484,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-286",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 10048,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2512,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-287",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-1",
+    "incident_date": "2026-03-11",
+    "incident_type": "collision",
+    "amount_eur": 2708,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 677,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-288",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-3",
+    "incident_date": "2026-09-05",
+    "incident_type": "collision",
+    "amount_eur": 15168,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3792,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-289",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 2892,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 723,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-290",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-02-19",
+    "incident_type": "collision",
+    "amount_eur": 13624,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3406,
+    "date": "2025-07-22"
+   }
+  },
+  {
+   "claim_id": "FX-291",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "QK-2",
+    "incident_date": "2026-07-31",
+    "incident_type": "collision",
+    "amount_eur": 2280,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 570,
+    "date": "2025-07-22"
+   }
+  }
+ ]
+}

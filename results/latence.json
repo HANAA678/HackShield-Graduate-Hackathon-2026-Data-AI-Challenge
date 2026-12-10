@@ -1,0 +1,16 @@
+{
+  "vision": {
+    "mesures": 10,
+    "moyenne_ms": 64,
+    "p95_ms": 78,
+    "max_ms": 78,
+    "premier_appel_ms": 1004
+  },
+  "ocr": {
+    "mesures": 10,
+    "moyenne_ms": 1310,
+    "p95_ms": 1529,
+    "max_ms": 1529,
+    "premier_appel_ms": 1711
+  }
+}

@@ -1,0 +1,7757 @@
+{
+ "policies": {
+  "NV-1": {
+   "policy_id": "NV-1",
+   "coverage": [
+    "collision_damage"
+   ],
+   "effective_from": "2026-01-05",
+   "effective_to": "2027-01-04",
+   "deductible_eur": 275
+  },
+  "NV-2": {
+   "policy_id": "NV-2",
+   "coverage": [
+    "theft",
+    "glass",
+    "collision_damage"
+   ],
+   "effective_from": "2025-12-20",
+   "effective_to": "2026-12-19",
+   "deductible_eur": 460
+  },
+  "NV-3": {
+   "policy_id": "NV-3",
+   "coverage": [
+    "collision_damage",
+    "theft"
+   ],
+   "effective_from": "2026-05-01",
+   "effective_to": "2027-04-30",
+   "deductible_eur": 725
+  },
+  "NV-4": {
+   "policy_id": "NV-4",
+   "coverage": [
+    "theft",
+    "glass"
+   ],
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "deductible_eur": 150
+  }
+ },
+ "cases": [
+  {
+   "claim_id": "UM-001",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 3337,
+    "description": "Cordialement."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3062
+   },
+   "truth": {
+    "amount": 3337,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-002",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 421,
+    "description": "Accident devant chez moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 468,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-003",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 2236,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1960.75
+   },
+   "truth": {
+    "amount": 2235.75,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-004",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 2841,
+    "description": "On a accroché ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2122.75
+   },
+   "truth": {
+    "amount": 2582.75,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-005",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 3785,
+    "description": "Cordialement."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2980.75
+   },
+   "truth": {
+    "amount": 3440.75,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-006",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 2007,
+    "description": "Accident devant chez moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1546.75
+   },
+   "truth": {
+    "amount": 2006.75,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-007",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 312,
+    "description": "Une camionnette m'a embouti."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 37.4
+   },
+   "truth": {
+    "amount": 312.4,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-008",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 6104,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4235
+   },
+   "truth": {
+    "amount": 4695,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-009",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 1134,
+    "description": "On a accroché ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 859
+   },
+   "truth": {
+    "amount": 1134,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-010",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 1612,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 887
+   },
+   "truth": {
+    "amount": 1612,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-011",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 1883,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1817.4
+   },
+   "truth": {
+    "amount": 2092.4,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-012",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 3322,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2597.4
+   },
+   "truth": {
+    "amount": 3322.4,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-013",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 1076,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 702.75
+   },
+   "truth": {
+    "amount": 977.75,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-014",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 3034,
+    "description": "Choc à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2309
+   },
+   "truth": {
+    "amount": 3034,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-015",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 3488,
+    "description": "J'ai percuté une remorque."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3213
+   },
+   "truth": {
+    "amount": 3488,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-016",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 5987,
+    "description": "Choc à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3880.75
+   },
+   "truth": {
+    "amount": 4605.75,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-017",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 2968,
+    "description": "Cordialement."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2693
+   },
+   "truth": {
+    "amount": 2968,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-018",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 2896,
+    "description": "Choc à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2171.4
+   },
+   "truth": {
+    "amount": 2896.4,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-019",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 1825,
+    "description": "Collision dans un rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1549.75
+   },
+   "truth": {
+    "amount": 1824.75,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-020",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 4001,
+    "description": "Un automobiliste m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2912
+   },
+   "truth": {
+    "amount": 3637,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-021",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 868,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 328.75
+   },
+   "truth": {
+    "amount": 788.75,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-022",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 1876,
+    "description": "Un automobiliste m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1168.4
+   },
+   "truth": {
+    "amount": 1443.4,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-023",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 974,
+    "description": "Cordialement."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 160.75
+   },
+   "truth": {
+    "amount": 885.75,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-024",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 1841,
+    "description": "Cordialement."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1566.4
+   },
+   "truth": {
+    "amount": 1841.4,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-025",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 3566,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3237
+   },
+   "truth": {
+    "amount": 3962,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-026",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2321,
+    "description": "Collision dans un rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1854
+   },
+   "truth": {
+    "amount": 2579,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-027",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 2163,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1691.4
+   },
+   "truth": {
+    "amount": 1966.4,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-028",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 2058,
+    "description": "Un automobiliste m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1122.75
+   },
+   "truth": {
+    "amount": 1582.75,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-029",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 2727,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2267
+   },
+   "truth": {
+    "amount": 2727,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-030",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 3540,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3658
+   },
+   "truth": {
+    "amount": 3933,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-031",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 1010,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 735
+   },
+   "truth": {
+    "amount": 1010,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-032",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 2952,
+    "description": "Accident devant chez moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2227
+   },
+   "truth": {
+    "amount": 2952,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-033",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 690,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 230
+   },
+   "truth": {
+    "amount": 690,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-034",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 353,
+    "description": "On a accroché ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 353,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-035",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 1976,
+    "description": "Un automobiliste m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1701
+   },
+   "truth": {
+    "amount": 1976,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-036",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 776,
+    "description": "Choc à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 597,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-037",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 1447,
+    "description": "Collision dans un rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 855.4
+   },
+   "truth": {
+    "amount": 1315.4,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-038",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 2341,
+    "description": "J'ai raclé un pilier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2326.4
+   },
+   "truth": {
+    "amount": 2601.4,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-039",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 2421,
+    "description": "J'ai raclé un pilier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1741
+   },
+   "truth": {
+    "amount": 2201,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-040",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 1070,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 795.4
+   },
+   "truth": {
+    "amount": 1070.4,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-041",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 2405,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2397
+   },
+   "truth": {
+    "amount": 2672,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-042",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 636,
+    "description": "Un automobiliste m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 176.4
+   },
+   "truth": {
+    "amount": 636.4,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-043",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 5951,
+    "description": "Choc à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4118
+   },
+   "truth": {
+    "amount": 4578,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-044",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 1230,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 221
+   },
+   "truth": {
+    "amount": 946,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-045",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 1179,
+    "description": "Collision dans un rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 632
+   },
+   "truth": {
+    "amount": 907,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-046",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 6153,
+    "description": "Collision dans un rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4273
+   },
+   "truth": {
+    "amount": 4733,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-047",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 2849,
+    "description": "J'ai raclé un pilier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2574
+   },
+   "truth": {
+    "amount": 2849,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-048",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 3285,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2925
+   },
+   "truth": {
+    "amount": 3650,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-049",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 907,
+    "description": "Collision dans un rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 422.75
+   },
+   "truth": {
+    "amount": 697.75,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-050",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 595,
+    "description": "J'ai percuté une remorque."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 81
+   },
+   "truth": {
+    "amount": 541,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-051",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 519,
+    "description": "Cordialement."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 59.4
+   },
+   "truth": {
+    "amount": 519.4,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-052",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2740,
+    "description": "On a accroché ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2015
+   },
+   "truth": {
+    "amount": 2740,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-053",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 3005,
+    "description": "Choc à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2879
+   },
+   "truth": {
+    "amount": 3339,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-054",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2553,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1596
+   },
+   "truth": {
+    "amount": 2321,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-055",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 3753,
+    "description": "Un automobiliste m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2951.4
+   },
+   "truth": {
+    "amount": 3411.4,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-056",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 2997,
+    "description": "Collision dans un rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3055
+   },
+   "truth": {
+    "amount": 3330,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-057",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 428,
+    "description": "On a accroché ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 389,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-058",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 2491,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2042.75
+   },
+   "truth": {
+    "amount": 2767.75,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-059",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 5157,
+    "description": "Accident devant chez moi."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4228
+   },
+   "truth": {
+    "amount": 4688,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-060",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 4450,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4175
+   },
+   "truth": {
+    "amount": 4450,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-061",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 4420,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3959.75
+   },
+   "truth": {
+    "amount": 4419.75,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-062",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2465,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1740.4
+   },
+   "truth": {
+    "amount": 2465.4,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-063",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 1102,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 499
+   },
+   "truth": {
+    "amount": 1224,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-064",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 2308,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1638
+   },
+   "truth": {
+    "amount": 2098,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-065",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 4786,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4511
+   },
+   "truth": {
+    "amount": 4786,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-066",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 2450,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2262.4
+   },
+   "truth": {
+    "amount": 2722.4,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-067",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 3387,
+    "description": "On a accroché ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2661.75
+   },
+   "truth": {
+    "amount": 3386.75,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-068",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 1854,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1129.4
+   },
+   "truth": {
+    "amount": 1854.4,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-069",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 3703,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3427.75
+   },
+   "truth": {
+    "amount": 3702.75,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-070",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2191,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1466
+   },
+   "truth": {
+    "amount": 2191,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-071",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 4058,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3228.75
+   },
+   "truth": {
+    "amount": 3688.75,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-072",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 3258,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3345.4
+   },
+   "truth": {
+    "amount": 3620.4,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-073",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 2958,
+    "description": "Un automobiliste m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2683
+   },
+   "truth": {
+    "amount": 2958,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-074",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 462,
+    "description": "Une camionnette m'a embouti."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 461.75,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-075",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 1775,
+    "description": "Cordialement."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1050
+   },
+   "truth": {
+    "amount": 1775,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-076",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 3136,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2411
+   },
+   "truth": {
+    "amount": 3136,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-077",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 1282,
+    "description": "On a accroché ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 557
+   },
+   "truth": {
+    "amount": 1282,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-078",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 3335,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2307
+   },
+   "truth": {
+    "amount": 3032,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-079",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 1153,
+    "description": "Collision dans un rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 162
+   },
+   "truth": {
+    "amount": 887,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-080",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 2883,
+    "description": "J'ai raclé un pilier."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1492.4
+   },
+   "truth": {
+    "amount": 2217.4,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-081",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 2642,
+    "description": "Choc à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1942
+   },
+   "truth": {
+    "amount": 2402,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-082",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 678,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 616,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-083",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 1997,
+    "description": "Collision dans un rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1758.4
+   },
+   "truth": {
+    "amount": 2218.4,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-084",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2810,
+    "description": "Collision dans un rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2085.4
+   },
+   "truth": {
+    "amount": 2810.4,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-085",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 2765,
+    "description": "Une camionnette m'a embouti."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2053.75
+   },
+   "truth": {
+    "amount": 2513.75,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-086",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2508,
+    "description": "Un automobiliste m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1783
+   },
+   "truth": {
+    "amount": 2508,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-087",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 3941,
+    "description": "Choc à faible vitesse."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3918.75
+   },
+   "truth": {
+    "amount": 4378.75,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-088",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 3233,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3317.4
+   },
+   "truth": {
+    "amount": 3592.4,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-089",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 1004,
+    "description": "Une camionnette m'a embouti."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 453
+   },
+   "truth": {
+    "amount": 913,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-090",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 773,
+    "description": "Cordialement."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 427.75
+   },
+   "truth": {
+    "amount": 702.75,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-091",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 2698,
+    "description": "J'ai percuté une remorque."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2422.75
+   },
+   "truth": {
+    "amount": 2697.75,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-092",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 947,
+    "description": "Une camionnette m'a embouti."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 327.4
+   },
+   "truth": {
+    "amount": 1052.4,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-093",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 1096,
+    "description": "J'ai percuté une remorque."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 636.4
+   },
+   "truth": {
+    "amount": 1096.4,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-094",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 3332,
+    "description": "Cordialement."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2304
+   },
+   "truth": {
+    "amount": 3029,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-095",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 1600,
+    "description": "On a accroché ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 875
+   },
+   "truth": {
+    "amount": 1600,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-096",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 3970,
+    "description": "Cordialement."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3951
+   },
+   "truth": {
+    "amount": 4411,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-097",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 5381,
+    "description": "J'ai percuté une remorque."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3679
+   },
+   "truth": {
+    "amount": 4139,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-098",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 4443,
+    "description": "Cordialement."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3579
+   },
+   "truth": {
+    "amount": 4039,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-099",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 6153,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4457.75
+   },
+   "truth": {
+    "amount": 4732.75,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-100",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 1740,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1015.4
+   },
+   "truth": {
+    "amount": 1740.4,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-101",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 436,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 436.4,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-102",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 5368,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3404.4
+   },
+   "truth": {
+    "amount": 4129.4,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-103",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 2321,
+    "description": "Cordialement."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2046.4
+   },
+   "truth": {
+    "amount": 2321.4,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-104",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 4305,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4058
+   },
+   "truth": {
+    "amount": 4783,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-105",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 4122,
+    "description": "Un automobiliste m'a heurté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4120
+   },
+   "truth": {
+    "amount": 4580,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-106",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2400,
+    "description": "Le voyant rouge reste allumé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-107",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6900,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-108",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2900,
+    "description": "Alternateur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-109",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5000,
+    "description": "Panne de démarreur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-110",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "La transmission a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-111",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2200,
+    "description": "Batterie vide."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-112",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5600,
+    "description": "Panne de démarreur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-113",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5800,
+    "description": "Moteur hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-114",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4700,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-115",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1500,
+    "description": "Alternateur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-116",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5800,
+    "description": "Batterie vide."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-117",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3800,
+    "description": "Joint de culasse percé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-118",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3200,
+    "description": "Batterie vide."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-119",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": "Turbo cassé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-120",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 700,
+    "description": "Simple panne, pas de choc."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-121",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 400,
+    "description": "Le voyant rouge reste allumé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-122",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4400,
+    "description": "Moteur hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-123",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6300,
+    "description": "Joint de culasse percé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-124",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1700,
+    "description": "Simple panne, pas de choc."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-125",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1400,
+    "description": "Le voyant rouge reste allumé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-126",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1700,
+    "description": "Joint de culasse percé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-127",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1200,
+    "description": "Batterie vide."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-128",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6600,
+    "description": "Turbo cassé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-129",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1200,
+    "description": "Le voyant rouge reste allumé."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-130",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3700,
+    "description": "The clutch is dead."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-131",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1500,
+    "description": "Moteur hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-132",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 600,
+    "description": "Alternateur en panne."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-133",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2400,
+    "description": "La transmission a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-134",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2200,
+    "description": "Moteur hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-135",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 800,
+    "description": "La transmission a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-136",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1500,
+    "description": "Moteur hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-137",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-138",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6600,
+    "description": "The clutch is dead."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-139",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6400,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-140",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2700,
+    "description": "La transmission a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-141",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1600,
+    "description": "Panne de démarreur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-142",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6800,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-143",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 900,
+    "description": "La transmission a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-144",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1300,
+    "description": "La transmission a lâché."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-145",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1100,
+    "description": "The clutch is dead."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-146",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-02-28",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5200,
+    "description": "Les freins ne répondent plus."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-147",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-08-03",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5400,
+    "description": "Panne de démarreur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-148",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 2595,
+    "description": "Une camionnette m'a embouti."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-149",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 4328,
+    "description": "Une camionnette m'a embouti."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-150",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 4208,
+    "description": "On a accroché ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-151",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 4496,
+    "description": "On a accroché ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-152",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 903,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-153",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 2826,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-154",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 3774,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-155",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 3004,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-156",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 1424,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-157",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 2499,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-158",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 3663,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-159",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 1983,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1983,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-160",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 3242,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3242.4,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-161",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 260,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 260.4,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-162",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2459,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2458.75,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-163",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2350,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2350.4,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-164",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 1779,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1779.4,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-165",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 4765,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4765,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-166",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 2062,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2062.4,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-167",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 3197,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3196.75,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-168",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 1629,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1628.75,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-169",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 456,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 456.4,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-170",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 4003,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4003,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-171",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 1069,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1069.4,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-172",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 4558,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4558.4,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-173",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 479,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 479,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-174",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 401,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 401,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-175",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2032,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2031.75,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-176",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 312,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 312,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-177",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 1675,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1675.4,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-178",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 1229,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1229.4,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-179",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 1763,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1762.75,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-180",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 853,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 853,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-181",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 4353,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4353,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-182",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 1288,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1288,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-183",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 774,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 774,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-184",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 4409,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4409,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-185",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 3794,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3794.4,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-186",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 835,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 834.75,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-187",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 1272,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1271.75,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-188",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 2351,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2351.4,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-189",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 1168,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1168,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-190",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 3877,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3877,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-191",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 1370,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1369.75,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-192",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Suite au choc, plus de direction."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-193",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "J'ai percuté un rocher, carter percé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-194",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Moteur mort après la collision."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-195",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Panne causée par un accident."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-196",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Gearbox broken by the crash."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-197",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Un camion m'a heurté et la batterie a lâché."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-198",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Un souci."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-199",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Voir avec le garagiste."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-200",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Elle est vieille."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-201",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 1815,
+    "description": "Le moteur a lâché."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1815,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-202",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 4733,
+    "description": "Panne d'injection."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4733,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-203",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 245,
+    "description": "Batterie morte."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 245,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-204",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 3705,
+    "description": "Clutch broken."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3705,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-205",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 3164,
+    "description": "La boîte ne passe plus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3163.75,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-206",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-04",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-207",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-20",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-208",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-04-30",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-209",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2027-01-05",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-210",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-211",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-212",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-213",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-214",
+   "why": "Police inconnue",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-404",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-215",
+   "why": "Sinistre habitation",
+   "files": [],
+   "claim": {
+    "domain": "home",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-216",
+   "why": "Responsabilité civile",
+   "files": [],
+   "claim": {
+    "domain": "liability",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-217",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-218",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-219",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-220",
+   "why": "PDF cassé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-221",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 877,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 877.4,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-222",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2686,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2686.4,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-223",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 448,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 448,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-224",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 2944,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2944.4,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-225",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 3847,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3846.75,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-226",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 912,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 912,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-227",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 3535,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3535,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-228",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 1776,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1776,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-229",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 3365,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3364.75,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-230",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 3480,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3479.75,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-231",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 289,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 288.75,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-232",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-233",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-234",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-235",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-236",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 1021,
+    "description": "Choc à droite contre un mur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1021,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-237",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 3807,
+    "description": "Collision par l'arrière, hayon plié."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3807.4,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-238",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 2876,
+    "description": "J'ai tapé de face, phares cassés."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2876,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-239",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2917,
+    "description": "La portière passager a été percutée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2917,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-240",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 4242,
+    "description": "On a accroché ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2495,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-241",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 28567,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4081,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-242",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 8856,
+    "description": "J'ai raclé un pilier."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4428,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-243",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 5477,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 782.4,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-244",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 480,
+    "description": "Un automobiliste m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 240,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-245",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 8510,
+    "description": "On a accroché ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2431.4,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-246",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 10675,
+    "description": "Collision dans un rond-point."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3050,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-247",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 4828,
+    "description": "Accident devant chez moi."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2840,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-248",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 19764,
+    "description": "J'ai percuté une remorque."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2823.4,
+    "date": "2026-01-09"
+   }
+  },
+  {
+   "claim_id": "UM-249",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 10774,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3078.4,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-250",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 28738,
+    "description": "Une camionnette m'a embouti."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4105.4,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-251",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 11252,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3215,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-252",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 29778,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4254,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-253",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 26817,
+    "description": "J'ai percuté une remorque."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3831,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-254",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 1441,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 847.4,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-255",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 1828,
+    "description": "Choc à faible vitesse."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 914,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-256",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 16796,
+    "description": "J'ai percuté une remorque."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2399.4,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-257",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 5554,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 793.4,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-258",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 9061,
+    "description": "Un automobiliste m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1294.4,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-259",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 3610,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1805,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-260",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 5434,
+    "description": "I hit a pole."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2717,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-261",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 7486,
+    "description": "Choc à faible vitesse."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4403.4,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-262",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 1538,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1538,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-263",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2495,
+    "description": "J'ai percuté une remorque."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2495,
+    "date": "2025-11-03"
+   }
+  },
+  {
+   "claim_id": "UM-264",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 2445,
+    "description": "Un automobiliste m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2445.4,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-265",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 1469,
+    "description": "Accident devant chez moi."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1469,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-266",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 510,
+    "description": "J'ai raclé un pilier."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 510.4,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-267",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 3055,
+    "description": "J'ai percuté une remorque."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3055.4,
+    "date": "2025-11-03"
+   }
+  },
+  {
+   "claim_id": "UM-268",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 3470,
+    "description": "Une camionnette m'a embouti."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3470,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-269",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 298,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 298.4,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-270",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 1954,
+    "description": "J'ai perdu le contrôle sous la pluie."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1954.4,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-271",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 2808,
+    "description": "On a accroché ma voiture la nuit."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2807.75,
+    "date": "2025-11-03"
+   }
+  },
+  {
+   "claim_id": "UM-272",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 3733,
+    "description": "Cordialement."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3732.75,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-273",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 4484,
+    "description": "Choc à faible vitesse."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4484.4,
+    "date": "2025-11-03"
+   }
+  },
+  {
+   "claim_id": "UM-274",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 2358,
+    "description": "Accident devant chez moi."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2358.4,
+    "date": "2025-11-03"
+   }
+  },
+  {
+   "claim_id": "UM-275",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 2361,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2361,
+    "date": "2025-11-03"
+   }
+  },
+  {
+   "claim_id": "UM-276",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 4553,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4552.75,
+    "date": "2025-11-03"
+   }
+  },
+  {
+   "claim_id": "UM-277",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 4474,
+    "description": "Une camionnette m'a embouti."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4474.4,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-278",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 777,
+    "description": "J'ai raclé un pilier."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 776.75,
+    "date": "2025-11-03"
+   }
+  },
+  {
+   "claim_id": "UM-279",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 3494,
+    "description": "Une camionnette m'a embouti."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3494.4,
+    "date": "2025-11-03"
+   }
+  },
+  {
+   "claim_id": "UM-280",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 1329,
+    "description": "Un automobiliste m'a heurté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1329,
+    "date": "2025-11-03"
+   }
+  },
+  {
+   "claim_id": "UM-281",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 3729,
+    "description": "Accident devant chez moi."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3729,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-282",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 877,
+    "description": "J'ai raclé un pilier."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 877,
+    "date": "2025-11-03"
+   }
+  },
+  {
+   "claim_id": "UM-283",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 549,
+    "description": "Accident devant chez moi."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 549.4,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-284",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 4506,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4505.75,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-285",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 1221,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1221,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-286",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 4493,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4493,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-287",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 1048,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1047.75,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-288",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 2565,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2565,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-289",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 4706,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4705.75,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-290",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 372,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 372.4,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-291",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 590,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 590,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-292",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 2153,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2153.4,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-293",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 3004,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3004.4,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-294",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 4216,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1054,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-295",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 6234,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1558.4,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-296",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 3052,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 763,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-297",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 4703,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1175.75,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-298",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 16940,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4235,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-299",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 6808,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1702,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-300",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 11407,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2851.75,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-301",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 13872,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3468,
+    "date": "2025-06-12"
+   }
+  },
+  {
+   "claim_id": "UM-302",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 4074,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-303",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 2079,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-304",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 4093,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-305",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 1776,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-306",
+   "why": "Document à ne pas payer",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 2427,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "UM-307",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 3976,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3976,
+    "date": "2028-10-10"
+   }
+  },
+  {
+   "claim_id": "UM-308",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 3599,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3599,
+    "date": "2028-10-10"
+   }
+  },
+  {
+   "claim_id": "UM-309",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 4620,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4620,
+    "date": "2028-10-10"
+   }
+  },
+  {
+   "claim_id": "UM-310",
+   "why": "Devis plus d'un an après",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-01-05",
+    "incident_type": "collision",
+    "amount_eur": 1409,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1409,
+    "date": "2028-10-10"
+   }
+  },
+  {
+   "claim_id": "UM-311",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 1083,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3249,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-312",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 938,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2815,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-313",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 843,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2530,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-314",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 608,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1822.75,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-315",
+   "why": "Montant déclaré très inférieur au devis",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 330,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 989,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-316",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 3361,
+    "description": "Choc après le vol de la voiture."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3361.4,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-317",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 3970,
+    "description": "J'avais trop bu, accident."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3970.4,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-318",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2026-12-19",
+    "incident_type": "collision",
+    "amount_eur": 4718,
+    "description": "Collision volontaire."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4718.4,
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "claim_id": "UM-319",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 534,
+    "description": "J'ai heurté un mur, mon permis suspendu."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 534,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-320",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 2836,
+    "description": "Accident sous l'emprise de stupéfiants."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2836,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-321",
+   "why": "Récit à examiner",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-1",
+    "incident_date": "2026-09-17",
+    "incident_type": "collision",
+    "amount_eur": 4034,
+    "description": "The car was stolen and crashed."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4033.75,
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "claim_id": "UM-322",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 4469,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3743.75
+   },
+   "truth": {
+    "amount": 4468.75,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-323",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 3085,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2625
+   },
+   "truth": {
+    "amount": 3085,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-324",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 1919,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1458.75
+   },
+   "truth": {
+    "amount": 1918.75,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-325",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-2",
+    "incident_date": "2025-12-28",
+    "incident_type": "collision",
+    "amount_eur": 1673,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1213
+   },
+   "truth": {
+    "amount": 1673,
+    "date": "2026-01-03"
+   }
+  },
+  {
+   "claim_id": "UM-326",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.txt",
+    "photo-vide.svg",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 323,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 322.75,
+    "date": "2026-05-30"
+   }
+  },
+  {
+   "claim_id": "UM-327",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2027-04-12",
+    "incident_type": "collision",
+    "amount_eur": 4030,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3305.4
+   },
+   "truth": {
+    "amount": 4030.4,
+    "date": "2027-04-14"
+   }
+  },
+  {
+   "claim_id": "UM-328",
+   "why": "Photo ratée et photo utile",
+   "files": [
+    "devis.pdf",
+    "photo-vide.svg",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "NV-3",
+    "incident_date": "2026-05-01",
+    "incident_type": "collision",
+    "amount_eur": 4630,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3905
+   },
+   "truth": {
+    "amount": 4630,
+    "date": "2026-05-30"
+   }
+  }
+ ]
+}

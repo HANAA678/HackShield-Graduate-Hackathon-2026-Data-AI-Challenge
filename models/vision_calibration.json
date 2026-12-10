@@ -1,0 +1,10 @@
+{
+  "sure": 0.55,
+  "test_dommage_trouve_pct": 45.3,
+  "test_fausses_alertes_pct": 12.5,
+  "test_photos": 1152,
+  "test_zones_saines": 400,
+  "limite": "Les zones saines sont des morceaux de photos sans dommage annoté, pas de vraies voitures intactes.",
+  "auto": 0.7,
+  "note": "Le calcul sur voitures intactes donnait 0,60 pour payer sans humain. Nous gardons 0,70, plus prudent."
+}

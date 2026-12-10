@@ -1,0 +1,6844 @@
+{
+ "policies": {
+  "WV-1": {
+   "policy_id": "WV-1",
+   "coverage": [
+    "collision_damage"
+   ],
+   "effective_from": "2026-02-15",
+   "effective_to": "2027-02-14",
+   "deductible_eur": 390
+  },
+  "WV-2": {
+   "policy_id": "WV-2",
+   "coverage": [
+    "theft",
+    "collision_damage"
+   ],
+   "effective_from": "2025-10-01",
+   "effective_to": "2026-09-30",
+   "deductible_eur": 225
+  },
+  "WV-3": {
+   "policy_id": "WV-3",
+   "coverage": [
+    "collision_damage",
+    "glass"
+   ],
+   "effective_from": "2026-03-20",
+   "effective_to": "2027-03-19",
+   "deductible_eur": 700
+  },
+  "WV-4": {
+   "policy_id": "WV-4",
+   "coverage": [
+    "glass",
+    "theft"
+   ],
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "deductible_eur": 90
+  }
+ },
+ "cases": [
+  {
+   "claim_id": "GZ-001",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 3551,
+    "description": "Un scooter m'a heurté au rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2031.4
+   },
+   "truth": {
+    "amount": 2731.4,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-002",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 514,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 289.4
+   },
+   "truth": {
+    "amount": 514.4,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-003",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 3904,
+    "description": "J'ai dérapé et tapé la glissière."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3323.75
+   },
+   "truth": {
+    "amount": 3548.75,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-004",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 4782,
+    "description": "Accident en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4557.4
+   },
+   "truth": {
+    "amount": 4782.4,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-005",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 4437,
+    "description": "J'ai raclé un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4212
+   },
+   "truth": {
+    "amount": 4437,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-006",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 285,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 92
+   },
+   "truth": {
+    "amount": 317,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-007",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 4257,
+    "description": "Tout est dans le constat."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4032
+   },
+   "truth": {
+    "amount": 4257,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-008",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 840,
+    "description": "Collision avec un camion de livraison."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 543
+   },
+   "truth": {
+    "amount": 933,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-009",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 3078,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2853.4
+   },
+   "truth": {
+    "amount": 3078.4,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-010",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 4345,
+    "description": "J'ai reculé dans un lampadaire, choc léger."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3724.75
+   },
+   "truth": {
+    "amount": 3949.75,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-011",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 5925,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4168
+   },
+   "truth": {
+    "amount": 4558,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-012",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 4289,
+    "description": "Accrochage en double file."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3589
+   },
+   "truth": {
+    "amount": 4289,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-013",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 2431,
+    "description": "J'ai raclé un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2205.75
+   },
+   "truth": {
+    "amount": 2430.75,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-014",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 814,
+    "description": "J'ai reculé dans un lampadaire, choc léger."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 40
+   },
+   "truth": {
+    "amount": 740,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-015",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 688,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 625.75,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-016",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 4210,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4288
+   },
+   "truth": {
+    "amount": 4678,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-017",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 3225,
+    "description": "J'ai dérapé et tapé la glissière."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3000
+   },
+   "truth": {
+    "amount": 3225,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-018",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 1502,
+    "description": "J'ai dérapé et tapé la glissière."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 765
+   },
+   "truth": {
+    "amount": 1155,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-019",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 595,
+    "description": "Collision avec un camion de livraison."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 205.4
+   },
+   "truth": {
+    "amount": 595.4,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-020",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 3015,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2650.4
+   },
+   "truth": {
+    "amount": 3350.4,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-021",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 2763,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2537.75
+   },
+   "truth": {
+    "amount": 2762.75,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-022",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 2075,
+    "description": "Tout est dans le constat."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1850
+   },
+   "truth": {
+    "amount": 2075,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-023",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 1254,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 863.75
+   },
+   "truth": {
+    "amount": 1253.75,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-024",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 3779,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2517
+   },
+   "truth": {
+    "amount": 2907,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-025",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 864,
+    "description": "Un scooter m'a heurté au rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 570
+   },
+   "truth": {
+    "amount": 960,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-026",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 3026,
+    "description": "J'ai raclé un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2326
+   },
+   "truth": {
+    "amount": 3026,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-027",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 3570,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3576.75
+   },
+   "truth": {
+    "amount": 3966.75,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-028",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 763,
+    "description": "J'ai reculé dans un lampadaire, choc léger."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 373
+   },
+   "truth": {
+    "amount": 763,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-029",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 4649,
+    "description": "Tout est dans le constat."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4258.75
+   },
+   "truth": {
+    "amount": 4648.75,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-030",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 517,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 245
+   },
+   "truth": {
+    "amount": 470,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-031",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 3876,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3298.75
+   },
+   "truth": {
+    "amount": 3523.75,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-032",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 5745,
+    "description": "J'ai reculé dans un lampadaire, choc léger."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4194
+   },
+   "truth": {
+    "amount": 4419,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-033",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 3967,
+    "description": "Accident en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3707.4
+   },
+   "truth": {
+    "amount": 4407.4,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-034",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 2362,
+    "description": "Tout est dans le constat."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2234.75
+   },
+   "truth": {
+    "amount": 2624.75,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-035",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 4053,
+    "description": "He bumped into my car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3803
+   },
+   "truth": {
+    "amount": 4503,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-036",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 3859,
+    "description": "J'ai dérapé et tapé la glissière."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3634.4
+   },
+   "truth": {
+    "amount": 3859.4,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-037",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 3164,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2815.4
+   },
+   "truth": {
+    "amount": 3515.4,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-038",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 1546,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 846
+   },
+   "truth": {
+    "amount": 1546,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-039",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 3449,
+    "description": "Tout est dans le constat."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2263
+   },
+   "truth": {
+    "amount": 2653,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-040",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 4294,
+    "description": "Accident en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3078
+   },
+   "truth": {
+    "amount": 3303,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-041",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 2877,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2487
+   },
+   "truth": {
+    "amount": 2877,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-042",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 742,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 570.4,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-043",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 2840,
+    "description": "Accident en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2456
+   },
+   "truth": {
+    "amount": 3156,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-044",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 3241,
+    "description": "Accrochage en double file."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2721.75
+   },
+   "truth": {
+    "amount": 2946.75,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-045",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 764,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 198
+   },
+   "truth": {
+    "amount": 588,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-046",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 1311,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1085.75
+   },
+   "truth": {
+    "amount": 1310.75,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-047",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 2792,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2402
+   },
+   "truth": {
+    "amount": 2792,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-048",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 430,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 40
+   },
+   "truth": {
+    "amount": 430,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-049",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 248,
+    "description": "He bumped into my car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 51
+   },
+   "truth": {
+    "amount": 276,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-050",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 1321,
+    "description": "Accrochage en double file."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1243
+   },
+   "truth": {
+    "amount": 1468,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-051",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 1250,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 550.4
+   },
+   "truth": {
+    "amount": 1250.4,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-052",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 1664,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 579.75
+   },
+   "truth": {
+    "amount": 1279.75,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-053",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 4709,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4055.75
+   },
+   "truth": {
+    "amount": 4280.75,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-054",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 2200,
+    "description": "Accrochage en double file."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1975.4
+   },
+   "truth": {
+    "amount": 2200.4,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-055",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 2407,
+    "description": "Accrochage en double file."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2182
+   },
+   "truth": {
+    "amount": 2407,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-056",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 4549,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4324.4
+   },
+   "truth": {
+    "amount": 4549.4,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-057",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 4009,
+    "description": "He bumped into my car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4064
+   },
+   "truth": {
+    "amount": 4454,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-058",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 2242,
+    "description": "Collision avec un camion de livraison."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1791.4
+   },
+   "truth": {
+    "amount": 2491.4,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-059",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 4703,
+    "description": "Accident en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4003
+   },
+   "truth": {
+    "amount": 4703,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-060",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 1930,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 785
+   },
+   "truth": {
+    "amount": 1485,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-061",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 2433,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2003
+   },
+   "truth": {
+    "amount": 2703,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-062",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 4062,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4288.75
+   },
+   "truth": {
+    "amount": 4513.75,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-063",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 1653,
+    "description": "Accident en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1612
+   },
+   "truth": {
+    "amount": 1837,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-064",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 4685,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4460.4
+   },
+   "truth": {
+    "amount": 4685.4,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-065",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 591,
+    "description": "Tout est dans le constat."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 432
+   },
+   "truth": {
+    "amount": 657,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-066",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 2752,
+    "description": "J'ai dérapé et tapé la glissière."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2832.4
+   },
+   "truth": {
+    "amount": 3057.4,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-067",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 794,
+    "description": "Un scooter m'a heurté au rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 492
+   },
+   "truth": {
+    "amount": 882,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-068",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 2367,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1761.75
+   },
+   "truth": {
+    "amount": 2151.75,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-069",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 2628,
+    "description": "Tout est dans le constat."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1796.75
+   },
+   "truth": {
+    "amount": 2021.75,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-070",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 3164,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2816
+   },
+   "truth": {
+    "amount": 3516,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-071",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 1952,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1252
+   },
+   "truth": {
+    "amount": 1952,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-072",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 3001,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2301
+   },
+   "truth": {
+    "amount": 3001,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-073",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 506,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 281
+   },
+   "truth": {
+    "amount": 506,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-074",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 1624,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1024
+   },
+   "truth": {
+    "amount": 1249,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-075",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 4121,
+    "description": "J'ai raclé un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3420.75
+   },
+   "truth": {
+    "amount": 4120.75,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-076",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 1788,
+    "description": "Tout est dans le constat."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1563
+   },
+   "truth": {
+    "amount": 1788,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-077",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 2925,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2700
+   },
+   "truth": {
+    "amount": 2925,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-078",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 2014,
+    "description": "J'ai raclé un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1605.75
+   },
+   "truth": {
+    "amount": 1830.75,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-079",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 5265,
+    "description": "J'ai dérapé et tapé la glissière."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4086
+   },
+   "truth": {
+    "amount": 4786,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-080",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 5400,
+    "description": "Accident en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3454
+   },
+   "truth": {
+    "amount": 4154,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-081",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 609,
+    "description": "Accident en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 553.75,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-082",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 5388,
+    "description": "Accident en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3919.75
+   },
+   "truth": {
+    "amount": 4144.75,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-083",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 5659,
+    "description": "J'ai dérapé et tapé la glissière."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3653
+   },
+   "truth": {
+    "amount": 4353,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-084",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 2856,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1896
+   },
+   "truth": {
+    "amount": 2596,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-085",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 4298,
+    "description": "Un scooter m'a heurté au rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4076
+   },
+   "truth": {
+    "amount": 4776,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-086",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 786,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 561.4
+   },
+   "truth": {
+    "amount": 786.4,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-087",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 3412,
+    "description": "J'ai raclé un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2400
+   },
+   "truth": {
+    "amount": 2625,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-088",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 936,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 20
+   },
+   "truth": {
+    "amount": 720,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-089",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 2453,
+    "description": "J'ai raclé un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2026
+   },
+   "truth": {
+    "amount": 2726,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-090",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 5450,
+    "description": "Accident en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3492
+   },
+   "truth": {
+    "amount": 4192,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-091",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 1534,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1004.4
+   },
+   "truth": {
+    "amount": 1394.4,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-092",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 3184,
+    "description": "J'ai reculé dans un lampadaire, choc léger."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3148
+   },
+   "truth": {
+    "amount": 3538,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-093",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 3419,
+    "description": "J'ai raclé un mur."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2405
+   },
+   "truth": {
+    "amount": 2630,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-094",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 2802,
+    "description": "Collision avec un camion de livraison."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2411.75
+   },
+   "truth": {
+    "amount": 2801.75,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-095",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 2826,
+    "description": "J'ai reculé dans un lampadaire, choc léger."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2601
+   },
+   "truth": {
+    "amount": 2826,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-096",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 2849,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2776
+   },
+   "truth": {
+    "amount": 3166,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-097",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 4131,
+    "description": "Un scooter m'a heurté au rond-point."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3431.4
+   },
+   "truth": {
+    "amount": 4131.4,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-098",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 2008,
+    "description": "J'ai reculé dans un lampadaire, choc léger."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 1531
+   },
+   "truth": {
+    "amount": 2231,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-099",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 4331,
+    "description": "Accident en ville."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3630.75
+   },
+   "truth": {
+    "amount": 4330.75,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-100",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 4681,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 3980.75
+   },
+   "truth": {
+    "amount": 4680.75,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-101",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 4278,
+    "description": "He bumped into my car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 4053
+   },
+   "truth": {
+    "amount": 4278,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-102",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 821,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 522
+   },
+   "truth": {
+    "amount": 912,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-103",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 251,
+    "description": ""
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 0
+   },
+   "truth": {
+    "amount": 279,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-104",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 3546,
+    "description": "Tout est dans le constat."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2524
+   },
+   "truth": {
+    "amount": 3224,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-105",
+   "why": "Collision cohérente",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 2265,
+    "description": "He bumped into my car."
+   },
+   "expect": {
+    "decision": "covered",
+    "route": "automatic",
+    "amount": 2127
+   },
+   "truth": {
+    "amount": 2517,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-106",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1800,
+    "description": "Panne d'alternateur sur la route."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-107",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": "Panne moteur, aucune collision."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-108",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1700,
+    "description": "Engine would not start."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-109",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2600,
+    "description": "Les freins sont usés."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-110",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4800,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-111",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2900,
+    "description": "Les freins sont usés."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-112",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5100,
+    "description": "Panne de batterie."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-113",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1400,
+    "description": "Engine would not start."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-114",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5300,
+    "description": "Les freins sont usés."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-115",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3500,
+    "description": "Embrayage mort."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-116",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2200,
+    "description": "Panne de batterie."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-117",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Pompe à eau hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-118",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4200,
+    "description": "Boîte de vitesses cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-119",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Pompe à eau hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-120",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 600,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-121",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6800,
+    "description": "Panne de batterie."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-122",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2800,
+    "description": "Le moteur ne tourne plus."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-123",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3400,
+    "description": "Embrayage mort."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-124",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6500,
+    "description": "Embrayage mort."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-125",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3500,
+    "description": "Boîte de vitesses cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-126",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 6500,
+    "description": "Courroie rompue."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-127",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 700,
+    "description": "Surchauffe moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-128",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5800,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-129",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3800,
+    "description": "Les freins sont usés."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-130",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4100,
+    "description": "Courroie rompue."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-131",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4200,
+    "description": "Embrayage mort."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-132",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1900,
+    "description": "Les freins sont usés."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-133",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2900,
+    "description": "Boîte de vitesses cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-134",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4400,
+    "description": "Panne de batterie."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-135",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5900,
+    "description": "Courroie rompue."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-136",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1000,
+    "description": "Panne moteur, aucune collision."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-137",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-138",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5700,
+    "description": "Courroie rompue."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-139",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": "Boîte de vitesses cassée."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-140",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 3300,
+    "description": "Panne de batterie."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-141",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1300,
+    "description": "Panne de batterie."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-142",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 5900,
+    "description": "Surchauffe moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-143",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1900,
+    "description": "Surchauffe moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-144",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 900,
+    "description": "Le moteur ne tourne plus."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-145",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 1500,
+    "description": "Pompe à eau hors service."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-146",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-11-11",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4600,
+    "description": "Panne d'alternateur sur la route."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-147",
+   "why": "Panne mécanique",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-20",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 4300,
+    "description": "Surchauffe moteur."
+   },
+   "expect": {
+    "decision": "not_covered",
+    "route": "automatic",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-148",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 4651,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-149",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 2143,
+    "description": "J'ai reculé dans un lampadaire, choc léger."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-150",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 2156,
+    "description": "Un scooter m'a heurté au rond-point."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-151",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 4688,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-152",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 1649,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-153",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 3484,
+    "description": "J'ai raclé un mur."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-154",
+   "why": "Devis absent",
+   "files": [
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 4455,
+    "description": "He bumped into my car."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-155",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 3633,
+    "description": "J'ai dérapé et tapé la glissière."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-156",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 3767,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-157",
+   "why": "Devis absent",
+   "files": [
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 2781,
+    "description": "Un scooter m'a heurté au rond-point."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-158",
+   "why": "Devis absent",
+   "files": [
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 2280,
+    "description": "J'ai dérapé et tapé la glissière."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-159",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 548,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 547.75,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-160",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 4345,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4345,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-161",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 4350,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4350.4,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-162",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 1615,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1615.4,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-163",
+   "why": "Photo absente",
+   "files": [
+    "devis.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 3479,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3479.4,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-164",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 1470,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1470,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-165",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 1454,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1454,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-166",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 1219,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1219.4,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-167",
+   "why": "Photo absente",
+   "files": [
+    "devis.pdf"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 3475,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3474.75,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-168",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 1004,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1003.75,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-169",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 3266,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3266,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-170",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 4334,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4333.75,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-171",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 1171,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1171,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-172",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 1720,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1720,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-173",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 2363,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2363.4,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-174",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 1249,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1248.75,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-175",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 3959,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3959.4,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-176",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 591,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 591.4,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-177",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 1764,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1764,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-178",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 2681,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2681,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-179",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 1438,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1438.4,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-180",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 2520,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2519.75,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-181",
+   "why": "Photo sans dommage ou inutilisable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 2923,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2922.75,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-182",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Panne survenue après l'accrochage."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-183",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "J'ai heurté un animal, le radiateur est percé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-184",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Le moteur s'est coupé quand le camion m'a embouti."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-185",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Collision puis panne."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-186",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "The crash broke the gearbox."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-187",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Choc violent, la direction ne répond plus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-188",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Ça ne va plus."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-189",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Le garage ne sait pas."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-190",
+   "why": "Panne déclarée, récit différent ou vague",
+   "files": [],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "mechanical_failure",
+    "amount_eur": 2000,
+    "description": "Je n'ai rien compris."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-191",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 489,
+    "description": "Le moteur est cassé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 489,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-192",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 2094,
+    "description": "Panne de boîte automatique."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2094,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-193",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 1332,
+    "description": "Mon embrayage a lâché."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1332,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-194",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 4716,
+    "description": "Clutch failure."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4715.75,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-195",
+   "why": "Collision déclarée, panne racontée",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 413,
+    "description": "Batterie déchargée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 413,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-196",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-02-14",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-197",
+   "why": "Hors période",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-10-01",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-198",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-19",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-199",
+   "why": "Hors période",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2027-02-15",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-200",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-201",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-202",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-203",
+   "why": "Garantie collision absente",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-4",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-204",
+   "why": "Police inconnue",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-404",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-205",
+   "why": "Sinistre habitation",
+   "files": [],
+   "claim": {
+    "domain": "home",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-206",
+   "why": "Responsabilité civile",
+   "files": [],
+   "claim": {
+    "domain": "liability",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-207",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-208",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-209",
+   "why": "Devis inexploitable",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-210",
+   "why": "PDF cassé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-06-06",
+    "incident_type": "collision",
+    "amount_eur": 2000,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   }
+  },
+  {
+   "claim_id": "GZ-211",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 4360,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4360.4,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-212",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 718,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 718.4,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-213",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 2016,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2016.4,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-214",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 682,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 681.75,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-215",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 879,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 879,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-216",
+   "why": "Deux devis différents",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg",
+    "autre.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 4428,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4427.75,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-217",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 745,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 744.75,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-218",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 675,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 675.4,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-219",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 2252,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2252,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-220",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 3947,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3947,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-221",
+   "why": "Constat à une autre date",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg",
+    "constat.txt"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 745,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 745,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-222",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-223",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-224",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-225",
+   "why": "Rayure légère, devis très élevé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 7200,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 7200,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-226",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 2229,
+    "description": "La voiture a été percutée à droite."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2229,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-227",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 1773,
+    "description": "Choc sur le coffre."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1773.4,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-228",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 751,
+    "description": "Collision à l'avant, phare cassé."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 750.75,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-229",
+   "why": "Zone racontée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 975,
+    "description": "Choc côté passager."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "human_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 975,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-230",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 8119,
+    "description": "Un scooter m'a heurté au rond-point."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4775.75,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-231",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 13928,
+    "description": "Un scooter m'a heurté au rond-point."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3979.4,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-232",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 14493,
+    "description": "He bumped into my car."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4140.75,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-233",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 14175,
+    "description": "Tout est dans le constat."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4050,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-234",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 8337,
+    "description": "Accident en ville."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2382,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-235",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 11368,
+    "description": "Un scooter m'a heurté au rond-point."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3248,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-236",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 4183,
+    "description": "J'ai dérapé et tapé la glissière."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2460.4,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-237",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 13083,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1869,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-238",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 17251,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2464.4,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-239",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 5021,
+    "description": "J'ai dérapé et tapé la glissière."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2953.75,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-240",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 11249,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3214,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-241",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 5634,
+    "description": "Accrochage en double file."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2817,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-242",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 15438,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4410.75,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-243",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 1988,
+    "description": "Accrochage en double file."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 993.75,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-244",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 2012,
+    "description": "Collision avec un camion de livraison."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 575,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-245",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 1617,
+    "description": "Collision avec un camion de livraison."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 951,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-246",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 5639,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3317,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-247",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 13139,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1877,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-248",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 6194,
+    "description": "Collision avec un camion de livraison."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3643.4,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-249",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 9227,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4613.4,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-250",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 6791,
+    "description": "He bumped into my car."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3994.75,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-251",
+   "why": "Montant très gonflé",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 5882,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2941,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-252",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 4272,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4272,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-253",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 1377,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1377.4,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-254",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 3007,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3007,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-255",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 2868,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2868,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-256",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 4616,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4616.4,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-257",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 724,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 724,
+    "date": "2026-01-10"
+   }
+  },
+  {
+   "claim_id": "GZ-258",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 4563,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4563,
+    "date": "2026-01-10"
+   }
+  },
+  {
+   "claim_id": "GZ-259",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 1389,
+    "description": "Tout est dans le constat."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1388.75,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-260",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 2849,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2849,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-261",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 2921,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2921,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-262",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 1221,
+    "description": "Un scooter m'a heurté au rond-point."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1220.75,
+    "date": "2026-01-10"
+   }
+  },
+  {
+   "claim_id": "GZ-263",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 4710,
+    "description": "Accrochage en double file."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4710.4,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-264",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 3217,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3217,
+    "date": "2026-01-10"
+   }
+  },
+  {
+   "claim_id": "GZ-265",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 1034,
+    "description": "Tout est dans le constat."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1034,
+    "date": "2026-01-10"
+   }
+  },
+  {
+   "claim_id": "GZ-266",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 2807,
+    "description": "Un scooter m'a heurté au rond-point."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2807.4,
+    "date": "2026-01-10"
+   }
+  },
+  {
+   "claim_id": "GZ-267",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 4089,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4089,
+    "date": "2026-01-10"
+   }
+  },
+  {
+   "claim_id": "GZ-268",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 1325,
+    "description": "J'ai dérapé et tapé la glissière."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1325.4,
+    "date": "2026-01-10"
+   }
+  },
+  {
+   "claim_id": "GZ-269",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 2837,
+    "description": "Accrochage en double file."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2837,
+    "date": "2026-01-10"
+   }
+  },
+  {
+   "claim_id": "GZ-270",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 3470,
+    "description": "La voiture de derrière m'a percuté."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3470.4,
+    "date": "2026-01-10"
+   }
+  },
+  {
+   "claim_id": "GZ-271",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 3072,
+    "description": "On a embouti ma voiture garée."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3072,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-272",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 3201,
+    "description": "Accident en ville."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3201,
+    "date": "2026-01-10"
+   }
+  },
+  {
+   "claim_id": "GZ-273",
+   "why": "Devis antérieur au sinistre",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 1018,
+    "description": "Collision avec un camion de livraison."
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1018,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-274",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 4122,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4122,
+    "date": "2026-05-11"
+   }
+  },
+  {
+   "claim_id": "GZ-275",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 1381,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1380.75,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-276",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 4192,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4192,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-277",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 3057,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3057,
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "claim_id": "GZ-278",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 1102,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1101.75,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-279",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-03-20",
+    "incident_type": "collision",
+    "amount_eur": 4593,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4593.4,
+    "date": "2026-03-20"
+   }
+  },
+  {
+   "claim_id": "GZ-280",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-01-25",
+    "incident_type": "collision",
+    "amount_eur": 716,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 716,
+    "date": "2026-01-29"
+   }
+  },
+  {
+   "claim_id": "GZ-281",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.pdf",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 2112,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2111.75,
+    "date": "2026-10-02"
+   }
+  },
+  {
+   "claim_id": "GZ-282",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 327,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 327.4,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-283",
+   "why": "Zone réparée différente de la photo",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 2016,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2016,
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "claim_id": "GZ-284",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 16416,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4104,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-285",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 5338,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1334.4,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-286",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 6438,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 1609.4,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-287",
+   "why": "Double contradiction",
+   "files": [
+    "devis.pdf",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-2",
+    "incident_date": "2026-09-30",
+    "incident_type": "collision",
+    "amount_eur": 8236,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 2059,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-288",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-05-08",
+    "incident_type": "collision",
+    "amount_eur": 18780,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4695,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-289",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-rear-view.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-3",
+    "incident_date": "2026-08-16",
+    "incident_type": "collision",
+    "amount_eur": 16292,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 4073,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-290",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-front-bumper.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 2528,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 632,
+    "date": "2025-09-09"
+   }
+  },
+  {
+   "claim_id": "GZ-291",
+   "why": "Double contradiction",
+   "files": [
+    "devis.txt",
+    "damage-left-side.svg"
+   ],
+   "claim": {
+    "domain": "auto",
+    "policy_id": "WV-1",
+    "incident_date": "2026-12-03",
+    "incident_type": "collision",
+    "amount_eur": 14432,
+    "description": ""
+   },
+   "expect": {
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "amount": null
+   },
+   "truth": {
+    "amount": 3608,
+    "date": "2025-09-09"
+   }
+  }
+ ]
+}

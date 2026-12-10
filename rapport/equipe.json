@@ -1,0 +1,16 @@
+{
+  "equipe": "DUOMIND",
+  "branche": "BRANCH_DUOMIND",
+  "membres": [
+    {
+      "nom": "Hanaa KACHOUB",
+      "email": "hanaa.kachoub@gmail.com",
+      "role": "Développement et évaluation"
+    },
+    {
+      "nom": "Afrae HASSOUAN",
+      "email": "afraex2002@gmail.com",
+      "role": "Développement et évaluation"
+    }
+  ]
+}

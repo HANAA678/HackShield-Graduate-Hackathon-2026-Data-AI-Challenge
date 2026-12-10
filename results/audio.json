@@ -1,0 +1,10 @@
+{
+  "enregistrements": 50,
+  "mots": 1348,
+  "wer_global": 0.1424,
+  "illisibles": 0,
+  "secondes_moyennes": 10.866,
+  "modele": "faster-whisper small",
+  "source": "FLEURS, français (CC BY 4.0)",
+  "decodage": "FFmpeg, mono, 16000 Hz"
+}

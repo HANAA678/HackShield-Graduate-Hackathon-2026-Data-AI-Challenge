@@ -1,0 +1,35 @@
+{
+  "niveaux": {
+    "propre": {
+      "pdf": 10,
+      "montant_exact": 10,
+      "date_exacte": 10,
+      "montant_faux": 0,
+      "refuse": 0
+    },
+    "penché": {
+      "pdf": 10,
+      "montant_exact": 10,
+      "date_exacte": 10,
+      "montant_faux": 0,
+      "refuse": 0
+    },
+    "flou": {
+      "pdf": 10,
+      "montant_exact": 8,
+      "date_exacte": 8,
+      "montant_faux": 0,
+      "refuse": 2
+    },
+    "très dégradé": {
+      "pdf": 10,
+      "montant_exact": 7,
+      "date_exacte": 4,
+      "montant_faux": 2,
+      "refuse": 1
+    }
+  },
+  "latence_moyenne_ms": 1592,
+  "latence_p95_ms": 2567,
+  "limite": "Scans simulés, pas de vrais documents. Un montant lu par OCR doit coïncider avec le montant déclaré, sinon un humain confirme."
+}
