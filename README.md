@@ -2,8 +2,6 @@
 
 Prototype du HackShield Graduate Hackathon 2026. Il lit un dossier de sinistre automobile (formulaire, photos, devis), en tire des preuves, cherche les contradictions et propose une décision qui cite ses preuves. Au moindre doute, un humain décide.
 
-![Dossier envoyé en revue fraude](rapport/ecran-dossier.png)
-
 ## Installer et lancer
 
 Sous Windows : double-cliquer sur `lancer.bat`. Ou, dans PowerShell :
