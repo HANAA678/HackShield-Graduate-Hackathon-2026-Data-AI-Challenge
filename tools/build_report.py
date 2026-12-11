@@ -144,9 +144,12 @@ story = [
              "<b>Aucune conclusion sans preuve.</b> Une citation inventée fait rejeter la décision.",
              "<b>Un signal n'est pas une accusation.</b> Il envoie le dossier à un gestionnaire.",
              "<b>Le gestionnaire peut demander « Et si ? ».</b> Le moteur montre ce qui débloquerait le dossier, et prépare la demande de pièces au client."),
-    Paragraph("L'écran du gestionnaire : CLM-SYN-003, envoyé en revue fraude", H2),
+    Paragraph("L'écran du gestionnaire : CLM-SYN-003, envoyé en vérification approfondie", H2),
+    p("En haut, la prochaine action et les chiffres clés : montant déclaré, devis, franchise, écart. "
+      "Des onglets séparent la vue d'ensemble, le détail des pièces, la traçabilité et les outils. "
+      "Un filtre trie les dossiers : à traiter, incomplets, alertes de risque, traités automatiquement."),
     picture("ecran-dossier.png"),
-    Paragraph("Les traits rouges relient les preuves qui se contredisent.", NOTE),
+    Paragraph("Les traits rouges relient les preuves qui se contredisent. Le vocabulaire affiché est celui du métier ; les noms techniques restent dans le code et l'API.", NOTE),
     Paragraph("3. Architecture et déroulement", H1), *flow(),
     p("Le coordinateur est du code. Il fixe les étapes, les nouveaux essais et les cinq états "
       "d'erreur demandés : invalid_input, low_quality, extraction_failed, citation_invalid et "
