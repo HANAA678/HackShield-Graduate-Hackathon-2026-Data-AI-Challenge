@@ -33,3 +33,5 @@
 | Légende de dessin avec un mot inconnu | Fait : revue humaine |
 | Récit de vol, d'alcool ou d'acte volontaire | Fait : revue humaine |
 | Dépôt en direct : chaque étape de l’analyse s’affiche dès qu’elle avance (flux SSE, `POST /claims/live`) | Fait. Même décision qu’avant, test `tests/test_live.py` |
+| Vue gestionnaire : « Prochaine action », chiffres clés (déclaré, devis, franchise, proposition), écart et incohérences ; vocabulaire métier (`frontend/labels.js`) ; démonstration du jury déplacée dans Évaluation ; légende du graphe ; textes de l’ancienne maquette corrigés | Fait, affichage seulement : décisions, règles et API inchangées |
+| Page Dossier en onglets métier (Vue d’ensemble, Pièces contrat et décision, Preuves et traçabilité, Dossiers similaires, Tester la décision) ; filtre des dossiers (à traiter, incomplets, alertes, automatiques) ; filtres rapides des preuves ; citations affichées en clair ; page Évaluation : onglet « Vue d’ensemble » lu depuis `GET /metrics` | Fait, affichage seulement : décisions, règles, métriques et API inchangées |

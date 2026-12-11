@@ -31,3 +31,34 @@
 .livesteps span { grid-column:2; font-size:.92em; opacity:.85; }
 @keyframes livespin { to { transform:rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .livesteps li[data-state=running]::before { animation:none; border-style:dotted; } }
+
+/* Prochaine action (vue gestionnaire) */
+.nextact { margin:16px 0 8px; padding:18px 20px; border-radius:16px; background:#eef0fb; border:1px solid #d5d8f2; }
+.nextact h3 { margin:4px 0 4px; }
+.nextact p { margin:0; }
+.nagrid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin-top:14px; }
+.nacard { background:#fff; border-radius:12px; padding:10px 12px; display:flex; flex-direction:column; gap:2px; }
+.nacard small { opacity:.75; }
+.nacard b { font-size:1.15em; }
+.nacard span { font-size:.85em; opacity:.75; }
+.nagap { margin-top:12px !important; }
+.naissues { margin:10px 0 0; padding-left:20px; }
+.lklegend { display:flex; gap:18px; flex-wrap:wrap; font-size:.92em; margin:4px 0 10px; }
+.lklegend .ok::before, .lklegend .no::before { content:""; display:inline-block; width:22px; height:3px; margin-right:6px; vertical-align:middle; border-radius:2px; }
+.lklegend .ok::before { background:#1f8a4c; }
+.lklegend .no::before { background:#d3121a; }
+/* Onglets du dossier, filtre des dossiers, filtres rapides des preuves (mêmes composants .tabs) */
+.dhide { display:none !important; }
+.dtabs { margin:18px 0 18px; padding-top:14px; border-top:1px solid var(--line); }
+.cfilter { margin:18px 0 6px; }
+.naacts { display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+.naacts button { font-size:14px; }
+.trquick { display:flex; gap:6px; flex-wrap:wrap; margin:4px 0 12px; }
+.trquick button { padding:8px 13px; border-radius:99px; background:var(--bg); border:1px solid var(--line); font-size:13.5px; font-weight:600; color:var(--mut); }
+.trquick button[aria-pressed=true] { background:var(--tint); color:var(--blue); border-color:var(--blue); }
+.trmore { margin:0 0 10px; }
+.trmore > summary { cursor:pointer; font-size:13.5px; font-weight:600; color:var(--mut); margin-bottom:10px; }
+#v-dossier #pk { display:none; }
+.ovk { margin-top:14px; }
+#ep-vue > .card + .card { margin-top:18px; }
+#cit [data-lbl] { font-family:inherit; letter-spacing:0; }

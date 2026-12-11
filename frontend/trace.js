@@ -10,7 +10,7 @@
   const SOURCE = { form: 'Formulaire', image: 'Image', pdf: 'Document', audio: 'Audio', contract: 'Contrat' };
   const STATE = { invalid_input: 'Dossier incomplet', low_quality: 'Pièce illisible', extraction_failed: 'Extraction en échec', citation_invalid: 'Citation refusée', needs_human_review: 'Revue humaine nécessaire' };
   const RES = { validated: 'Décision contrôlée', rejected: 'Réponses de l’arbitre rejetées', no_evidence: 'Aucune preuve exploitable' };
-  const TABS3 = { ev: 'Preuves', gr: 'Accords et conflits', q: 'Qualité', ck: 'Contrôles de l’arbitre', cf: 'Et si ?', lab: 'Laboratoire' };
+  const TABS3 = { ev: 'Preuves', gr: 'Accords et conflits', q: 'Qualité', ck: 'Contrôles de l’arbitre', cf: 'Débloquer le dossier', lab: 'Laboratoire' };
   let T = null, pane = 'ev', tests = {}, test = null, result = null, busy = false, turn = 0, target = '', W = null;
   const F = { agent: '', source_type: '', status: '', conf: '', used: '' };
 
@@ -44,7 +44,10 @@
       const uniq = k => [...new Set(T.cards.map(c => c[k]).filter(Boolean))];
       const sel = (k, t, opts) => '<label>' + t + '<select data-trf="' + k + '"><option value="">' + (k === "agent" || k === "status" ? "Tous" : "Toutes") + '</option>' + opts.map(([v, x]) => '<option value="' + esc(v) + '"' + (F[k] === v ? ' selected' : '') + '>' + esc(x) + '</option>').join('') + '</select></label>';
       const list = T.cards.filter(c => (!F.agent || c.agent === F.agent) && (!F.source_type || c.source_type === F.source_type) && (!F.status || c.status === F.status) && (!F.used || String(c.used) === F.used) && (!F.conf || (c.confidence != null && (F.conf === 'hi' ? c.confidence >= .9 : F.conf === 'mid' ? c.confidence >= .6 && c.confidence < .9 : c.confidence < .6))));
-      return '<div class="trflt">' + sel('agent', 'Agent', uniq('agent').map(x => [x, x])) + sel('source_type', 'Source', uniq('source_type').map(x => [x, SOURCE[x]])) + sel('status', 'Statut', Object.entries(STATUS).map(([k, v]) => [k, v[1]])) + sel('conf', 'Confiance', [['hi', '90 % et plus'], ['mid', 'De 60 à 89 %'], ['lo', 'Moins de 60 %']]) + sel('used', 'Décision', [['true', 'Utilisée'], ['false', 'Non utilisée']]) + '</div><p class="note" role="status">' + list.length + ' preuve' + (list.length > 1 ? 's' : '') + ' sur ' + T.cards.length + '</p>'
+      const Q = [['', 'Toutes'], ['used', 'Utilisées pour décider'], ['contradictory', 'Contradictoires'], ['insufficient', 'À vérifier']];
+      const qOn = v => v === 'used' ? F.used === 'true' && !F.status : v ? F.status === v && !F.used : !F.status && !F.used;
+      return '<div class="trquick" role="group" aria-label="Filtrer les preuves">' + Q.map(([v, x]) => '<button type="button" data-trq="' + v + '" aria-pressed="' + qOn(v) + '">' + x + '</button>').join('') + '</div>'
+        + '<details class="trmore"' + (F.agent || F.source_type || F.conf ? ' open' : '') + '><summary>Filtres avancés</summary><div class="trflt">' + sel('agent', 'Analyse', uniq('agent').map(x => [x, x])) + sel('source_type', 'Source', uniq('source_type').map(x => [x, SOURCE[x]])) + sel('status', 'Statut', Object.entries(STATUS).map(([k, v]) => [k, v[1]])) + sel('conf', 'Niveau de confiance', [['hi', '90 % et plus'], ['mid', 'De 60 à 89 %'], ['lo', 'Moins de 60 %']]) + sel('used', 'Utilisée pour décider', [['true', 'Utilisée'], ['false', 'Non utilisée']]) + '</div></details><p class="note" role="status">' + list.length + ' preuve' + (list.length > 1 ? 's' : '') + ' sur ' + T.cards.length + '</p>'
         + (list.map(c => '<details class="trc st-' + c.status + '"><summary>' + badge(c.status) + '<b>' + esc(c.text) + '</b><small>' + esc(c.agent || '') + '</small><small>' + (c.used ? 'Utilisée' : 'Non utilisée') + '</small></summary><div>' + detail(c) + '</div></details>').join('') || '<div class="notice">Aucune preuve ne correspond à ces filtres.</div>');
     },
     gr() {
@@ -57,7 +60,7 @@
       const path = l => { const p = pos[l.a], q = pos[l.b], same = p.x === q.x, px = p.x < 400 ? p.x + 300 : p.x, qx = q.x < 400 ? q.x + 300 : q.x, d = p.x < 400 ? 90 : -90; return same ? 'M' + px + ' ' + p.y + 'C' + (px + d) + ' ' + p.y + ' ' + (qx + d) + ' ' + q.y + ' ' + qx + ' ' + q.y : 'M' + px + ' ' + p.y + 'C' + W2 / 2 + ' ' + p.y + ' ' + W2 / 2 + ' ' + q.y + ' ' + qx + ' ' + q.y; };
       const bad = new Set(L.filter(l => !l.ok).flatMap(l => [l.a, l.b])), cut = t => t.length > 38 ? t.slice(0, 36).trimEnd() + '…' : t, no = L.filter(l => !l.ok), ok = L.filter(l => l.ok);
       const rows = (g, c, m) => g.map(l => '<li class="' + c + '"><span aria-hidden="true">' + m + '</span>' + esc(l.text) + '</li>').join('');
-      return '<p>' + ok.length + ' accord' + (ok.length > 1 ? 's' : '') + ', ' + no.length + ' conflit' + (no.length > 1 ? 's' : '') + ' entre les preuves.</p><div class="lkw"><svg class="lk" viewBox="0 0 ' + W2 + ' ' + H2 + '" role="img" aria-label="' + ok.length + ' accords et ' + no.length + ' conflits">' + ok.concat(no).map(l => '<path d="' + path(l) + '" class="' + (l.ok ? 'ok' : 'no') + '"><title>' + esc(l.text) + '</title></path>').join('') + ids.map(id => { const c = card(id), p = pos[id]; return '<g class="nd' + (bad.has(id) ? ' bad' : '') + '" data-tr="' + esc(id) + '" tabindex="0" role="button"><rect x="' + p.x + '" y="' + (p.y - 18) + '" width="300" height="36" rx="10"/><text x="' + (p.x + 14) + '" y="' + (p.y + 5) + '">' + esc(cut(c ? c.text : id)) + '</text></g>'; }).join('') + '</svg></div><ul class="lkl">' + rows(no, 'no', '✕') + rows(ok, 'ok', '✓') + '</ul>';
+      return '<p>' + ok.length + ' accord' + (ok.length > 1 ? 's' : '') + ', ' + no.length + ' conflit' + (no.length > 1 ? 's' : '') + ' entre les preuves.</p><p class="lklegend"><span class="ok">Vert : informations concordantes</span> <span class="no">Rouge : informations contradictoires</span></p><div class="lkw"><svg class="lk" viewBox="0 0 ' + W2 + ' ' + H2 + '" role="img" aria-label="' + ok.length + ' accords et ' + no.length + ' conflits">' + ok.concat(no).map(l => '<path d="' + path(l) + '" class="' + (l.ok ? 'ok' : 'no') + '"><title>' + esc(l.text) + '</title></path>').join('') + ids.map(id => { const c = card(id), p = pos[id]; return '<g class="nd' + (bad.has(id) ? ' bad' : '') + '" data-tr="' + esc(id) + '" tabindex="0" role="button"><rect x="' + p.x + '" y="' + (p.y - 18) + '" width="300" height="36" rx="10"/><text x="' + (p.x + 14) + '" y="' + (p.y + 5) + '">' + esc(cut(c ? c.text : id)) + '</text></g>'; }).join('') + '</svg></div><ul class="lkl">' + rows(no, 'no', '✕') + rows(ok, 'ok', '✓') + '</ul>';
     },
     q() {
       const q = T.quality, n = (b, t) => '<div><b>' + b + '</b><span>' + t + '</span></div>';
@@ -94,7 +97,7 @@
   };
   function draw() {
     el('trtabs').innerHTML = Object.entries(TABS3).map(([k, v]) => '<button type="button" role="tab" data-trtab="' + k + '" aria-selected="' + (k === pane) + '" aria-pressed="' + (k === pane) + '">' + v + '</button>').join('');
-    el('trout').innerHTML = T ? PANES3[pane]() : '<div class="notice">Démarrez le backend pour voir la traçabilité : ouvrez http://127.0.0.1:8000.</div>';
+    el('trout').innerHTML = T ? PANES3[pane]() : '<div class="notice">Les détails de l’analyse sont momentanément indisponibles. Veuillez réessayer.</div>';
     mark();
   }
   function mark() {                            // signale sur le tableau les preuves insuffisantes
@@ -116,6 +119,8 @@
   const render0 = render; render = function (i) { render0(i); load(i); };
   const board0 = drawBoard; drawBoard = function () { board0(); mark(); };
   document.addEventListener('click', async e => {
+    const q = e.target.closest('[data-trq]');
+    if (q) { const v = q.dataset.trq; F.status = v && v !== 'used' ? v : ''; F.used = v === 'used' ? 'true' : ''; draw(); const b = document.querySelector('[data-trq="' + v + '"]'); if (b) b.focus(); return; }
     const t = e.target.closest('#board [data-k],[data-tr],[data-trtab],[data-trlab],#trdx');
     if (e.target === el('trdlg') || (t && t.id === 'trdx')) return el('trdlg').close();
     if (!t) return;

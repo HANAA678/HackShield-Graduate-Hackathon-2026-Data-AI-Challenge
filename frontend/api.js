@@ -131,6 +131,7 @@
   // Dépôt en direct : chaque étape s'affiche dès que le serveur l'annonce (flux SSE sur POST /claims/live).
   // Si le flux ne marche pas (ancien serveur, proxy), on revient au dépôt classique.
   const STEP_ORDER = ['lecture', 'pieces', 'contrat', 'controle', 'decision'];
+  const STEP_LABEL = { lecture: 'Vérification du dossier', pieces: 'Analyse des pièces justificatives', contrat: 'Vérification du contrat et des risques', controle: 'Contrôle de la cohérence', decision: 'Élaboration de la décision' };
   const wait = ms => new Promise(r => setTimeout(r, ms));
   async function live(fd, out) {
     let r;
@@ -144,8 +145,10 @@
     const show = async ev => {
       if (ev.type === 'step') {
         const li = row[ev.step]; li.dataset.state = ev.state;
-        li.querySelector('b').textContent = ev.label;
-        if (ev.detail) li.querySelector('span').textContent = ev.detail;
+        li.querySelector('b').textContent = STEP_LABEL[ev.step] || ev.label;
+        // Le client ne voit pas l'indice de risque interne : seulement que le contrat a été vérifié.
+        const detail = ev.step === 'contrat' && ev.state === 'done' ? 'Contrat vérifié' : ev.detail;
+        if (detail) li.querySelector('span').textContent = detail;
         else if (ev.state === 'running') li.querySelector('span').textContent = 'en cours…';
         await wait(ev.state === 'done' ? 260 : 120);     // rythme de lecture : le calcul, lui, est déjà fini
       } else if (ev.type === 'agent') {
@@ -156,7 +159,7 @@
     };
     const reader = r.body.getReader(), dec = new TextDecoder();
     let buf = '', end = null;
-    STEP_ORDER.forEach(k => row[k].querySelector('b').textContent = { lecture: 'Lecture du dossier', pieces: 'Analyse des pièces', contrat: 'Contrat et signaux de fraude', controle: 'Recherche de contradictions', decision: 'Décision et contrôle des citations' }[k]);
+    STEP_ORDER.forEach(k => row[k].querySelector('b').textContent = STEP_LABEL[k]);
     while (!end) {
       const { value, done } = await reader.read();
       if (done) break;
@@ -169,7 +172,7 @@
         if (ev.type === 'done' || ev.type === 'error') end = ev; else await show(ev);
       }
     }
-    STEP_ORDER.forEach(k => { if (row[k].dataset.state !== 'done') { row[k].dataset.state = 'skipped'; row[k].querySelector('span').textContent = 'non nécessaire : un humain vérifiera'; } });
+    STEP_ORDER.forEach(k => { if (row[k].dataset.state !== 'done') { row[k].dataset.state = 'skipped'; row[k].querySelector('span').textContent = 'étape non réalisée : un gestionnaire examinera le dossier'; } });
     if (!end || end.type === 'error') throw Error(end ? end.detail : 'Flux interrompu');
     return end.claim_id;
   }
@@ -297,7 +300,7 @@
   try { (await call('/rejected')).forEach(r => rejectedLog.push({ timestamp: r.at, claim_id: r.claim_id, status: r.state, origin: 'backend', missing_evidence_ids: [r.detail] })); renderRejected(); } catch (err) { console.warn(err); }
   try { displayResults(await call('/metrics'), 'mesures du backend'); document.querySelectorAll('#metriccards small').forEach(s => { s.textContent = s.textContent.replace(' · à mesurer', ''); }); } catch { /* lancer evaluation.run_eval */ }
 
-  document.querySelector('.tag').textContent = 'API connectée';
+  document.querySelector('.tag').textContent = 'Service disponible';
   refresh();
   if (ME.role) {
     const v = location.hash.slice(1);
