@@ -4,6 +4,12 @@
 
 **▶️ [Regarder la démo de VeriClaim](https\://drive.google.com/file/d/1LArQjHEf4GA8oJ4sZsGFH1k1Uw5zsXCY/view?usp=sharing)**
 
+## 👥 Équipe DUOMIND
+
+| Membre | E-mail | GitHub |
+|---|---|---|
+| Hanaa KACHOUB | hanaa.kachoub@gmail.com | [@HANAA678](https://github.com/HANAA678) |
+| Afrae HASSOUAN | afraex2002@gmail.com | [@afr9eta](https://github.com/afr9eta) |
 ---
 Prototype du HackShield Graduate Hackathon 2026. Il lit un dossier de sinistre automobile (formulaire, photos, devis), en tire des preuves, cherche les contradictions et propose une décision qui cite ses preuves. Au moindre doute, un humain décide.
 
