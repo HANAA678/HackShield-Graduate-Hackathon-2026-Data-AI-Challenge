@@ -1,8 +1,18 @@
-# VeriClaim : chaque décision porte sa preuve
 
-## **🎬 Vidéo de démonstration**
 
-**▶️ [Regarder la démo de VeriClaim](https://drive.google.com/file/d/1LArQjHEf4GA8oJ4sZsGFH1k1Uw5zsXCY/view?usp=sharing)**
+# VeriClaim
+
+### Chaque décision porte sa preuve.
+
+**HackShield Graduate Hackathon 2026 · Team DUOMIND**
+
+`Python 3.13` · `FastAPI` · `YOLO11n` · `Whisper` · `EvidenceStore`
+
+[**▶ Regarder la vidéo de démonstration**](https://drive.google.com/file/d/1LArQjHEf4GA8oJ4sZsGFH1k1Uw5zsXCY/view?usp=sharing)
+
+[Installation](#installer-et-lancer) · [Vérification](#vérifier-en-cinq-minutes) · [Résultats](#résultats) · [Architecture](#architecture) · [Modèles IA](#activer-les-photos-laudio-et-les-pdf-scannés-facultatif)
+
+</div>
 
 ---
 Prototype du HackShield Graduate Hackathon 2026. Il lit un dossier de sinistre automobile (formulaire, photos, devis), en tire des preuves, cherche les contradictions et propose une décision qui cite ses preuves. Au moindre doute, un humain décide.
@@ -68,83 +78,95 @@ Les règles sont figées (`evaluation/frozen.json`) avant l'écriture du jeu de 
 
 Dans la démonstration, `client1` possède les contrats 001 et 002, `client2` les 003 et 004.
 
-## **🏗️ Architecture**
+## Architecture
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Arial, sans-serif","fontSize":"13px","lineColor":"#71839F","primaryTextColor":"#172554","clusterBkg":"#F5F8FF","clusterBorder":"#BAC8E2"},"flowchart":{"curve":"basis","nodeSpacing":24,"rankSpacing":34,"padding":12}}}%%
 flowchart TB
-    subgraph L1["① Entrée — Espace client et gestionnaire"]
-        U1["👤 Assuré<br/>Formulaire · Photos · Devis · Audio"]
-        U2["🧑‍💼 Gestionnaire<br/>Revue humaine"]
-        API["FastAPI · Sessions par rôle<br/>Flux temps réel SSE"]
+    subgraph ACCESS["01  ·  INTERFACE & ACCÈS"]
+        direction LR
+        U(["ASSURÉ<br/>Déclarer et suivre"])
+        API["FastAPI<br/>Sessions par rôle · HTTP / SSE"]
+        V["Validation et classification<br/>Champs · fichiers · contrat"]
+        U --> API --> V
     end
 
-    subgraph L2["② Contrôle d'entrée"]
-        V["Validation du dossier<br/>Champs · Types de fichiers · Contrat du client<br/>Rejet : invalid_input"]
+    subgraph EXTRACTION["02  ·  EXTRACTION MULTIMODALE"]
+        direction TB
+        O{{"Orchestrateur Python"}}
+        F["FORMULAIRE<br/>Lecture des champs"]
+        I["PHOTO<br/>YOLO11n · 0,55 / 0,70"]
+        P["DEVIS / PDF<br/>RapidOCR · score ≥ 0,75"]
+        A["AUDIO<br/>faster-whisper small"]
+        O --> F & I & P & A
+        REG[("EvidenceRegistry<br/>Admission · sources · identifiants")]
+        F & I & P & A --> REG
     end
 
-    subgraph L3["③ Extraction multimodale"]
-        X1["📝 Formulaire<br/>Lecture des champs"]
-        X2["📷 Photos<br/>YOLO11n · seuil 0,55 / 0,70"]
-        X3["📄 Devis et PDF<br/>RapidOCR · score ≥ 0,75"]
-        X4["🎙️ Audio<br/>faster-whisper small"]
+    subgraph ANALYSIS["03  ·  ANALYSE & PREUVES"]
+        direction TB
+        CT["CONTRAT<br/>BM25 + MiniLM<br/>Clauses applicables"]
+        FR["FRAUDE<br/>Règles · seuil 0,60<br/>Indice, pas accusation"]
+        REG --> CT & FR
+        RE["Admission des preuves contractuelles"]
+        CT --> RE
+        AUD["Audit de cohérence<br/>Accords · contradictions · erreurs"]
+        REG --> AUD
+        RE & FR --> AUD
+        STORE[("EVIDENCESTORE SCELLÉ<br/>Preuves structurées · score · cohérence")]
+        AUD --> STORE
     end
 
-    subgraph L4["④ Registre des preuves"]
-        ES[("EvidenceStore<br/>1 preuve = 1 numéro + sa source<br/>Registre scellé")]
+    subgraph DECISION["04  ·  DÉCISION EXPLICABLE"]
+        direction TB
+        D["Arbitre aveugle<br/>Aucun accès aux documents bruts"]
+        Q{"Contrôle à trois niveaux<br/>Structure · références · justification"}
+        D --> Q
+        Q -. "Nouvel essai si rejet<br/>2 essais au plus" .-> D
     end
 
-    subgraph L5["⑤ Analyse"]
-        A1["📑 Contrat<br/>BM25 + MiniLM<br/>Clauses citées"]
-        A2["⚠️ Risques<br/>Indice heuristique · seuil 0,60<br/>Jamais une accusation"]
-        A3["🔗 Cohérence<br/>Contradictions entre pièces"]
+    subgraph ROUTES["05  ·  ORIENTATION DU DOSSIER"]
+        direction TB
+        R1(["AUTOMATIQUE<br/>Couvert ou non couvert"])
+        R2(["REVUE HUMAINE<br/>Doute · pièce manquante · erreur"])
+        R3(["REVUE FRAUDE<br/>Vérification approfondie"])
+        G["GESTIONNAIRE<br/>Examen des preuves et décision"]
+        R2 & R3 --> G
+        OUT["SORTIES<br/>Projet de lettre · suivi · traçabilité"]
+        R1 & G --> OUT
     end
 
-    subgraph L6["⑥ Décision"]
-        D["⚖️ Moteur de décision aveugle<br/>Ne voit que les preuves"]
-        C{"Contrôle à 3 niveaux<br/>Structure · Existence · Justification"}
-    end
+    V --> O
+    STORE --> D
+    Q -->|"Validé : selon la route"| R1 & R2 & R3
+    Q -->|"Rejet persistant"| R2
 
-    subgraph L7["⑦ Orientation"]
-        R1["✅ Traitement automatique"]
-        R2["👁️ Examen par un gestionnaire"]
-        R3["🔍 Vérification approfondie"]
-    end
-
-    OUT["✉️ Lettre au client · Suivi du dossier · Traçabilité"]
-
-    U1 --> API --> V
-    V --> X1 & X2 & X3 & X4
-    X1 & X2 & X3 & X4 --> ES
-    ES --> A1 & A2 & A3
-    A1 & A2 & A3 --> D --> C
-    C -- "rejet : 2e essai" --> D
-    C -- "valide" --> R1 & R2 & R3
-    R2 & R3 --> U2
-    R1 & U2 --> OUT
-
-    classDef entry fill:#00008F,stroke:#000066,color:#FFFFFF,stroke-width:2px
-    classDef ctrl fill:#DCE8FF,stroke:#5576BF,color:#172554,stroke-width:1.5px
-    classDef extract fill:#DDF2F4,stroke:#42949D,color:#164E63,stroke-width:1.5px
+    classDef primary fill:#00008F,stroke:#000066,color:#FFFFFF,stroke-width:2px
+    classDef input fill:#E8EEFF,stroke:#5576BF,color:#172554,stroke-width:1.4px
+    classDef media fill:#DDF2F4,stroke:#42949D,color:#164E63,stroke-width:1.4px
     classDef store fill:#172554,stroke:#00008F,color:#FFFFFF,stroke-width:2px
-    classDef analyse fill:#E8E5FA,stroke:#8174C4,color:#37306B,stroke-width:1.5px
-    classDef decide fill:#E5EBFA,stroke:#00008F,color:#00008F,stroke-width:2px
+    classDef analysis fill:#E8E5FA,stroke:#8174C4,color:#37306B,stroke-width:1.4px
+    classDef check fill:#E5EBFA,stroke:#00008F,color:#00008F,stroke-width:2px
     classDef success fill:#E4F3E9,stroke:#36865C,color:#175536,stroke-width:1.5px
     classDef review fill:#FFF0D5,stroke:#D4A044,color:#805B10,stroke-width:1.5px
     classDef risk fill:#FCE4E7,stroke:#C8102E,color:#991B32,stroke-width:1.5px
-    classDef output fill:#00008F,stroke:#000066,color:#FFFFFF,stroke-width:2px
 
-    class U1,U2,API entry
-    class V ctrl
-    class X1,X2,X3,X4 extract
-    class ES store
-    class A1,A2,A3 analyse
-    class D,C decide
+    class U,V,G input
+    class API,O,D,OUT primary
+    class F,I,P,A media
+    class REG,STORE store
+    class CT,FR,RE,AUD analysis
+    class Q check
     class R1 success
     class R2 review
     class R3 risk
-    class OUT output
 
-    linkStyle default stroke:#8291AC,stroke-width:1.5px
+    style ACCESS fill:#F0F4FF,stroke:#A7B9DD,color:#172554,stroke-width:1px
+    style EXTRACTION fill:#F0FAFA,stroke:#A6CDD1,color:#164E63,stroke-width:1px
+    style ANALYSIS fill:#F7F5FF,stroke:#C7BDEA,color:#37306B,stroke-width:1px
+    style DECISION fill:#F0F4FF,stroke:#A7B9DD,color:#172554,stroke-width:1px
+    style ROUTES fill:#F8FAFC,stroke:#B6C4D8,color:#172554,stroke-width:1px
+    linkStyle default stroke:#71839F,stroke-width:1.5px
 ```
 
 > **Principes** : chaque information est une preuve numérotée et traçable · la décision ne s'appuie que sur ces preuves · toute décision est contrôlée avant d'être acceptée · au moindre doute, un humain décide.
@@ -194,3 +216,4 @@ Sans ces dépendances, l'application fonctionne : une vraie photo ou un message 
 | FLEURS, français (Google) | Mesure de la voix, sons non inclus | CC BY 4.0 |
 | RapidOCR | PDF scannés, facultatif | Apache 2.0 |
 | Ultralytics YOLO | Vision, facultatif | AGPL-3.0 |
+
