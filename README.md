@@ -67,7 +67,36 @@ Une erreur est grave : notre règle lisait « dent » dans « accident ». Elle 
 Les règles sont figées (`evaluation/frozen.json`) avant l'écriture du jeu de test, et une seule a été corrigée depuis la mesure (plus un renvoi humain pour les messages vocaux mal entendus). Les onze tests précédents, dont les erreurs ont servi au réglage, sont publiés dans `results/history`, même les moins bons.
 
 Dans la démonstration, `client1` possède les contrats 001 et 002, `client2` les 003 et 004.
+## **🏗️ Architecture**
 
+```mermaid
+flowchart TD
+    A["Espace client : formulaire, photos, devis, audio"] --> B["Vérification du dossier : champs, types de fichiers, contrat du client"]
+    B --> C1["Formulaire"]
+    B --> C2["Photos : YOLO11n"]
+    B --> C3["Devis et PDF : RapidOCR"]
+    B --> C4["Audio : Whisper"]
+    C1 --> D["Registre des preuves : chaque preuve a un numéro et une source"]
+    C2 --> D
+    C3 --> D
+    C4 --> D
+    D --> E1["Contrat : recherche des clauses"]
+    D --> E2["Risques : signaux de fraude"]
+    D --> E3["Cohérence : contradictions entre pièces"]
+    E1 --> F["Moteur de décision : ne voit que les preuves"]
+    E2 --> F
+    E3 --> F
+    F --> G["Contrôle à 3 niveaux : structure, existence des preuves, justification"]
+    G -- "rejet" --> F
+    G --> H1["Traitement automatique"]
+    G --> H2["Examen par un gestionnaire"]
+    G --> H3["Vérification approfondie"]
+    H1 --> I["Lettre au client et suivi en temps réel"]
+    H2 --> I
+    H3 --> I
+```
+
+Le détail complet est dans [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 ## Comment ça marche
 
 Voir [l'architecture](docs/ARCHITECTURE.md), [la matrice de conformité](docs/CONFORMITE.md) et [les corrections](docs/AUDIT.md).
