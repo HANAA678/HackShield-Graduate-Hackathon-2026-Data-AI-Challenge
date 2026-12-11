@@ -1,5 +1,10 @@
 # VeriClaim : chaque décision porte sa preuve
 
+## **🎬 Vidéo de démonstration**
+
+**▶️ [Regarder la démo de VeriClaim](https://drive.google.com/file/d/1LArQjHEf4GA8oJ4sZsGFH1k1Uw5zsXCY/view?usp=sharing)**
+
+---
 Prototype du HackShield Graduate Hackathon 2026. Il lit un dossier de sinistre automobile (formulaire, photos, devis), en tire des preuves, cherche les contradictions et propose une décision qui cite ses preuves. Au moindre doute, un humain décide.
 
 ## Installer et lancer
