@@ -1,4 +1,5 @@
 """API VeriClaim. Lancement : python -m uvicorn backend.main:app --reload"""
+import asyncio
 import json
 import re
 import threading
@@ -8,7 +9,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Annotated, Literal
 from fastapi import FastAPI, File, Form, HTTPException, Request, Response, UploadFile
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from . import (assistant, auth, board, citations, counterfactual, db, evidence, evidence_lab, ingest, ocr, prints, quality, recovery,
@@ -217,6 +218,22 @@ def reused(claim_id, paths):
 
 # ---------- Espace client ----------
 
+async def prepare(request, policy_id, incident_date, incident_type, amount_eur, description, domain, files):
+    """Contrôles communs aux deux façons de déposer un dossier."""
+    valid_date(incident_date)
+    if incident_date > (date.today() + timedelta(days=1)).isoformat():
+        raise HTTPException(422, "La date du sinistre est dans le futur")
+    claim_id = "CLM-" + uuid.uuid4().hex[:8].upper()
+    if is_client(request) and not auth.policy_allowed(request.state.user["name"], policy_id):
+        raise HTTPException(403, "Ce contrat appartient à un autre client.")
+    paths = await store_files(claim_id, files)
+    return {"claim_id": claim_id, "domain": domain, "policy_id": policy_id,
+            "incident_date": incident_date, "incident_type": incident_type,
+            "description": description, "amount_eur": amount_eur, "files": paths,
+            "reused": reused(claim_id, paths),
+            "owner": request.state.user["name"] if request.state.user else None}
+
+
 @app.post("/claims", status_code=201)
 async def create_claim(
         request: Request,
@@ -226,21 +243,47 @@ async def create_claim(
         description: Annotated[str, Form(max_length=5000)] = "",
         domain: Annotated[Literal["auto", "home", "liability", "health"], Form()] = "auto",
         files: Files = []):
-    valid_date(incident_date)
-    if incident_date > (date.today() + timedelta(days=1)).isoformat():
-        raise HTTPException(422, "La date du sinistre est dans le futur")
-    claim_id = "CLM-" + uuid.uuid4().hex[:8].upper()
-    if is_client(request) and not auth.policy_allowed(request.state.user["name"], policy_id):
-        raise HTTPException(403, "Ce contrat appartient à un autre client.")
-    paths = await store_files(claim_id, files)
-    claim = {"claim_id": claim_id, "domain": domain, "policy_id": policy_id,
-             "incident_date": incident_date, "incident_type": incident_type,
-             "description": description, "amount_eur": amount_eur, "files": paths,
-             "reused": reused(claim_id, paths),
-             "owner": request.state.user["name"] if request.state.user else None}
+    claim = await prepare(request, policy_id, incident_date, incident_type, amount_eur, description, domain, files)
     case = await process(claim, ingest.policies().get(policy_id))
     keep(case)
-    return {"claim_id": claim_id}
+    return {"claim_id": claim["claim_id"]}
+
+
+@app.post("/claims/live")
+async def create_claim_live(
+        request: Request,
+        policy_id: Annotated[str, Form(max_length=60)], incident_date: Annotated[str, Form()],
+        incident_type: Annotated[Literal["collision", "mechanical_failure", "other"], Form()],
+        amount_eur: Annotated[float, Form(ge=0, le=1_000_000)],
+        description: Annotated[str, Form(max_length=5000)] = "",
+        domain: Annotated[Literal["auto", "home", "liability", "health"], Form()] = "auto",
+        files: Files = []):
+    """Même dépôt que POST /claims, mais chaque étape est envoyée à l'écran dès qu'elle avance (flux SSE)."""
+    claim = await prepare(request, policy_id, incident_date, incident_type, amount_eur, description, domain, files)
+    queue = asyncio.Queue()
+
+    async def work():
+        try:
+            case = await process(claim, ingest.policies().get(policy_id), notify=queue.put_nowait)
+            keep(case)
+            d = case.decision
+            queue.put_nowait({"type": "done", "claim_id": claim["claim_id"], "decision": d.decision, "route": d.route})
+        except Exception as e:                      # le dossier n'est pas perdu en silence
+            queue.put_nowait({"type": "error", "claim_id": claim["claim_id"], "detail": str(e)[:200]})
+
+    task = asyncio.create_task(work())
+
+    async def stream():
+        yield f"data: {json.dumps({'type': 'start', 'claim_id': claim['claim_id']})}\n\n"
+        while True:
+            event = await queue.get()
+            yield f"data: {json.dumps(event, ensure_ascii=False)}\n\n"
+            if event["type"] in ("done", "error"):
+                break
+        await task
+
+    return StreamingResponse(stream(), status_code=201, media_type="text/event-stream",
+                             headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
 
 
 @app.post("/claims/{claim_id}/documents")

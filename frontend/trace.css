@@ -18,3 +18,16 @@
 .cfrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;padding:14px 18px;margin-top:8px;border:1px solid var(--line);border-radius:14px}.cfbox i{font-style:normal;color:var(--mut);margin:0 8px}.cfres{font-weight:700;white-space:nowrap}.cfmsg{white-space:pre-line;max-width:70ch}@media(max-width:560px){.cfrow{grid-template-columns:1fr;gap:6px}}
 .asklist{margin:0 0 14px;padding-left:18px}.asklist li{margin-top:6px}
 .lkw{overflow-x:auto}.lk{width:100%;min-width:640px;height:auto;display:block;margin:10px 0}.lk path{fill:none;stroke-width:2.5}.lk path.ok{stroke:#0c8a58}.lk path.no{stroke:var(--red);stroke-width:4}.lk .nd{cursor:pointer}.lk .nd rect{fill:var(--bg);stroke:var(--line);stroke-width:1.5}.lk .nd.bad rect{stroke:var(--red);stroke-width:2}.lk .nd:is(:hover,:focus-visible) rect{fill:var(--tint)}.lk .nd:focus{outline:none}.lk .nd:focus-visible rect{stroke:var(--blue2);stroke-width:3}.lk text{fill:var(--ink);font:500 14px Inter,system-ui,sans-serif}.lkl{list-style:none;margin:14px 0 0;padding:0;columns:2;column-gap:32px}.lkl li{padding:4px 0;break-inside:avoid}.lkl span{display:inline-block;width:22px;font-weight:800}.lkl .ok span{color:#0c8a58}.lkl .no{font-weight:600}.lkl .no span{color:var(--red)}@media(max-width:700px){.lkl{columns:1}}
+
+/* Dépôt en direct */
+.livesteps { list-style:none; margin:14px 0 0; padding:0; display:grid; gap:8px; }
+.livesteps li { display:grid; grid-template-columns:22px 1fr; column-gap:10px; align-items:baseline; }
+.livesteps li::before { content:""; width:12px; height:12px; border-radius:50%; border:2px solid #9aa0c3; margin-top:3px; }
+.livesteps li[data-state=running]::before { border-color:#00008f; border-top-color:transparent; animation:livespin .8s linear infinite; }
+.livesteps li[data-state=done]::before { background:#1f8a4c; border-color:#1f8a4c; }
+.livesteps li[data-state=skipped]::before { border-style:dashed; }
+.livesteps li[data-state=pending] { opacity:.55; }
+.livesteps b { font-weight:600; }
+.livesteps span { grid-column:2; font-size:.92em; opacity:.85; }
+@keyframes livespin { to { transform:rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .livesteps li[data-state=running]::before { animation:none; border-style:dotted; } }

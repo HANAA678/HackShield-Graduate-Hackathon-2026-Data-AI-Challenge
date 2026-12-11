@@ -128,6 +128,52 @@
   }
 
   // ----- 4. Espace client -----
+  // Dépôt en direct : chaque étape s'affiche dès que le serveur l'annonce (flux SSE sur POST /claims/live).
+  // Si le flux ne marche pas (ancien serveur, proxy), on revient au dépôt classique.
+  const STEP_ORDER = ['lecture', 'pieces', 'contrat', 'controle', 'decision'];
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  async function live(fd, out) {
+    let r;
+    try { r = await fetch('/claims/live', { method: 'POST', body: fd }); } catch { r = null; }
+    if (!r || r.status === 404 || r.status === 405 || !r.body) return (await call('/claims', { method: 'POST', body: fd })).claim_id;
+    if (!r.ok) throw Error((await r.json().catch(() => ({}))).detail || 'Erreur ' + r.status);
+    const box = document.createElement('ol'); box.className = 'livesteps'; box.setAttribute('aria-live', 'polite');
+    out.hidden = false; out.querySelectorAll('.livesteps').forEach(x => x.remove()); out.appendChild(box);
+    const row = {}, agents = {};
+    STEP_ORDER.forEach(k => { const li = document.createElement('li'); li.dataset.state = 'pending'; li.innerHTML = '<b></b><span></span>'; box.appendChild(li); row[k] = li; });
+    const show = async ev => {
+      if (ev.type === 'step') {
+        const li = row[ev.step]; li.dataset.state = ev.state;
+        li.querySelector('b').textContent = ev.label;
+        if (ev.detail) li.querySelector('span').textContent = ev.detail;
+        else if (ev.state === 'running') li.querySelector('span').textContent = 'en cours…';
+        await wait(ev.state === 'done' ? 260 : 120);     // rythme de lecture : le calcul, lui, est déjà fini
+      } else if (ev.type === 'agent') {
+        agents[ev.agent] = ev.label + (ev.status === 'ok' ? ' ✓' : ev.status === 'skipped' ? ' : absent' : ' : à vérifier');
+        row.pieces.querySelector('span').textContent = Object.values(agents).join(' · ');
+        await wait(90);
+      }
+    };
+    const reader = r.body.getReader(), dec = new TextDecoder();
+    let buf = '', end = null;
+    STEP_ORDER.forEach(k => row[k].querySelector('b').textContent = { lecture: 'Lecture du dossier', pieces: 'Analyse des pièces', contrat: 'Contrat et signaux de fraude', controle: 'Recherche de contradictions', decision: 'Décision et contrôle des citations' }[k]);
+    while (!end) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      let k;
+      while ((k = buf.indexOf('\n\n')) >= 0) {
+        const line = buf.slice(0, k); buf = buf.slice(k + 2);
+        if (!line.startsWith('data: ')) continue;
+        const ev = JSON.parse(line.slice(6));
+        if (ev.type === 'done' || ev.type === 'error') end = ev; else await show(ev);
+      }
+    }
+    STEP_ORDER.forEach(k => { if (row[k].dataset.state !== 'done') { row[k].dataset.state = 'skipped'; row[k].querySelector('span').textContent = 'non nécessaire : un humain vérifiera'; } });
+    if (!end || end.type === 'error') throw Error(end ? end.detail : 'Flux interrompu');
+    return end.claim_id;
+  }
+
   el('claimform').addEventListener('submit', async () => {
     if (!localCase) return;                      // refusé par les contrôles de la page
     const v = id => el(id).value.trim(), out = el('uploadresult'), fd = new FormData();
@@ -137,7 +183,7 @@
     for (const id of ['estimate', 'photos', 'audio', 'formfile']) for (const f of el(id).files) fd.append('files', f);
     const first = out.querySelector('p');
     try {
-      const { claim_id } = await call('/claims', { method: 'POST', body: fd });
+      const claim_id = await live(fd, out);
       const i = add(await call('/claims/' + claim_id));
       first.textContent = 'Votre dossier est enregistré. Numéro : ' + claim_id + '.';
       trackIndex = i;

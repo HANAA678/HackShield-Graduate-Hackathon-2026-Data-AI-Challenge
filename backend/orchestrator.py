@@ -32,13 +32,38 @@ async def call(name, fn, *args, runs, default, retries=2, pause=0.1):
     return result
 
 
-async def process(claim, policy, agents=None, origin="dossier"):
+# Étapes montrées en direct à l'écran (POST /claims/live). Le calcul est le même avec ou sans écran.
+STEPS = {"lecture": "Lecture du dossier", "pieces": "Analyse des pièces", "contrat": "Contrat et signaux de fraude",
+         "controle": "Recherche de contradictions", "decision": "Décision et contrôle des citations"}
+AGENT_FR = {"form": "Formulaire", "image": "Photos", "pdf": "Devis", "audio": "Message vocal"}
+
+
+async def process(claim, policy, agents=None, origin="dossier", notify=None):
     # `agents` permet aux tests de remplacer un agent par un agent défaillant.
+    # `notify` reçoit un petit événement à chaque étape ; il ne change jamais le résultat.
+    def tell(**event):
+        if notify:
+            try:
+                notify(event)
+            except Exception:
+                pass                    # un écran fermé n'arrête pas le dossier
+
+    def step(key, state, detail=""):
+        tell(type="step", step=key, label=STEPS[key], state=state, detail=detail)
+
+    async def agent(name, *args, default):
+        result = await call(name, a[name], *args, runs=runs, default=default)
+        run = next(r for r in reversed(runs) if r.agent == name)
+        found = len(result) if isinstance(result, list) else None
+        tell(type="agent", agent=name, label=AGENT_FR.get(name, name), status=run.status, ms=run.ms, found=found)
+        return result
+
     a = {"form": form.run, "image": image.run, "pdf": pdf.run, "audio": audio.run,
          "contract": contract.run, "fraud": fraud.run, "audit": audit.run,
          "arbiter": arbiter.run, "writer": writer.run, **(agents or {})}
     start, runs, run_id = time.perf_counter(), [], uuid.uuid4().hex[:12]
     registry = EvidenceRegistry(claim["claim_id"], run_id)
+    step("lecture", "running")
 
     # 1. Validation et classification
     try:
@@ -48,6 +73,7 @@ async def process(claim, policy, agents=None, origin="dossier"):
     runs.append(AgentRun(agent="validation", status="invalid_input" if errors else "ok",
                          detail=" ".join(errors)))
     domain = await call("classifier", ingest.classify, claim, runs=runs, default="unknown")
+    step("lecture", "done", "Dossier incomplet ou invalide : un humain vérifiera" if errors else "Dossier valide")
 
     def admit(outputs):
         """Fait passer les preuves par le registre, puis contrôle le schéma officiel."""
@@ -64,26 +90,33 @@ async def process(claim, policy, agents=None, origin="dossier"):
     fraud_result = Fraud()
     if domain == "auto":
         # 2. Spécialistes en parallèle
+        step("pieces", "running")
         names = ("form", "image", "pdf", "audio")
-        parts = await asyncio.gather(*[
-            call(n, a[n], claim, runs=runs, default=[]) for n in names])
+        parts = await asyncio.gather(*[agent(n, claim, default=[]) for n in names])
         # 3. EvidenceStore : contrôle à l'entrée
         admit(zip(names, parts))
+        step("pieces", "done", f"{len(registry.store().evidences)} preuves enregistrées")
         # 4. Contrat et fraude en parallèle
+        step("contrat", "running")
         ev, fraud_result = await asyncio.gather(
             call("contract", a["contract"], claim, policy, runs=runs, default=[]),
             call("fraud", a["fraud"], registry.store(), runs=runs, default=Fraud()))
         admit([("contract", ev)])
+        step("contrat", "done", f"{len(ev)} clauses retenues, risque de fraude {round(100 * fraud_result.score)} %")
     else:
         errors.append(f"needs_human_review : domaine « {domain} » hors du périmètre auto")
 
     # 5. Audit : toute panne d'un agent devient une anomalie (un message vocal non lu aussi)
+    step("controle", "running")
     skip = {"validation", "registry"}
     errors += [f"{r.status} : {r.agent} {r.detail}" for r in runs
                if r.status not in ("ok", "skipped") and r.agent not in skip]
     consistency = await call(
         "audit", a["audit"], registry.store(fraud_result), errors, runs=runs,
         default=Consistency(status="ambiguous", issues=["Audit indisponible"]))
+    n = len(consistency.issues)
+    step("controle", "done", f"{n} point{'s' if n > 1 else ''} à vérifier" if n else "Aucune contradiction")
+    step("decision", "running")
 
     # 6. Scellement, puis arbitre aveugle et contrôle à trois niveaux
     t, attempts, tries = time.perf_counter(), [], 1
@@ -107,6 +140,8 @@ async def process(claim, policy, agents=None, origin="dossier"):
     runs.append(AgentRun(agent="arbiter", status=status, attempts=tries,
                          ms=round((time.perf_counter() - t) * 1000, 2)))
 
+    step("decision", "done", f"{len(decision.citations)} citations vérifiées" if status == "ok"
+         else "Décision refusée par le contrôle : un humain décide")
     # 7. Lettre
     letter = await call("writer", a["writer"], decision, runs=runs, default="")
     seen = [r.status for r in runs] + [e.split(" : ")[0] for e in errors]

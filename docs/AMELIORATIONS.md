@@ -32,3 +32,4 @@
 | Devis annulé, avoir, autre devise, montant négatif, date trop tardive | Fait : revue humaine |
 | Légende de dessin avec un mot inconnu | Fait : revue humaine |
 | Récit de vol, d'alcool ou d'acte volontaire | Fait : revue humaine |
+| Dépôt en direct : chaque étape de l’analyse s’affiche dès qu’elle avance (flux SSE, `POST /claims/live`) | Fait. Même décision qu’avant, test `tests/test_live.py` |
