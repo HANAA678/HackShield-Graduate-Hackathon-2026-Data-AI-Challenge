@@ -70,31 +70,74 @@ Dans la démonstration, `client1` possède les contrats 001 et 002, `client2` le
 ## **🏗️ Architecture**
 
 ```mermaid
-flowchart TD
-    A["Espace client : formulaire, photos, devis, audio"] --> B["Vérification du dossier : champs, types de fichiers, contrat du client"]
-    B --> C1["Formulaire"]
-    B --> C2["Photos : YOLO11n"]
-    B --> C3["Devis et PDF : RapidOCR"]
-    B --> C4["Audio : Whisper"]
-    C1 --> D["Registre des preuves : chaque preuve a un numéro et une source"]
-    C2 --> D
-    C3 --> D
-    C4 --> D
-    D --> E1["Contrat : recherche des clauses"]
-    D --> E2["Risques : signaux de fraude"]
-    D --> E3["Cohérence : contradictions entre pièces"]
-    E1 --> F["Moteur de décision : ne voit que les preuves"]
-    E2 --> F
-    E3 --> F
-    F --> G["Contrôle à 3 niveaux : structure, existence des preuves, justification"]
-    G -- "rejet" --> F
-    G --> H1["Traitement automatique"]
-    G --> H2["Examen par un gestionnaire"]
-    G --> H3["Vérification approfondie"]
-    H1 --> I["Lettre au client et suivi en temps réel"]
-    H2 --> I
-    H3 --> I
+flowchart TB
+    subgraph L1["① Entrée — Espace client et gestionnaire"]
+        U1["👤 Assuré<br/>Formulaire · Photos · Devis · Audio"]
+        U2["🧑‍💼 Gestionnaire<br/>Revue humaine"]
+        API["FastAPI · Sessions par rôle<br/>Flux temps réel SSE"]
+    end
+
+    subgraph L2["② Contrôle d'entrée"]
+        V["Validation du dossier<br/>Champs · Types de fichiers · Contrat du client<br/>Rejet : invalid_input"]
+    end
+
+    subgraph L3["③ Extraction multimodale"]
+        X1["📝 Formulaire<br/>Lecture des champs"]
+        X2["📷 Photos<br/>YOLO11n · seuil 0,55 / 0,70"]
+        X3["📄 Devis et PDF<br/>RapidOCR · score ≥ 0,75"]
+        X4["🎙️ Audio<br/>faster-whisper small"]
+    end
+
+    subgraph L4["④ Registre des preuves"]
+        ES[("EvidenceStore<br/>1 preuve = 1 numéro + sa source<br/>Registre scellé")]
+    end
+
+    subgraph L5["⑤ Analyse"]
+        A1["📑 Contrat<br/>BM25 + MiniLM<br/>Clauses citées"]
+        A2["⚠️ Risques<br/>Indice heuristique · seuil 0,60<br/>Jamais une accusation"]
+        A3["🔗 Cohérence<br/>Contradictions entre pièces"]
+    end
+
+    subgraph L6["⑥ Décision"]
+        D["⚖️ Moteur de décision aveugle<br/>Ne voit que les preuves"]
+        C{"Contrôle à 3 niveaux<br/>Structure · Existence · Justification"}
+    end
+
+    subgraph L7["⑦ Orientation"]
+        R1["✅ Traitement automatique"]
+        R2["👁️ Examen par un gestionnaire"]
+        R3["🔍 Vérification approfondie"]
+    end
+
+    OUT["✉️ Lettre au client · Suivi du dossier · Traçabilité"]
+
+    U1 --> API --> V
+    V --> X1 & X2 & X3 & X4
+    X1 & X2 & X3 & X4 --> ES
+    ES --> A1 & A2 & A3
+    A1 & A2 & A3 --> D --> C
+    C -- "rejet : 2e essai" --> D
+    C -- "valide" --> R1 & R2 & R3
+    R2 & R3 --> U2
+    R1 & U2 --> OUT
+
+    classDef entry fill:#E8EDFF,stroke:#00008F,color:#00008F
+    classDef ctrl fill:#FFF4D6,stroke:#B8860B,color:#4A3500
+    classDef extract fill:#E6F7F1,stroke:#0F7B5F,color:#0B4D3B
+    classDef store fill:#00008F,stroke:#00008F,color:#FFFFFF
+    classDef analyse fill:#F3E8FF,stroke:#6B21A8,color:#3B0764
+    classDef decide fill:#FDE8EA,stroke:#C8102E,color:#7A0A1C
+    classDef route fill:#FFFFFF,stroke:#00008F,color:#00008F
+    class U1,U2,API entry
+    class V ctrl
+    class X1,X2,X3,X4 extract
+    class ES store
+    class A1,A2,A3 analyse
+    class D,C decide
+    class R1,R2,R3,OUT route
 ```
+
+> **Principes** : chaque information est une preuve numérotée et traçable · la décision ne s'appuie que sur ces preuves · toute décision est contrôlée avant d'être acceptée · au moindre doute, un humain décide.
 
 Le détail complet est dans [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 ## Comment ça marche
