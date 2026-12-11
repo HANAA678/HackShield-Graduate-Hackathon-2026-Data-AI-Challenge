@@ -67,6 +67,7 @@ Une erreur est grave : notre règle lisait « dent » dans « accident ». Elle 
 Les règles sont figées (`evaluation/frozen.json`) avant l'écriture du jeu de test, et une seule a été corrigée depuis la mesure (plus un renvoi humain pour les messages vocaux mal entendus). Les onze tests précédents, dont les erreurs ont servi au réglage, sont publiés dans `results/history`, même les moins bons.
 
 Dans la démonstration, `client1` possède les contrats 001 et 002, `client2` les 003 et 004.
+
 ## **🏗️ Architecture**
 
 ```mermaid
@@ -121,25 +122,35 @@ flowchart TB
     R2 & R3 --> U2
     R1 & U2 --> OUT
 
-    classDef entry fill:#E8EDFF,stroke:#00008F,color:#00008F
-    classDef ctrl fill:#FFF4D6,stroke:#B8860B,color:#4A3500
-    classDef extract fill:#E6F7F1,stroke:#0F7B5F,color:#0B4D3B
-    classDef store fill:#00008F,stroke:#00008F,color:#FFFFFF
-    classDef analyse fill:#F3E8FF,stroke:#6B21A8,color:#3B0764
-    classDef decide fill:#FDE8EA,stroke:#C8102E,color:#7A0A1C
-    classDef route fill:#FFFFFF,stroke:#00008F,color:#00008F
+    classDef entry fill:#00008F,stroke:#000066,color:#FFFFFF,stroke-width:2px
+    classDef ctrl fill:#DCE8FF,stroke:#5576BF,color:#172554,stroke-width:1.5px
+    classDef extract fill:#DDF2F4,stroke:#42949D,color:#164E63,stroke-width:1.5px
+    classDef store fill:#172554,stroke:#00008F,color:#FFFFFF,stroke-width:2px
+    classDef analyse fill:#E8E5FA,stroke:#8174C4,color:#37306B,stroke-width:1.5px
+    classDef decide fill:#E5EBFA,stroke:#00008F,color:#00008F,stroke-width:2px
+    classDef success fill:#E4F3E9,stroke:#36865C,color:#175536,stroke-width:1.5px
+    classDef review fill:#FFF0D5,stroke:#D4A044,color:#805B10,stroke-width:1.5px
+    classDef risk fill:#FCE4E7,stroke:#C8102E,color:#991B32,stroke-width:1.5px
+    classDef output fill:#00008F,stroke:#000066,color:#FFFFFF,stroke-width:2px
+
     class U1,U2,API entry
     class V ctrl
     class X1,X2,X3,X4 extract
     class ES store
     class A1,A2,A3 analyse
     class D,C decide
-    class R1,R2,R3,OUT route
+    class R1 success
+    class R2 review
+    class R3 risk
+    class OUT output
+
+    linkStyle default stroke:#8291AC,stroke-width:1.5px
 ```
 
 > **Principes** : chaque information est une preuve numérotée et traçable · la décision ne s'appuie que sur ces preuves · toute décision est contrôlée avant d'être acceptée · au moindre doute, un humain décide.
 
 Le détail complet est dans [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
 ## Comment ça marche
 
 Voir [l'architecture](docs/ARCHITECTURE.md), [la matrice de conformité](docs/CONFORMITE.md) et [les corrections](docs/AUDIT.md).
